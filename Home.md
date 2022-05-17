@@ -8,3 +8,5 @@ ls -la
 pwd  
 cd  
 mkdir  
+
+`ls -la`
