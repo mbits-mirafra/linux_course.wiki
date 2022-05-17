@@ -1,0 +1,1 @@
+This the footer for this image
