@@ -46,6 +46,9 @@ cd-                :This command is used for knowing the previous state where u 
 
 
 cd "Directory\name":This command is used for a directory which has space in between but it is a single directory.
+
+<img width="349" alt="cd dir_name" src="https://user-images.githubusercontent.com/110509375/183583147-5c468d7a-b872-4392-abe2-d0637c24d84e.png">
+
 cd -p              :This command is used to represent the path link from the root.
 cd dir_1/dir_2/dir_3:This command is for going into sub directories
 
