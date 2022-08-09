@@ -6,6 +6,9 @@ You can go in your home directory anytime using the following command −
 $
 "~" indicates the home directory.
 
+![FIG 1 (11)](https://user-images.githubusercontent.com/110443268/183635436-685716da-137d-41ab-be75-0765ec4f1127.png)
+
+
 
 
 **MKDIR COMMANDS**- 
