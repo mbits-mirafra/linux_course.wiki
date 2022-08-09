@@ -75,5 +75,10 @@ This command is for going into sub directories
 
 <img width="460" alt="image" src="https://user-images.githubusercontent.com/110509375/183706103-5a766387-4d2e-4e29-beda-ff651df1640a.png">
 
+## Error: cd/
+
+<img width="447" alt="cd error" src="https://user-images.githubusercontent.com/110509375/183707039-3df4bb6b-3a95-4725-86e6-e27dbce07fa5.png">
+
+
 
 
