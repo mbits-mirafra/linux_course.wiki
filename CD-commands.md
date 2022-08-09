@@ -87,7 +87,7 @@ This command is for going into sub directories
 
 <img width="439" alt="image" src="https://user-images.githubusercontent.com/110509375/183708111-34c50e3a-a920-49e1-ae60-8a00cfe97216.png">
 
-##Solution: cd ~
+## Solution: cd ~
 
 <img width="437" alt="image" src="https://user-images.githubusercontent.com/110509375/183708646-d3d04b04-5619-4020-a329-54f7af7af54f.png">
 
