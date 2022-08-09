@@ -64,4 +64,5 @@ This command is use to change the name of directory .Here, the "old_dir" name ch
 
 
 
+![FIG 1 (11)](https://user-images.githubusercontent.com/110443268/183635940-b1d0641f-f9ce-4507-b78b-c059891a46f5.png)
 
