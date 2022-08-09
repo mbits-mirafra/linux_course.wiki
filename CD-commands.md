@@ -37,7 +37,7 @@ This command is used to change directory to the Root Directory
 <img width="443" alt="cd " src="https://user-images.githubusercontent.com/110509375/183580108-30fb5231-8b71-416e-8ffa-2fa9fadae478.png">
 
 
-## cd ..:
+## cd .. :
 This command is used to move to previous Directory.
 
 <img width="271" alt="cd " src="https://user-images.githubusercontent.com/110509375/183576578-5f7d1f62-37f6-47a5-b9e1-61ea1bfc4c0b.png">
