@@ -35,7 +35,6 @@ This command gives the feedback of command . For verify either the directory is 
                          ***Renaming the directory***
 **mv old_dir new_dir** - 
 This command is use to change the name of directory .Here, the "old_dir" name changes into "new_dir".
-<img width="886" alt="mi" src="https://user-images.githubusercontent.com/110443268/183626951-3236fe65-1e62-4246-b83c-a08d780a85df.png">
 
 
 
