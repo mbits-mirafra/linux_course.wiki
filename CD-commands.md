@@ -67,7 +67,7 @@ This command is for going into sub directories
 <img width="440" alt="cd sub dir" src="https://user-images.githubusercontent.com/110509375/183585870-823f613f-7011-4c66-b256-96932eec1d32.png">
 
 ## Errors and Solutions:
-### Error: cd..
+## Error: cd..
 
 <img width="441" alt="cd   error" src="https://user-images.githubusercontent.com/110509375/183705361-09ef190e-3507-452e-896a-394b8c83e730.png">
 
@@ -82,6 +82,15 @@ This command is for going into sub directories
 ## Solution :cd /
 
 <img width="448" alt="cd solution" src="https://user-images.githubusercontent.com/110509375/183707435-eb84f111-7fe3-41d8-bbce-18233f8d31b1.png">
+ 
+## Error: cd~
+
+<img width="439" alt="image" src="https://user-images.githubusercontent.com/110509375/183708111-34c50e3a-a920-49e1-ae60-8a00cfe97216.png">
+
+##Solution: cd ~
+
+
+
 
 
 
