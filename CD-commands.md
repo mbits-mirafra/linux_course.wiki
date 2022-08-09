@@ -70,6 +70,10 @@ This command is for going into sub directories
 ### Error:cd..
 
 <img width="441" alt="cd   error" src="https://user-images.githubusercontent.com/110509375/183705361-09ef190e-3507-452e-896a-394b8c83e730.png">
+### solution:
+cd ..
+
+<img width="460" alt="image" src="https://user-images.githubusercontent.com/110509375/183706103-5a766387-4d2e-4e29-beda-ff651df1640a.png">
 
 
 
