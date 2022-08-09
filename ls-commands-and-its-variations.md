@@ -11,14 +11,16 @@ Just like you navigate in your File explorer with a GUI, the ls command allows y
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls.csh
 
-Steps to run the lab files:
+****Steps to run the lab files:****
 
-1. 1. Click on the above GitHub lab link.
+1. Click on the above GitHub lab link.
 2. Copy the content present in it.
 3. Open the terminal.
 4. Create a file using vim command(Ex: vim ls.csh)
 5. Then paste the copied content and save the file.
 6. Source the file by using source command(Ex: source ls.csh)
+
+****Note:**** If user is cloning the linux_course repository means, then creating file is not required.
 
 
 ---
