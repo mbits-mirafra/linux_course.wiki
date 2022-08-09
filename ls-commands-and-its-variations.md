@@ -24,6 +24,8 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Ka
 5. Then paste the copied content and save the file.
 6. Source the file by using source command (Ex: source ls.csh).
 
+![steps](https://user-images.githubusercontent.com/110448382/183670375-89a6c841-1742-4d4a-b6c9-309585075523.gif)
+
 ****Note:**** If user is cloning the linux_course repository means, then creating file is not required.
 
 
