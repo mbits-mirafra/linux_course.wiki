@@ -31,7 +31,7 @@ The ls -la command to list files or directories in a table format with extra inf
  
 ls -lh command to list the files or directories in the same table format above, but with another column representing the size of each file/directory.
  
-**ls -d */ command**
+**ls -d * / command**
  
 ls -d */ command to list only directories.
  
