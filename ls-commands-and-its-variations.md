@@ -9,6 +9,9 @@ Linux is one of the most popular Unix based operating systems. It's open source,
 The ls command is used to list files or directories in Linux and other Unix-based operating systems. 
 Just like you navigate in your File explorer with a GUI, the ls command allows you to list all files or directories in the current directory by default, and further interact with them via the command line.
 
+![ls](https://user-images.githubusercontent.com/110448382/183616238-322e0ccd-2446-4fde-917d-c35910801dc9.png)
+![ls](https://user-images.githubusercontent.com/110448382/183616315-8f39387e-d148-49ba-8634-6da2a74672ff.gif)
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls.csh
 
 ****Steps to run the lab files:****
