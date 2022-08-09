@@ -41,7 +41,8 @@ cd ..              :This command is used to move to previous Directory.
 
 cd-                :This command is used for knowing the previous state where u came from.
 
-<img width="442" alt="cd -" src="https://user-images.githubusercontent.com/110509375/183581683-b797f841-475a-430f-bdcf-f57b1f0c02be.png">
+<img width="443" alt="cd -" src="https://user-images.githubusercontent.com/110509375/183582158-480badb7-9d60-4bc2-aba9-925e3ad45046.png">
+
 
 cd "Directory\name":This command is used for a directory which has space in between but it is a single directory.
 cd -p              :This command is used to represent the path link from the root.
