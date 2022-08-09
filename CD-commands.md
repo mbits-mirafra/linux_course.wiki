@@ -52,5 +52,8 @@ cd "Directory\name":This command is used for a directory which has space in betw
 cd -p              :This command is used to represent the path link from the root.
 cd dir_1/dir_2/dir_3:This command is for going into sub directories
 
+<img width="440" alt="cd sub dir" src="https://user-images.githubusercontent.com/110509375/183585870-823f613f-7011-4c66-b256-96932eec1d32.png">
+
+
 
 
