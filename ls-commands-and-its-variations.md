@@ -16,9 +16,9 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Ka
 1. Click on the above GitHub lab link.
 2. Copy the content present in it.
 3. Open the terminal.
-4. Create a file using vim command(Ex: vim ls.csh)
+4. Create a file using vim command (Ex: vim ls.csh).
 5. Then paste the copied content and save the file.
-6. Source the file by using source command(Ex: source ls.csh)
+6. Source the file by using source command (Ex: source ls.csh).
 
 ****Note:**** If user is cloning the linux_course repository means, then creating file is not required.
 
