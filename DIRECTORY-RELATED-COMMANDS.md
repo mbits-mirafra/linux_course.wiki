@@ -8,10 +8,6 @@ $
 
 
 
-![FIG 1 (11)](https://user-images.githubusercontent.com/110443268/183635436-685716da-137d-41ab-be75-0765ec4f1127.png)
-
-[FIG 1 (11)](https://user-images.githubusercontent.com/110443268/183635683-81d26346-3648-4875-b2c4-fae88d72ca2d.png)
-
 
 
 
