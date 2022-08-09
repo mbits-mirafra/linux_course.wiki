@@ -25,6 +25,7 @@ cd ~               :This command is used to change directory to the home directo
 
  
 cd /               :This command is used to change directory to the Root Directory
+
 cd ..              :This command is used to move to previous Directory.
 
 <img width="271" alt="cd " src="https://user-images.githubusercontent.com/110509375/183576578-5f7d1f62-37f6-47a5-b9e1-61ea1bfc4c0b.png">
