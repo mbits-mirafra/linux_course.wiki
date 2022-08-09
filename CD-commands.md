@@ -35,5 +35,3 @@ cd dir_1/dir_2/dir_3:This command is for going into sub directories
 
 
 
-<img width="271" alt="cd " src="https://user-images.githubusercontent.com/110509375/183577278-969e83ed-fb11-4ca7-a404-36c119cc4688.png">
-
