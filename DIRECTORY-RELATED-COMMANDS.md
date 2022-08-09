@@ -23,14 +23,19 @@ Syntax - mkdir [option] directory_name
 1. **mkdir directory_name** - 
 This command is use simply to create a directory in linux.
 
-![mkdir1](https://user-images.githubusercontent.com/110443268/183635104-1dd71cfd-45a3-4372-a685-407138f3902f.jpg)
+![mkdir2](https://user-images.githubusercontent.com/110443268/183637876-c1b3b636-759b-4626-bde4-5ebe29258ab3.jpg)
 
 
 
 
 
-2. **mkdir dir_name1 dir_name2 dir_name3**-
+
+2. **mkdir dir_name1 dir_name2 dir_name3** -
 This command is use to create multiple directory with the use of singly one command .
+
+![mkdir3](https://user-images.githubusercontent.com/110443268/183638532-03bd304c-8e7c-47b1-b4ff-195c94b9b277.jpg)
+
+
 3. **mkdir -p dir_name1/dir_name2/dir_name3** - 
 This command is use to create subdirectories in parent directory . Here , the dir_name1 is parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name3.
 4. **mkdir –m777 DirM** -
