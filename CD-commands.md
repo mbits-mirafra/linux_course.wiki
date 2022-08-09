@@ -22,7 +22,7 @@
 
 Different Functionalities of CD Command:
 
-## cd ~               :
+## cd ~:
 This command is used to change directory to the home directory.
 
 
@@ -31,31 +31,37 @@ This command is used to change directory to the home directory.
 
 
  
-cd /               :This command is used to change directory to the Root Directory
+## cd /:
+This command is used to change directory to the Root Directory
 
 <img width="443" alt="cd " src="https://user-images.githubusercontent.com/110509375/183580108-30fb5231-8b71-416e-8ffa-2fa9fadae478.png">
 
 
-## cd ..              :This command is used to move to previous Directory.
+## cd ..:
+This command is used to move to previous Directory.
 
 <img width="271" alt="cd " src="https://user-images.githubusercontent.com/110509375/183576578-5f7d1f62-37f6-47a5-b9e1-61ea1bfc4c0b.png">
 
 
 
-## cd-                :This command is used for knowing the previous state where u came from.
+## cd- :
+This command is used for knowing the previous state where u came from.
 
 <img width="443" alt="cd -" src="https://user-images.githubusercontent.com/110509375/183582158-480badb7-9d60-4bc2-aba9-925e3ad45046.png">
 
 
-## cd "Directory\name":This command is used for a directory which has space in between but it is a single directory.
+## cd "Directory\name":
+This command is used for a directory which has space in between but it is a single directory.
 
 <img width="349" alt="cd dir_name" src="https://user-images.githubusercontent.com/110509375/183583147-5c468d7a-b872-4392-abe2-d0637c24d84e.png">
 
-## cd -p              :This command is used to represent the path link from the root.
+## cd -p:
+This command is used to represent the path link from the root.
 
 <img width="945" alt="image" src="https://user-images.githubusercontent.com/110509375/183587505-7a00def5-1af3-4d37-8ba8-1b6f1058e055.png">
 
-## cd dir_1/dir_2/dir_3:This command is for going into sub directories
+## cd dir_1/dir_2/dir_3:
+This command is for going into sub directories
 
 <img width="440" alt="cd sub dir" src="https://user-images.githubusercontent.com/110509375/183585870-823f613f-7011-4c66-b256-96932eec1d32.png">
 
