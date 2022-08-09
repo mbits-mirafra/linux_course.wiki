@@ -1,4 +1,4 @@
- **DIRECTORY** -
+  **DIRECTORY** -
 A directory is file whose job is to store the file names and related information . It is a type of folder in linux.
  Home directory - The directory in which you find yourself when you first login is called your home directory.
 You can go in your home directory anytime using the following command −
@@ -8,9 +8,9 @@ $
 **MKDIR COMMANDS**- 
  MKDIR commands are the basic commands to create the directory.
 Syntax - mkdir [option] directory_name
-"mkdir" stands for make directory .
-Key point- In linux , the commands and options are case sensitive .
-                   ***Commands for create the directory***
+**"mkdir"** stands for make directory .
+**Key point**- In linux , the commands and options are case sensitive .
+                   **Commands for create the directory**
 1. **mkdir directory_name** - 
 <sub>This command is use simply to create a directory in linux.</sub>
 2. **mkdir {dir_name1,dir_name2,dir_name3}**-
@@ -23,7 +23,7 @@ The mkdir command by default gives rwx permissions for the current user only.
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
 5. **mkdir –v dir_name(s)** -
 This command gives the feedback of command . For verify either the directory is created or not ,no need to use "ls" command after using this command . It will gives the output after process the command .
-                       ***Removing the directories*** 
+                       **Removing the directories** 
 1. **rmdir dir_name** -
  This command is use to delete the directory .
 2. **rmdir dir_name1 dir_name2 dir_name3** - 
@@ -35,8 +35,7 @@ This command gives the feedback of command . For verify either the directory is 
                          ***Renaming the directory***
 **mv old_dir new_dir** - 
 This command is use to change the name of directory .Here, the "old_dir" name changes into "new_dir".
-https://user-images.githubusercontent.com/110443268/183625971-3d2f1293-e572-4aa4-9562-f39380c10422.png
-
+![FIG 1 (11)](https://user-images.githubusercontent.com/110443268/183626605-ad2cb147-5560-48c6-8bef-c492ace650f3.png)
 
 
 
