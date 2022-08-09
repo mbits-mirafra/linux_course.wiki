@@ -1,5 +1,4 @@
 
-***
 CD COMMAND:
 "cd" command in Linux known as change directory command. It is used to change current working directory.
 
@@ -20,10 +19,14 @@ Different Functionalities of CD Command:
 cd ~               :This command is used to change directory to the home directory.
 
 
+<img width="449" alt="cd ~" src="https://user-images.githubusercontent.com/110509375/183578867-411637cf-c51d-473c-8272-a6ad4851bde2.png">
+
+
 
  
 cd /               :This command is used to change directory to the Root Directory
 cd ..              :This command is used to move to previous Directory.
+
 <img width="271" alt="cd " src="https://user-images.githubusercontent.com/110509375/183576578-5f7d1f62-37f6-47a5-b9e1-61ea1bfc4c0b.png">
 
 
