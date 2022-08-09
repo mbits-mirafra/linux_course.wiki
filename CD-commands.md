@@ -5,7 +5,8 @@ CD COMMAND:
 
 
 
-https://drive.google.com/file/d/1AYWhjYLiIn_11kqQfhyyL0X3vKAg_IUS/view?usp=sharing
+![cd command](https://user-images.githubusercontent.com/110509375/183582367-3f1d9258-d8e8-4404-bfc7-e988a4b39780.jpg)
+
 
 
 
