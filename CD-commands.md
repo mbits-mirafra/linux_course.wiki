@@ -22,7 +22,8 @@
 
 Different Functionalities of CD Command:
 
-## cd ~               :This command is used to change directory to the home directory.
+## cd ~               :
+This command is used to change directory to the home directory.
 
 
 <img width="449" alt="cd ~" src="https://user-images.githubusercontent.com/110509375/183578867-411637cf-c51d-473c-8272-a6ad4851bde2.png">
