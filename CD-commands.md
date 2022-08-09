@@ -31,7 +31,7 @@ This command is used to change directory to the home directory.
 
 
  
-## cd /               :This command is used to change directory to the Root Directory
+cd /               :This command is used to change directory to the Root Directory
 
 <img width="443" alt="cd " src="https://user-images.githubusercontent.com/110509375/183580108-30fb5231-8b71-416e-8ffa-2fa9fadae478.png">
 
