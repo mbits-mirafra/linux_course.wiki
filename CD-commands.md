@@ -89,6 +89,28 @@ This command is for going into sub directories
 
 ##Solution: cd ~
 
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/110509375/183708646-d3d04b04-5619-4020-a329-54f7af7af54f.png">
+
+## Error : cd-
+
+<img width="445" alt="cd- error" src="https://user-images.githubusercontent.com/110509375/183709095-a9454bdc-d91a-45b7-9bb6-1358f295dd32.png">
+
+## Solution: cd -
+
+<img width="456" alt="cd - solution" src="https://user-images.githubusercontent.com/110509375/183709340-09d58268-e8cb-4974-852f-5e7833eec034.png">
+
+## Error : cd dir name
+
+<img width="437" alt="cd dir error" src="https://user-images.githubusercontent.com/110509375/183710099-9fb35708-9674-473d-9960-2e1a86d30150.png">
+
+## Solution : cd "dir name"
+
+<img width="443" alt="cd dir solution" src="https://user-images.githubusercontent.com/110509375/183710444-ee0a7842-a627-4689-9520-76fd964e9090.png">
+
+
+
+
+
 
 
 
