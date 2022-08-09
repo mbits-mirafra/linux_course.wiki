@@ -4,7 +4,7 @@ Linux is one of the most popular Unix based operating systems. It's open source,
 
 ----
 
-'****ls  command****'
+****'ls  command'****
 
 The ls command is used to list files or directories in Linux and other Unix-based operating systems. 
 Just like you navigate in your File explorer with a GUI, the ls command allows you to list all files or directories in the current directory by default, and further interact with them via the command line.
