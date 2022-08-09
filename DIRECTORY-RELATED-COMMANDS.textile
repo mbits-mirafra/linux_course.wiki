@@ -60,7 +60,7 @@ This command gives the feedback of command . For verify either the directory is 
 This command is use to change the name of directory .Here, the "old_dir" name changes into "new_dir".
 
 
-<img width="886" alt="mi" src="https://user-images.githubusercontent.com/110443268/183634964-91a7d86f-42cd-46de-b507-ec5e9e1daed1.png">
+<img width="886" alt="FIG 1 (11)" src="https://user-images.githubusercontent.com/110443268/183634964-91a7d86f-42cd-46de-b507-ec5e9e1daed1.png">
 
 
 
