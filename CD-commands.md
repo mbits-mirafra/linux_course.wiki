@@ -56,6 +56,7 @@ This command is used for knowing the previous state where u came from.
 This command is used for a directory which has space in between but it is a single directory.
 
 <img width="349" alt="cd dir_name" src="https://user-images.githubusercontent.com/110509375/183583147-5c468d7a-b872-4392-abe2-d0637c24d84e.png">
+
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20.csh
 
 ## cd -p:
