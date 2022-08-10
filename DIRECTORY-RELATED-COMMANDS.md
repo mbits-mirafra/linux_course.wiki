@@ -46,6 +46,11 @@ syntax : mkdir -p parent/child/sub-child
 
 ![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/110443268/183825118-17bbe89b-6cd1-4690-abe8-f4e3a46065e8.png)
 
+In next example - two parent directories are created and one child directory.
+
+![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/110443268/183826904-523d1306-17e1-49ba-8d35-8551dc8edd08.png)
+
+
 
 
 4. **mkdir –m777 DirM** -
