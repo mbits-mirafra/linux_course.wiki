@@ -25,6 +25,8 @@ This command is use simply to create a directory in linux.
 
 ![mkdir2](https://user-images.githubusercontent.com/110443268/183637876-c1b3b636-759b-4626-bde4-5ebe29258ab3.jpg)
 
+Github lab link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20singlefile.csh
+
 
 
 
