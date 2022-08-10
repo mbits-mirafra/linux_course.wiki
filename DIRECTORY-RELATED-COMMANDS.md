@@ -57,7 +57,7 @@ In next example - two parent directories are created and one child directory.
  This command is use to create a directory DirM with [rwx permissions]
 The mkdir command by default gives rwx permissions for the current user only.
 
-![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/110443268/183644000-1c53e9ad-0b5d-4f19-a2a7-6799100ffded.png)
+![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/110443268/183828523-625a597c-2153-4b79-9c97-046d989c5b88.png)
 
 
 
@@ -65,20 +65,19 @@ To add read, write, and execute permission for all users, add the -m option with
 5. **mkdir –v dir_name(s)** -
 This command gives the feedback of command . For verify either the directory is created or not ,no need to use "ls" command after using this command . It will gives the output after process the command .
 
-![mkdir6](https://user-images.githubusercontent.com/110443268/183644431-438c50bd-736c-4220-841e-0fa214d01d33.jpg)
 
 
 
-                       **Removing the directories** 
-1. **rmdir dir_name** -
- This command is use to delete the directory .
-2. **rmdir dir_name1 dir_name2 dir_name3** - 
- This command is use to delete the multiple directories . Here, dir_name1,dir_name2, dir_name3 will be deleted .
 
-                         **Change the directory**
 
-**cd dirname** - 
- This command use to change to any directory by specifying a valid absolute or relative path.
+
+
+
+
+
+
+
+
 
 
                          **Renaming the directory**
