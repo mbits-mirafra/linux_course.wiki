@@ -22,8 +22,9 @@ Syntax - mkdir [option] directory_name
                    **Commands for create the directory**
 1. **mkdir directory_name** - 
 This command is use simply to create a directory in linux.
+<img width="478" alt="image" src="https://user-images.githubusercontent.com/110443268/183820443-a1cc12bd-1508-4886-aedb-ca17e5ed3ef2.png">
 
-![mkdir2](https://user-images.githubusercontent.com/110443268/183637876-c1b3b636-759b-4626-bde4-5ebe29258ab3.jpg)
+
 
 Github lab link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20singlefile.csh
 
@@ -35,7 +36,6 @@ Github lab link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Sil
 2. **mkdir dir_name1 dir_name2 dir_name3** -
 This command is use to create multiple directory with the use of singly one command .
 
-![mkdir3](https://user-images.githubusercontent.com/110443268/183638532-03bd304c-8e7c-47b1-b4ff-195c94b9b277.jpg)
 
 
 3. **mkdir -p dir_name1/dir_name2/dir_name3** - 
