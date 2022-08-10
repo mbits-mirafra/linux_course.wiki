@@ -53,7 +53,7 @@ In next example - two parent directories are created and one child directory.
 
 
 
-4. **mkdir –m777 DirM** -
+4.  **mkdir –m777 DirM** -
  This command is use to create a directory DirM with [rwx permissions]
 The mkdir command by default gives rwx permissions for the current user only.
 
@@ -63,14 +63,19 @@ The mkdir command by default gives rwx permissions for the current user only.
 
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
 5. **mkdir –v dir_name(s)** -
-This command gives the feedback of command . For verify either the directory is created or not ,no need to use "ls" command after using this command . It will gives the output after process the command .
+This command gives the feedback of command . For verify either the directory is created or not ,no need to use "ls" command after using this command . It will gives the output after process the command.
+
+
+![Untitled Diagram drawio (8)](https://user-images.githubusercontent.com/110443268/183830979-014aaaf0-e9b0-4c6b-86ec-c1afafb20f51.png)
+
+
+6. chmod 777 directory_name(which is already created) - 
+  
+This command is use to give permission to access to already existing directory.
 
 
 
-
-
-
-
+![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110443268/183831329-322884a1-d3e3-4e87-b004-ffcdfd6f9d2a.png)
 
 
 
@@ -85,12 +90,8 @@ This command gives the feedback of command . For verify either the directory is 
 This command is use to change the name of directory .Here, the "old_dir" name changes into "new_dir".
 
 
-<img width="886" alt="FIG 1 (11)" src="https://user-images.githubusercontent.com/110443268/183634964-91a7d86f-42cd-46de-b507-ec5e9e1daed1.png">
-
-![Screenshot (2)](https://user-images.githubusercontent.com/110443268/183636848-213a65ac-f1c1-4a4b-a85f-129bb0c5cc56.png)
 
 
 
-![Animation](https://user-images.githubusercontent.com/110412468/183640084-0b9e5828-11b1-462e-a008-8bf7cff111fa.gif)
 
 
