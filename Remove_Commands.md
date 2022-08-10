@@ -1,5 +1,6 @@
 
-![remove commands fig](https://drive.google.com/file/d/1zpLg2ysciI0lk9kn6UACjUsT--5QTlXq/view?usp=sharing)
+![remove_commands](https://user-images.githubusercontent.com/110412468/183836388-8926bf5e-fa93-4d4e-81dd-3b8fc92ac251.jpg)  
+
 
 1. **rmdir dir_name** - This command is used to delete the single directory.  
  Example: _rmdir manipal_b6_dummy_  
