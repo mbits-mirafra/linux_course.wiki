@@ -36,6 +36,7 @@ Github lab link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Sil
 2. **mkdir dir_name1 dir_name2 dir_name3** -
 This command is use to create multiple directory with the use of singly one command .
 
+![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/110443268/183821277-17a288a3-8b0b-4199-9c56-dfb69167bf47.png)
 
 
 3. **mkdir -p dir_name1/dir_name2/dir_name3** - 
