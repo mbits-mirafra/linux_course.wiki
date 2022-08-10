@@ -29,6 +29,8 @@ This command is used to change directory to the home directory.
 
 <img width="449" alt="cd ~" src="https://user-images.githubusercontent.com/110509375/183578867-411637cf-c51d-473c-8272-a6ad4851bde2.png">
 
+https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.csh
+
 
 
  
@@ -44,12 +46,15 @@ This command is used to move to previous Directory.
 
 <img width="271" alt="cd " src="https://user-images.githubusercontent.com/110509375/183576578-5f7d1f62-37f6-47a5-b9e1-61ea1bfc4c0b.png">
 
+https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd...csh
+
 
 
 ## cd- :
 This command is used for knowing the previous state where u came from.
 
 <img width="443" alt="cd -" src="https://user-images.githubusercontent.com/110509375/183582158-480badb7-9d60-4bc2-aba9-925e3ad45046.png">
+https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.csh
 
 
 ## cd "Directory\name":
@@ -63,11 +68,14 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20
 This command is used to represent the path link from the root.
 
 <img width="945" alt="image" src="https://user-images.githubusercontent.com/110509375/183587505-7a00def5-1af3-4d37-8ba8-1b6f1058e055.png">
+https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
 
 ## cd dir_1/dir_2/dir_3:
 This command is for going into sub directories
 
 <img width="440" alt="cd sub dir" src="https://user-images.githubusercontent.com/110509375/183585870-823f613f-7011-4c66-b256-96932eec1d32.png">
+
+https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
 
 ## Errors and Solutions:
 ## Error: cd..
