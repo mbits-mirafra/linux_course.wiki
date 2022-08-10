@@ -54,6 +54,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd...
 This command is used for knowing the previous state where u came from.
 
 <img width="443" alt="cd -" src="https://user-images.githubusercontent.com/110509375/183582158-480badb7-9d60-4bc2-aba9-925e3ad45046.png">
+
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.csh
 
 
