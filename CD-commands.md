@@ -69,6 +69,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20
 This command is used to represent the path link from the root.
 
 <img width="945" alt="image" src="https://user-images.githubusercontent.com/110509375/183587505-7a00def5-1af3-4d37-8ba8-1b6f1058e055.png">
+
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
 
 ## cd dir_1/dir_2/dir_3:
