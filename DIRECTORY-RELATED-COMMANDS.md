@@ -41,7 +41,9 @@ This command is use to create multiple directory with the use of singly one comm
 
 3. **mkdir -p dir_name1/dir_name2/dir_name3** - 
 This command is use to create subdirectories in parent directory . Here , the dir_name1 is parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name3.
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/110443268/183642590-1a697efd-a56a-4175-ad48-fd536917cada.png)
+This command is for creating multiple directories but with an hierarchy of parent and child and sub-child
+syntax : mkdir -p parent/child/sub-child 
+
 
 
 4. **mkdir –m777 DirM** -
