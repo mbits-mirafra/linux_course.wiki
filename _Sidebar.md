@@ -1,1 +1,0 @@
-Checking of this sidebar works
