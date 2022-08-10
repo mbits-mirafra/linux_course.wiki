@@ -44,6 +44,8 @@ This command is use to create subdirectories in parent directory . Here , the di
 This command is for creating multiple directories but with an hierarchy of parent and child and sub-child
 syntax : mkdir -p parent/child/sub-child 
 
+![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/110443268/183825118-17bbe89b-6cd1-4690-abe8-f4e3a46065e8.png)
+
 
 
 4. **mkdir –m777 DirM** -
