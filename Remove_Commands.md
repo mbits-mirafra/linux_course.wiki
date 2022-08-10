@@ -1,5 +1,5 @@
-
-![remove_commands](https://user-images.githubusercontent.com/110412468/183836388-8926bf5e-fa93-4d4e-81dd-3b8fc92ac251.jpg)  
+ 
+![remove_commands (1)](https://user-images.githubusercontent.com/110412468/183836706-ebb73c46-1f4b-4a13-9bc0-4ef42d407e09.jpg)  
 
 
 1. **rmdir dir_name** - This command is used to delete the single directory.  
