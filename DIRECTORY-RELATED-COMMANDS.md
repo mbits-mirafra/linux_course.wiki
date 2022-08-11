@@ -1,7 +1,9 @@
 
+# DIRECTORY RELATED COMMANDS 
+
 ![mkdir commands](https://user-images.githubusercontent.com/110412468/183838905-b98cb7a0-09d1-4ab5-b323-93afe37b942a.jpg)
 
-**DIRECTORY** -  
+ **DIRECTORY** -  
 A directory is a file whose job is to store the file. It is a type of folder in CLI.
  Home directory - The directory in which you find yourself when you first login is called your home directory.
 You can go into your home directory anytime using the following command −
@@ -13,7 +15,7 @@ You can go into your home directory anytime using the following command −
 
 
 
-**MKDIR COMMANDS**-   
+ ## **MKDIR COMMANDS**-   
  MKDIR commands are the basic commands to create the directory.
 Syntax - mkdir [option] directory_name
 **"mkdir"** stands for make directory.
@@ -33,14 +35,14 @@ Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Sili
 
 
 
-2. **mkdir dir_name1 dir_name2 dir_name3** -
+## **mkdir dir_name1 dir_name2 dir_name3** -
 
 This command is used to create multiple directories with the use of a single command.
 ![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/110443268/183821277-17a288a3-8b0b-4199-9c56-dfb69167bf47.png)  
 Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20multipledir.csh
 
 
-3. **mkdir -p dir_name1/dir_name2/dir_name3** - 
+ ## **mkdir -p dir_name1/dir_name2/dir_name3** - 
 
 This command is used to create subdirectories in a parent directory. Here, the dir_name1 is the parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name3.
 This command is for creating multiple directories but with a hierarchy of parent and child and sub-child
@@ -57,7 +59,7 @@ Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Sili
 
 
 
-4.  **mkdir –m777 DirM** -
+##   **mkdir –m777 DirM** -
 
  This command is used to create a directory DirM with [rwx permissions]
 The mkdir command by default gives rwx permissions for the current user only.
@@ -69,7 +71,7 @@ Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Sili
 
 
 
-5. **mkdir –v dir_name(s)** -
+##  **mkdir –v dir_name(s)** -
 This command gives the feedback of the command. To verify whether the directory is created or not, no need to use the "ls" command after using this command. It will give the output after processing the command.
 
 
@@ -77,7 +79,7 @@ This command gives the feedback of the command. To verify whether the directory 
 Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20verbose.csh
 
 
-6.# chmod 777 directory_name(which is already created) - 
+ ## chmod 777 directory_name(which is already created) - 
   
 This command is used to give permission to access to an already existing directory.
 
