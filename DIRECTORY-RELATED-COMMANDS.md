@@ -79,14 +79,17 @@ This command gives the feedback of the command. To verify whether the directory 
 Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20verbose.csh
 
 
- ## chmod 777 directory_name(which is already created) - 
-  
-This command is used to give permission to access to an already existing directory.
+ ## chmod  command -
+**Purpose of chmod command** - In Linux, access to the files is controlled by the operating system using file permissions, attributes, and ownership. Understanding the Linux file system permissions model allows you to restrict access to files and directories only to authorized users and processes and make your system more secure.
+Each file is owned by a particular user and a group and assigned with permission access rights for three different classes of users:
 
-
-
-![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110443268/183831329-322884a1-d3e3-4e87-b004-ffcdfd6f9d2a.png)  
-Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/chmod%20usage.csh
+The file owner.
+The group members.
+Others (everybody else).
+There are three file permissions types that apply to each user class and allows you to specify . 
+1. Read permission -
+  * For the file , the read permission means the user can open the file in text editor .
+* For the directory , the user can list files inside the directory.
 
 
 
