@@ -4,10 +4,9 @@ Linux is one of the most popular Unix based operating systems. It's open source,
 
 ![ls commands variations](https://user-images.githubusercontent.com/110448056/184228507-3fcbee33-93af-46a4-bf86-76c13d8cab14.png)
 
-
 ----
 
-## ******ls  command******
+## ******ls command******
 
 The ls command is used to list files or directories in Linux and other Unix-based operating systems. 
 Just like you navigate in your File explorer with a GUI, the ls command allows you to list all files or directories in the current directory by default, and further interact with them via the command line.
@@ -83,6 +82,8 @@ The ls -la command to list files or directories in a table format with extra inf
 ![ls -la](https://user-images.githubusercontent.com/110448382/183618321-d0aefe07-fc1f-4261-8823-1e6e2c420551.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-la.csh
+
+**NOTE**:- Here ls -l will display contents listwise and ls -la will display hidden contents listwise. so, we can say that ls -la = ls -l + ls -a.
 
 ---
  
