@@ -39,7 +39,7 @@ ls * command to list the contents of the directory with its sub-directories.
 
 ![ls star](https://user-images.githubusercontent.com/110448382/183617792-ef33c380-9cb8-497e-86fa-e869af8d9372.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls_all.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_all.csh
 
 ---
  
@@ -51,7 +51,7 @@ The ls -a command to list files or directories including hidden files or directo
 
 ![ls -a](https://user-images.githubusercontent.com/110448382/183617994-51039774-d7f0-4ebf-860e-2a0b1c971970.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-a.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-a.csh
 
 ---
  
@@ -67,7 +67,7 @@ ls -l  command to list the contents of the directory in a table format with the 
 
 ![ls -l](https://user-images.githubusercontent.com/110448382/183618166-52b2a4bf-2feb-46be-8b17-b6d2714ff4e9.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-l.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-l.csh
 
 ---
 
@@ -79,7 +79,7 @@ The ls -la command to list files or directories in a table format with extra inf
 
 ![ls -la](https://user-images.githubusercontent.com/110448382/183618321-d0aefe07-fc1f-4261-8823-1e6e2c420551.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-la.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-la.csh
 
 ---
  
@@ -91,7 +91,7 @@ ls -lh command to list the files or directories in the same table format above, 
 
 ![ls -lh](https://user-images.githubusercontent.com/110448382/183618413-5610086c-5f6f-4ff7-9a6b-6eb7b105b1c8.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-lh.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-lh.csh
 
 ---
  
@@ -103,7 +103,7 @@ ls -d */ command to list only directories.
 
 ![ls -d star](https://user-images.githubusercontent.com/110448382/183618578-b31a0932-63e0-4399-8580-60c704e3cbfc.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-d.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-d.csh
 
 ---
  
@@ -115,7 +115,7 @@ ls -R command to list all files and directories with their corresponding subdire
 
 ![ls-R](https://user-images.githubusercontent.com/110448382/183618691-4ad19ef7-aa8f-415f-9f1c-85c531cb8918.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-R.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-R.csh
 
 ---
  
@@ -127,7 +127,7 @@ ls -r command displays the list in reverse order.
 
 ![ls -r](https://user-images.githubusercontent.com/110448382/183618824-3ad8605e-9b53-4706-9acf-a38229870d22.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-r.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-r.csh
 
 ---
  
@@ -139,7 +139,7 @@ ls -S command displays the file list according to their sizes.
 
 ![ls -S](https://user-images.githubusercontent.com/110448382/183618951-35de3d8c-afd8-4b2c-bb3b-d4d02aae7ee6.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-S.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-S.csh
 
 ---
  
@@ -151,7 +151,7 @@ ls -lt command  will sort the list by displaying recently modified files at top.
 
 ![ls -lt](https://user-images.githubusercontent.com/110448382/183619074-84e8594a-63f5-4c77-9960-62632ab2f2ba.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-lt.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-lt.csh
 
 ---
  
@@ -163,7 +163,7 @@ ls -ltr command  will sort the list by displaying recently modified files at bot
 
 ![ls -ltr](https://user-images.githubusercontent.com/110448382/183675073-8a95229e-b82a-40f0-9880-6a142e9ec676.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls-ltr.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-ltr.csh
 
 ---
  
@@ -175,7 +175,7 @@ ls / command to list the contents of the root directory.
 
 ![ls slash](https://user-images.githubusercontent.com/110448382/183619285-edc811c9-a0eb-4aab-8ea8-2ca80f74b532.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls_root.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_root.csh
 
 ---
  
@@ -187,7 +187,7 @@ ls ~ command to list the contents of the home directory.
 
 ![ls ~](https://user-images.githubusercontent.com/110448382/183619368-a1b5eced-334a-489d-8b6d-81221cb70357.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls_home.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_home.csh
  
  
 ## ****ls commands cheat sheet****
