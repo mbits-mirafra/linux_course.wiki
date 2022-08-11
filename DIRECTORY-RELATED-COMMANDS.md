@@ -1,7 +1,7 @@
 
 ![mkdir commands](https://user-images.githubusercontent.com/110412468/183838905-b98cb7a0-09d1-4ab5-b323-93afe37b942a.jpg)
 
-<u> **DIRECTORY** -  
+**DIRECTORY** -  
 A directory is a file whose job is to store the file. It is a type of folder in CLI.
  Home directory - The directory in which you find yourself when you first login is called your home directory.
 You can go into your home directory anytime using the following command −
@@ -9,12 +9,6 @@ You can go into your home directory anytime using the following command −
 
 "~" indicates the home directory.
 
-****pwd command**** -
-This command is used to check the present working directory.
-
-<img width="548" alt="lc8" src="https://user-images.githubusercontent.com/110443268/183833807-61954e52-1f0a-4e9d-8071-2de202b9a034.png">  
-  
-Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/presentdir.csh  
 
 
 
@@ -83,7 +77,7 @@ This command gives the feedback of the command. To verify whether the directory 
 Github lab link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20verbose.csh
 
 
-6. **chmod 777 directory_name(which is already created)** - 
+6.# chmod 777 directory_name(which is already created) - 
   
 This command is used to give permission to access to an already existing directory.
 
