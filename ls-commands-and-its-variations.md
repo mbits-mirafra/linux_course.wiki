@@ -13,7 +13,7 @@ Just like you navigate in your File explorer with a GUI, the ls command allows y
 
 ![ls](https://user-images.githubusercontent.com/110448382/183616315-8f39387e-d148-49ba-8634-6da2a74672ff.gif)
 
-Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_Kachori/ls_commands/ls.csh
+Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls.csh
 
 ****Steps to run the lab files:****
 
