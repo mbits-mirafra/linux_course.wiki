@@ -2,7 +2,8 @@
 
 Linux is one of the most popular Unix based operating systems. It's open source, and is used all over the world across many industries. One amazing feature of the Linux operating system is the Command Line Interface (CLI) which allows users to interact with their computer from a shell.
 
-![ls commands variations](https://user-images.githubusercontent.com/110448056/184228507-3fcbee33-93af-46a4-bf86-76c13d8cab14.png)
+![ls commands variations](https://user-images.githubusercontent.com/110448056/184237931-e70d410e-084f-4c69-bf11-6f632b4583ab.png)
+
 
 ----
 
