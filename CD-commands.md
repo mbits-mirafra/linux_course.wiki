@@ -26,8 +26,9 @@ Different Functionalities of CD Command:
 ## cd ~
 This command is used to change directory to the home directory.
 
+<img width="938" alt="cd ~" src="https://user-images.githubusercontent.com/110509375/184293640-b64e42ca-4cdd-4ee9-9c39-7d82548ad4e2.png">
 
-<img width="449" alt="cd ~" src="https://user-images.githubusercontent.com/110509375/183578867-411637cf-c51d-473c-8272-a6ad4851bde2.png">
+
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.csh
 
@@ -37,14 +38,16 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.c
 ## cd /
 This command is used to change directory to the Root Directory
 
-<img width="443" alt="cd " src="https://user-images.githubusercontent.com/110509375/183580108-30fb5231-8b71-416e-8ffa-2fa9fadae478.png">
+<img width="941" alt="cd " src="https://user-images.githubusercontent.com/110509375/184293714-d3120f91-6e79-4795-91fe-59d07f5898c1.png">
+
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 
 ## cd .. 
 This command is used to move to previous Directory.
 
-<img width="271" alt="cd " src="https://user-images.githubusercontent.com/110509375/183576578-5f7d1f62-37f6-47a5-b9e1-61ea1bfc4c0b.png">
+<img width="940" alt="cd " src="https://user-images.githubusercontent.com/110509375/184293777-66032324-c260-4630-9017-61300183a921.png">
+
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd...csh
 
@@ -53,7 +56,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd...
 ## cd - 
 This command is used for knowing the previous state where u came from.
 
-<img width="443" alt="cd -" src="https://user-images.githubusercontent.com/110509375/183582158-480badb7-9d60-4bc2-aba9-925e3ad45046.png">
+<img width="935" alt="cd -" src="https://user-images.githubusercontent.com/110509375/184293825-ce478033-72c6-4aad-8981-3c556e2067a3.png">
+
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.csh
 
@@ -61,21 +65,24 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.c
 ## cd "Directory\name"
 This command is used for a directory which has space in between but it is a single directory.
 
-<img width="349" alt="cd dir_name" src="https://user-images.githubusercontent.com/110509375/183583147-5c468d7a-b872-4392-abe2-d0637c24d84e.png">
+<img width="943" alt="cd dir_name" src="https://user-images.githubusercontent.com/110509375/184293867-98e855ab-e577-43fd-93cc-39a0eb9370e9.png">
+
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20.csh
 
 ## cd -p
 This command is used to represent the path link from the root.
 
-<img width="945" alt="image" src="https://user-images.githubusercontent.com/110509375/183587505-7a00def5-1af3-4d37-8ba8-1b6f1058e055.png">
+<img width="929" alt="cd -p" src="https://user-images.githubusercontent.com/110509375/184293932-b0f3f268-8515-4720-bf32-63079c166923.png">
+
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
 
 ## cd dir_1/dir_2/dir_3
 This command is for going into sub directories
 
-<img width="440" alt="cd sub dir" src="https://user-images.githubusercontent.com/110509375/183585870-823f613f-7011-4c66-b256-96932eec1d32.png">
+<img width="907" alt="cd dir1" src="https://user-images.githubusercontent.com/110509375/184293976-0667dab6-79d3-437e-9d47-88d049e4bbae.png">
+
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
 
