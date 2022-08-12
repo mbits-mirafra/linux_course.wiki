@@ -2,7 +2,6 @@
 # CD COMMAND:
 
 "cd" command in Linux known as change directory command. It is used to change current working directory.
-![cd_root](https://user-images.githubusercontent.com/110398433/184330619-84510d47-3197-4aac-9c54-60fd144a1a50.png)
 
 
 
@@ -38,6 +37,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.c
  
 ## cd /
 This command is used to change directory to the Root Directory
+![cd_root](https://user-images.githubusercontent.com/110398433/184330619-84510d47-3197-4aac-9c54-60fd144a1a50.png)
 
 
 
