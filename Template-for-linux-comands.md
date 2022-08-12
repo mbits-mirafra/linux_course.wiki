@@ -8,11 +8,12 @@ Description..
 
 ----
 
-Add image or flow chart
+Add image or flow chart (By copying the required image link and paste here)
 
 ----
 
 Add Cheat sheet
+
 
 ----
 
@@ -24,10 +25,10 @@ Decsritption..
 
 ..
 
-Add Screenshot
+Add Screenshot (Copy link and paste)
 
 
-Add Gif
+Add Gif( Copy link and paste)
 
 
 Link to GitHub lab:
