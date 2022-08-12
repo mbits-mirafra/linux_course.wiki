@@ -38,7 +38,10 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.c
 ## cd /
 This command is used to change directory to the Root Directory
 
-![cd 1](https://user-images.githubusercontent.com/110411714/184327099-ce3be653-eea4-4c91-bd7c-adf0a76788a7.png)
+![cd 1](https://user-images.githubusercontent.com/110411714/184324503-751daf05-a921-4634-9fa1-e335ba154123.png)
+
+![cd](https://user-images.githubusercontent.com/110411714/184324619-55c399a6-e63a-4ee5-b2c0-bbf90ff2c168.PNG)
+
 
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
@@ -82,12 +85,13 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.
 ## cd dir_1/dir_2/dir_3
 This command is for going into sub directories
 
-<img width="907" alt="cd dir1" src="https://user-images.githubusercontent.com/110509375/184293976-0667dab6-79d3-437e-9d47-88d049e4bbae.png">
+![cd_sub_dir(updated)](https://user-images.githubusercontent.com/110398433/184327153-fa2aca20-a12b-40e3-9d7d-6cbade8ee0c7.png)
+
 
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
 
-## Errors and Solutions
+##Errors and Solutions
 
 
 
