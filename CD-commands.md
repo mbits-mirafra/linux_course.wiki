@@ -26,7 +26,8 @@
 ## cd ~
 This command is used to change directory to the home directory.
 
-<img width="938" alt="cd ~" src="https://user-images.githubusercontent.com/110509375/184293640-b64e42ca-4cdd-4ee9-9c39-7d82548ad4e2.png">
+![cd_1new](https://user-images.githubusercontent.com/110398433/184344569-d52b3265-5739-414a-b9e6-843b02659160.png)
+
 
 
 
