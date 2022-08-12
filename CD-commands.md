@@ -85,7 +85,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.
 ## cd dir_1/dir_2/dir_3
 This command is for going into sub directories
 
-![cd_sub_dir(updated)](https://user-images.githubusercontent.com/110398433/184327153-fa2aca20-a12b-40e3-9d7d-6cbade8ee0c7.png)
+![cd_sub_dir(updated) (2)](https://user-images.githubusercontent.com/110398433/184327894-268b7c81-0642-4683-9e0e-a635538ec2fe.png)
+
 
 
 
