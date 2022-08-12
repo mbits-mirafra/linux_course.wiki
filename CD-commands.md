@@ -38,8 +38,9 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.c
 ## cd /
 This command is used to change directory to the Root Directory
 
-![cd 1](https://user-images.githubusercontent.com/110411714/184325451-e7d29c0f-21d3-420b-a4de-c8eeaab21ba0.png)
+![cd 1](https://user-images.githubusercontent.com/110411714/184324503-751daf05-a921-4634-9fa1-e335ba154123.png)
 
+![cd](https://user-images.githubusercontent.com/110411714/184324619-55c399a6-e63a-4ee5-b2c0-bbf90ff2c168.PNG)
 
 
 
@@ -48,7 +49,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 ## cd .. 
 This command is used to move to previous Directory.
 
-![cd 1](https://user-images.githubusercontent.com/110411714/184325451-e7d29c0f-21d3-420b-a4de-c8eeaab21ba0.png)
+<img width="940" alt="cd " src="https://user-images.githubusercontent.com/110509375/184293777-66032324-c260-4630-9017-61300183a921.png">
 
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd...csh
@@ -75,7 +76,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20
 ## cd -p
 This command is used to represent the path link from the root.
 
-<img width="929" alt="cd -p" src="https://user-images.githubusercontent.com/110509375/184293932-b0f3f268-8515-4720-bf32-63079c166923.png">
+![cd-p updated(1)](https://user-images.githubusercontent.com/110398433/184325721-c4ef11b5-43cf-41c6-8385-518ae37b900a.png)
+
 
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
