@@ -90,6 +90,8 @@ This command is for going into sub directories
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
 
+##Errors and Solutions
+
 
 
 
