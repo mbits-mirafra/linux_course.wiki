@@ -57,7 +57,7 @@ This command is for creating multiple directories but with a hierarchy of parent
 _Either the director is already created , while executing this command it will not show any error. It will execute successfully._
 syntax : mkdir -p parent/child/sub-child 
 
- **lab add ** -
+ **lab add ** 
 In the next example - two parent directories are created and one child directory.
 ![2ger](https://user-images.githubusercontent.com/106074838/184327410-20c902e9-030a-43b2-92c5-968c8a263bab.gif)    
 
@@ -172,7 +172,9 @@ Any user on the system will be able to create, delete or modify files in that di
 ### chmod 777 dir_name  - 
 chmod 777 is the command , you’ll use within the Terminal to make a file or folder accessible to everyone. 
 
-**lab add**
+**lab add**  
+![chmod](https://user-images.githubusercontent.com/106074838/184336968-c21361f2-f177-455c-918c-4f0c8fa5bc91.gif)  
+
 
 
 
