@@ -1,7 +1,8 @@
 ## 
 # DIRECTORY RELATED COMMANDS 
 
-![mkdir commands](https://user-images.githubusercontent.com/110412468/183838905-b98cb7a0-09d1-4ab5-b323-93afe37b942a.jpg)
+
+
 ## Directory
 A directory is a file whose job is to store the file. It is a type of folder in CLI.
  Home directory - The directory in which you find yourself when you first login is called your home directory.
