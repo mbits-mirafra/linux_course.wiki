@@ -86,6 +86,7 @@ To add read, write, and execute permission for all users, add the -m option with
 ##  **mkdir –v dir_name(s)** -
 This command gives the feedback of the command. To verify whether the directory is created or not, no need to use the "ls" command after using this command. It will give the output after processing the command.
 
+![ver](https://user-images.githubusercontent.com/106074838/184344605-acde8a4a-5da0-4653-b5f0-95adcd2d6cab.gif)  
 
 **Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20verbose.csh
 
