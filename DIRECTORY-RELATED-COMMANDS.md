@@ -29,6 +29,7 @@ This command is used simply to create a directory in Linux.
 
 
 **lab add**
+![sin_dir](https://user-images.githubusercontent.com/106074838/184300376-e690987f-ceaf-4864-984f-cd56bddfb41d.gif)  
 
 
 ***
