@@ -13,6 +13,7 @@ The ls command is used to list files or directories in Linux and other Unix-base
 Just like you navigate in your File explorer with a GUI, the ls command allows you to list all files or directories in the current directory by default, and further interact with them via the command line.
 
 ![ls](https://user-images.githubusercontent.com/110448382/184283705-760867a2-2fae-4adb-bd79-e9d2df415516.png)
+![ls](https://user-images.githubusercontent.com/110448382/184284825-486b10ea-a607-48f2-abc6-e059094296e6.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls.csh
 
