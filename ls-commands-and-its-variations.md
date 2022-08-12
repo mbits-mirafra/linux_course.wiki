@@ -184,7 +184,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 
 ---
  
-## ****ls ~****
+## ****ls~****
  
 ls ~ command to list the contents of the home directory.
 
