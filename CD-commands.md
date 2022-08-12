@@ -21,7 +21,7 @@
 
 
 
-Different Functionalities of CD Command:
+## Different Functionalities of CD Command:
 
 ## cd ~
 This command is used to change directory to the home directory.
