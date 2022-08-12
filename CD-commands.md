@@ -98,7 +98,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_su
 
 ## Errors and Solutions
 
-## Error:syntax error command must have space.
+## Error:
+syntax error because command must have space.
 
 ![newnew (1)](https://user-images.githubusercontent.com/110398433/184336461-e9021dc2-4587-4d7d-a589-d5b4cd61cb27.png)
 
