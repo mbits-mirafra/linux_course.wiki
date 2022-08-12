@@ -38,7 +38,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.c
 ## cd /
 This command is used to change directory to the Root Directory
 
-<mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=4;" vertex="1" parent="1"><mxGeometry x="-50" y="35.04000000000002" width="720" height="380" as="geometry"/></mxCell></root></mxGraphModel>
+![cd 1](https://user-images.githubusercontent.com/110411714/184324503-751daf05-a921-4634-9fa1-e335ba154123.png)
 
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
