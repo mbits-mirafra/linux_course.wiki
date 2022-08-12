@@ -55,13 +55,15 @@ This command is used to create multiple directories with the use of a single com
 
 This command is used to create subdirectories in a parent directory. Here, the dir_name1 is the parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name2.  
 This command is for creating multiple directories but with a hierarchy of parent and child and sub-child.
-_Either the director is already created , while executing this command it will not show any error. It will execute successfully._
-syntax : mkdir -p parent/child/sub-child 
-
-![2ger](https://user-images.githubusercontent.com/106074838/184327410-20c902e9-030a-43b2-92c5-968c8a263bab.gif)      
+_Either the director is already created , while executing this command it will not show any error. It will execute successfully._  
+ 
+syntax : mkdir -p parent1 paren2/child  
+![2ger](https://user-images.githubusercontent.com/106074838/184327410-20c902e9-030a-43b2-92c5-968c8a263bab.gif)       
 **Github lab link: **   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%203generations.csh    
-In the next example - two parent directories are created and one child directory.  
 
+In the next example - two parent directories are created and one child directory.    
+  
+syntax : mkdir -p parent/child/sub-child    
 ![3ger](https://user-images.githubusercontent.com/106074838/184335995-3a25170e-2cfe-4d11-b9d0-32622015e65d.gif)      
 **Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%202generations.csh  
 
