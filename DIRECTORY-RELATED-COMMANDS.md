@@ -30,10 +30,10 @@ This command is used simply to create a directory in Linux.
 
 
 
-**lab add**
+
 ![sin_dir](https://user-images.githubusercontent.com/106074838/184319249-181be4df-8fc6-4f16-b789-35abdf46fbef.gif)
   
-
+**Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20singlefile.csh
 
 ***
 
@@ -44,27 +44,26 @@ This command is used simply to create a directory in Linux.
 
 This command is used to create multiple directories with the use of a single command.
 
-**lab add**  
-![mul_dir](https://user-images.githubusercontent.com/106074838/184340409-a1a5dda0-6bdf-4e86-a426-0d1fdf3d1979.gif)  
 
+![mul_dir](https://user-images.githubusercontent.com/106074838/184340409-a1a5dda0-6bdf-4e86-a426-0d1fdf3d1979.gif)    
+**Github lab link: **  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20multipledir.csh
 ***
 
 
  ## **mkdir -p dir_name1/dir_name2/dir_name3** - 
  Flag "p" stands for parent . This flag which enables the command to create parent directories as necessary.(It means , command is use to create parent directories preferably .)
 
-This command is used to create subdirectories in a parent directory. Here, the dir_name1 is the parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name3.
+This command is used to create subdirectories in a parent directory. Here, the dir_name1 is the parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name2.  
 This command is for creating multiple directories but with a hierarchy of parent and child and sub-child.
 _Either the director is already created , while executing this command it will not show any error. It will execute successfully._
 syntax : mkdir -p parent/child/sub-child 
 
- **lab add**  
-In the next example - two parent directories are created and one child directory.
-![2ger](https://user-images.githubusercontent.com/106074838/184327410-20c902e9-030a-43b2-92c5-968c8a263bab.gif)    
+![2ger](https://user-images.githubusercontent.com/106074838/184327410-20c902e9-030a-43b2-92c5-968c8a263bab.gif)      
+**Github lab link: **   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%203generations.csh    
+In the next example - two parent directories are created and one child directory.  
 
-**lab add**
-![3ger](https://user-images.githubusercontent.com/106074838/184335995-3a25170e-2cfe-4d11-b9d0-32622015e65d.gif)    
-
+![3ger](https://user-images.githubusercontent.com/106074838/184335995-3a25170e-2cfe-4d11-b9d0-32622015e65d.gif)      
+**Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%202generations.csh  
 
 ***
 
@@ -76,9 +75,9 @@ The mkdir command by default gives rwx permissions for the current user only.
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
 
 
-**lab add**  
-![nope](https://user-images.githubusercontent.com/106074838/184341090-ce5e9cee-99c5-4ef9-9b85-095d2b9d8717.gif)  
-
+ 
+![nope](https://user-images.githubusercontent.com/106074838/184341090-ce5e9cee-99c5-4ef9-9b85-095d2b9d8717.gif)    
+**Github lab link: **  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20NOpermissions.csh  
 
 
 ***
@@ -88,31 +87,18 @@ To add read, write, and execute permission for all users, add the -m option with
 This command gives the feedback of the command. To verify whether the directory is created or not, no need to use the "ls" command after using this command. It will give the output after processing the command.
 
 
-**lab add**
+**Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20verbose.csh
 
 ***
 
 ## **mkdir  --version** -
 This command is use to display the version number  with some information regarding the license and exits . 
 
-**lab add **
-
 
 
 ***
 ## **mkdir --help** - 
  This command display the help related information and exits.
-
-**lab add**
-
-
-***
-
-## mkdir -m a=rwx [directories]
- This option is used to set the permission  for the created directories. The syntax of the mode is the same as the chmod command. 
-"rwx" means permission to read, write and execute .We can arrange the value of 'a' different also , for eg.- a=r ;a=rw; a=wx; a=x etc.
-
-**lab add**
 
 
 ***
