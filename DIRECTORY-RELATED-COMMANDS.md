@@ -59,6 +59,7 @@ syntax : mkdir -p parent/child/sub-child
 
  **lab add ** -
 In the next example - two parent directories are created and one child directory.
+![2ger](https://user-images.githubusercontent.com/106074838/184327410-20c902e9-030a-43b2-92c5-968c8a263bab.gif)  
 
 **lab add**
 
