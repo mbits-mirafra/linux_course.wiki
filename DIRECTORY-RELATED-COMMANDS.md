@@ -1,5 +1,6 @@
 ## 
 # DIRECTORY RELATED COMMANDS 
+![mkdir commands drawio](https://user-images.githubusercontent.com/110447788/184322165-f633b0f0-3136-40af-9678-b9e0ec93a7d3.png)
 
 
 
