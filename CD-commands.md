@@ -82,7 +82,9 @@ This command is used to represent the path link from the root.
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
 
 ## cd dir_1/dir_2/dir_3
-This command is for going into sub directories
+This command is for going into multiple sub directories inside a directory.
+
+In the below figure we can see that
 
 ![cd_sub_dir(updated) (2)](https://user-images.githubusercontent.com/110398433/184327894-268b7c81-0642-4683-9e0e-a635538ec2fe.png)
 
