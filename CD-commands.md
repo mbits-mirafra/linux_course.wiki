@@ -87,7 +87,7 @@ This command is for going into multiple sub directories inside a directory.
 
 In the below figure we can see that
 
-![cd_sub_dir(updated) (2)](https://user-images.githubusercontent.com/110398433/184327894-268b7c81-0642-4683-9e0e-a635538ec2fe.png)
+![subnew 2](https://user-images.githubusercontent.com/110398433/184333478-681e445b-2a1f-4e21-ab9f-ca3246b4b0be.png)
 
 
 
