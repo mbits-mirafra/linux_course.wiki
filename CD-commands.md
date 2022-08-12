@@ -38,9 +38,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.c
 ## cd /
 This command is used to change directory to the Root Directory
 
-![cd 1](https://user-images.githubusercontent.com/110411714/184324503-751daf05-a921-4634-9fa1-e335ba154123.png)
 
-![cd](https://user-images.githubusercontent.com/110411714/184324619-55c399a6-e63a-4ee5-b2c0-bbf90ff2c168.PNG)
 
 
 
