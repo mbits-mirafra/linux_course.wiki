@@ -44,7 +44,8 @@ This command is used simply to create a directory in Linux.
 
 This command is used to create multiple directories with the use of a single command.
 
-**lab add**
+**lab add**  
+![mul_dir](https://user-images.githubusercontent.com/106074838/184340409-a1a5dda0-6bdf-4e86-a426-0d1fdf3d1979.gif)  
 
 ***
 
@@ -57,12 +58,12 @@ This command is for creating multiple directories but with a hierarchy of parent
 _Either the director is already created , while executing this command it will not show any error. It will execute successfully._
 syntax : mkdir -p parent/child/sub-child 
 
- **lab add ** 
+ **lab add**  
 In the next example - two parent directories are created and one child directory.
 ![2ger](https://user-images.githubusercontent.com/106074838/184327410-20c902e9-030a-43b2-92c5-968c8a263bab.gif)    
 
 **lab add**
-![3ger](https://user-images.githubusercontent.com/106074838/184335995-3a25170e-2cfe-4d11-b9d0-32622015e65d.gif)  
+![3ger](https://user-images.githubusercontent.com/106074838/184335995-3a25170e-2cfe-4d11-b9d0-32622015e65d.gif)    
 
 
 ***
@@ -75,7 +76,8 @@ The mkdir command by default gives rwx permissions for the current user only.
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
 
 
-**lab add**
+**lab add**  
+![nope](https://user-images.githubusercontent.com/106074838/184341090-ce5e9cee-99c5-4ef9-9b85-095d2b9d8717.gif)  
 
 
 
