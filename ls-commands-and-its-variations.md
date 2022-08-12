@@ -14,7 +14,7 @@ Just like you navigate in your File explorer with a GUI, the ls command allows y
 
 ![ls1](https://user-images.githubusercontent.com/110448382/184293364-96837cfb-0802-4662-ad55-8ca2c9d54574.png)
 ![ls](https://user-images.githubusercontent.com/110448382/184285401-6729a40d-2ba9-4b5f-8cb8-cde8657a449e.png)
-![ls](https://user-images.githubusercontent.com/110448382/184284825-486b10ea-a607-48f2-abc6-e059094296e6.gif)
+![ls1](https://user-images.githubusercontent.com/110448382/184295138-fd06971a-2156-4d89-bbe4-f83723069d5e.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls.csh
 
