@@ -76,7 +76,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20
 ## cd -p
 This command is used to represent the path link from the root.
 
-![cd-p(new1_upd)](https://user-images.githubusercontent.com/110398433/184334627-cca11109-36fd-4097-b466-be78044e874e.png)
+![cd-p(new1_upd) (1)](https://user-images.githubusercontent.com/110398433/184336680-f531a38e-4697-4c4b-bf87-8856289fe82e.png)
+
 
 
 
