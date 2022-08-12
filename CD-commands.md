@@ -51,7 +51,7 @@ This command is used to move to previous Directory.
 <img width="940" alt="cd " src="https://user-images.githubusercontent.com/110509375/184293777-66032324-c260-4630-9017-61300183a921.png">
 
 
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd...csh
+![cd new](https://user-images.githubusercontent.com/110398433/184335097-61741d6d-0168-4350-b05a-9ee3b04e38d3.png)
 
 
 
