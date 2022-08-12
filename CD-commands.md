@@ -104,7 +104,7 @@ syntax error because command must have space.
 ![newnew (1)](https://user-images.githubusercontent.com/110398433/184336461-e9021dc2-4587-4d7d-a589-d5b4cd61cb27.png)
 
 ## Solution:
-Refer Command-cd ..
+Refer Command-## cd ..
 
 
 
