@@ -138,7 +138,7 @@ syntax error because command must have space.
 
 
 ## Solution:
-Refer Command-**`cd ..`**
+Refer Command-**`cd `**
 
 ![cd_error (3)](https://user-images.githubusercontent.com/110398433/184478635-bd105c1f-7d5b-4767-8e6d-7c506795ec57.png)
 
