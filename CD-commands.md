@@ -12,7 +12,7 @@
 
 | **cd commands with different variations**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
- | Get into the particular directory.
+https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name | Get into the particular directory.
 [cd ..](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Go back to previous directory.
 [cd dir_1/dir_2](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Get into the directory which is inside other directory using path.
 [cd ~](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--3) | Directly goes to the home directory.
