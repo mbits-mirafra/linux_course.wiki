@@ -11,7 +11,7 @@
 
 | **cd commands with different variations**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-[cd](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-)                          | changing between directories.
+cd                          | changing between directories.
 [cd ..](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2)                       | Go back to previous directory.
 cd dir_1                    | Get into the particular directory.
 cd dir_1/dir_2              | Get into the directory which is inside other directory using path.
