@@ -98,7 +98,10 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.c
 
 This command is used to represent the path link from the root.
 
-![cd-p(new1_upd) (1)](https://user-images.githubusercontent.com/110398433/184336680-f531a38e-4697-4c4b-bf87-8856289fe82e.png)
+![cd_path_png (1)](https://user-images.githubusercontent.com/110398433/184475474-2538411d-1ddc-4855-8177-a28d4ae9eac4.png)
+
+
+![cd_path_gif](https://user-images.githubusercontent.com/110398433/184475485-0a5b7588-ce44-4439-9308-96804c3771a3.gif)
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
 
