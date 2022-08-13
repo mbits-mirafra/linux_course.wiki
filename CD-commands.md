@@ -7,6 +7,27 @@
 
          Fig-1: These are all the variations that you have in "cd" command.
 
+<html>
+<body>
+<!--StartFragment--><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; font-weight: 600;"><strong style="box-sizing: border-box; font-weight: 600;">ls commands cheat sheet</strong></strong></h2>
+
+ls commands with different options | description
+-- | --
+ls | Display contents of working directory
+ls * | Display directories with sub-directories
+ls -a | Display hidden files/directories inside working directory
+ls -l | List the contains of directories in table format
+ls -la | List the contains of directories including hidden files
+ls -lh | List the file/directories with size of file/directories
+ls -d * / | List only directories
+ls -R | List all files & directories with their corresponding subdirectories down to last file
+ls -r | Display file/directories in reverse alphabetical order
+ls -S | Display file lists according to their size
+ls -lt | Sort the list by displaying modified files at top
+ls -ltr | Sort the list by displaying modified files at bottom
+ls / | Display the contents under root directory
+ls ~ | List the contents under home directory
+
 ## Different Variations of CD Command:
 
 ## cd ~
