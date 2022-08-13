@@ -55,9 +55,12 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 ## cd .. 
 This command is used to move to previous Directory.
 
-![newnew](https://user-images.githubusercontent.com/110398433/184335576-1fd494a9-dd3e-4c17-abb7-8f660aab1659.png)
+![cd_go_back_new](https://user-images.githubusercontent.com/110398433/184472819-9d4862fa-4881-4355-908c-794d3d94ead8.png)
+
 
           Fig-4:
+![cd_go_back_gif](https://user-images.githubusercontent.com/110398433/184472832-ae90ba20-c338-4fcf-a9e2-d39f58026b36.gif)
+
 
 ## cd - 
 This command is used for knowing the previous state where u came from.
