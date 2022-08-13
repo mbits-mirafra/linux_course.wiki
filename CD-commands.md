@@ -18,7 +18,7 @@
 [cd ~](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Directly goes to the home directory.
 [cd /](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Directly goes to the root directory.
 [cd -](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--) | Jump back to the previous state (i.e, where you came from).
-[cd -p directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--6) | Get into the directory and Displays the path of the directory where you go.
+[cd -p directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--p) | Get into the directory and Displays the path of the directory where you go.
 [cd directory\ name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--7) | Get into the directory which has a space in its name.
 
 ## Different Variations of CD Command:
