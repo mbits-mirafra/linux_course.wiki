@@ -41,7 +41,7 @@ This command is used to move to previous Directory from current directory.
 
 
 
-## cd dir_1/dir_2/dir_3
+## cd dir_1/dir_2
 
 This command is for going into multiple sub directories inside a directory.
 
@@ -81,7 +81,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 
 
 
-## cd - 
+## cd -
 
 This command is used for knowing the previous state where u came from.
 
@@ -94,7 +94,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.c
 
 
 
-## cd -p
+## cd -p directory_name
 
 This command is used to represent the path link from the root.
 
@@ -104,7 +104,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.
 
 
 
-## cd "Directory\name"
+## cd Directory\ name
 
 This command is used for a directory which has space in between but it is a single directory.
 
