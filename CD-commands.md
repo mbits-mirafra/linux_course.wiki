@@ -23,8 +23,41 @@ cd directory\ name          | Get into the directory which has a space in its na
 
 ## Different Variations of CD Command:
 
+## cd directory_name
+
+
+
+
+
+
+## cd .. 
+
+This command is used to move to previous Directory.
+
+![cd_go_back_new](https://user-images.githubusercontent.com/110398433/184472819-9d4862fa-4881-4355-908c-794d3d94ead8.png)
+
+          Fig-4:
+
+![cd_go_back_gif](https://user-images.githubusercontent.com/110398433/184472832-ae90ba20-c338-4fcf-a9e2-d39f58026b36.gif)
+
+
+
+
+## cd dir_1/dir_2/dir_3
+
+This command is for going into multiple sub directories inside a directory.
+
+In the below figure we can see that
+
+![subnew 2](https://user-images.githubusercontent.com/110398433/184333478-681e445b-2a1f-4e21-ab9f-ca3246b4b0be.png)
+
+https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
+
+
+
+
 ## cd ~
-*********************************************************************
+
 This command is used to change directory to the home directory.
 
 ![dsasar](https://user-images.githubusercontent.com/110398433/184347252-2fb932d0-568d-487e-84c8-f9e1c4d6fe23.png)
@@ -33,32 +66,25 @@ This command is used to change directory to the home directory.
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.csh
 
+
+
+
 ## cd /
+
 This command is used to change directory to the Root Directory
 
 ![cd_root_new](https://user-images.githubusercontent.com/110398433/184472397-ae41aeb5-1ecd-48a6-8081-2f6a0430b54c.png)
-
-
 
          Fig-3:
 
 ![cd_root_gif](https://user-images.githubusercontent.com/110398433/184472407-580411ad-0d56-409d-b900-4f02f8fa8f4d.gif)
 
-
-
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 
-## cd .. 
-This command is used to move to previous Directory.
-
-![cd_go_back_new](https://user-images.githubusercontent.com/110398433/184472819-9d4862fa-4881-4355-908c-794d3d94ead8.png)
-
-
-          Fig-4:
-![cd_go_back_gif](https://user-images.githubusercontent.com/110398433/184472832-ae90ba20-c338-4fcf-a9e2-d39f58026b36.gif)
 
 
 ## cd - 
+
 This command is used for knowing the previous state where u came from.
 
 ![cd_previous_new](https://user-images.githubusercontent.com/110398433/184473022-c09e8500-1728-4fe3-9506-665458282808.png)
@@ -66,25 +92,12 @@ This command is used for knowing the previous state where u came from.
 
 ![cd_jump_previous_gif](https://user-images.githubusercontent.com/110398433/184473038-246452ba-86f0-460c-ab3d-c80c5cf3ec10.gif)
 
-
-
-
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.csh
 
 
-## cd "Directory\name"
-This command is used for a directory which has space in between but it is a single directory.
-
-![cd_dir_space](https://user-images.githubusercontent.com/110398433/184473349-519d3f13-0929-497d-a888-70bb11c4e1b9.png)
-
-
-![cd_dir_space_gif](https://user-images.githubusercontent.com/110398433/184473364-b886cd73-8102-49f1-9080-8c412c7632b1.gif)
-
-
-
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20.csh
 
 ## cd -p
+
 This command is used to represent the path link from the root.
 
 ![cd-p(new1_upd) (1)](https://user-images.githubusercontent.com/110398433/184336680-f531a38e-4697-4c4b-bf87-8856289fe82e.png)
@@ -95,17 +108,21 @@ This command is used to represent the path link from the root.
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
 
-## cd dir_1/dir_2/dir_3
-This command is for going into multiple sub directories inside a directory.
-
-In the below figure we can see that
-
-![subnew 2](https://user-images.githubusercontent.com/110398433/184333478-681e445b-2a1f-4e21-ab9f-ca3246b4b0be.png)
 
 
 
 
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
+## cd "Directory\name"
+
+This command is used for a directory which has space in between but it is a single directory.
+
+![cd_dir_space](https://user-images.githubusercontent.com/110398433/184473349-519d3f13-0929-497d-a888-70bb11c4e1b9.png)
+
+![cd_dir_space_gif](https://user-images.githubusercontent.com/110398433/184473364-b886cd73-8102-49f1-9080-8c412c7632b1.gif)
+
+https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20.csh
+
+
 
 ## Errors and Solutions
 
