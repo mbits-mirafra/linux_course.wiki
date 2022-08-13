@@ -41,13 +41,16 @@ This command is used to move to previous Directory from current directory.
 
 
 
-## cd dir_1/dir_2
+## cd dir_1/dir_2/dir_3
 
 This command is for going into multiple sub directories inside a directory.
 
 In the below figure we can see that
 
-![subnew 2](https://user-images.githubusercontent.com/110398433/184333478-681e445b-2a1f-4e21-ab9f-ca3246b4b0be.png)
+![cd_sub_dir](https://user-images.githubusercontent.com/110398433/184477841-36631da1-1580-436d-821a-67583fde96a6.png)
+
+![cd_sub_gif](https://user-images.githubusercontent.com/110398433/184477934-85378282-361c-454f-969f-901112f69101.gif)
+
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
 
