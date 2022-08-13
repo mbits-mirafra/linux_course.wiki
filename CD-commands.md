@@ -8,22 +8,18 @@
          Fig-1: These are all the variations that you have in "cd" command.
 
 ## **Cheat Sheet for all variations of "cd" commands:**
-| **ls commands with different options**         | **description**                                                                      | 
+
+| **cd commands with different variations**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-ls | Display contents of working directory
-ls * | Display directories with sub-directories
-ls -a | Display hidden files/directories inside working directory
-ls -l | List the contains of directories in table format
-ls -la | List the contains of directories including hidden files
-ls -lh | List the file/directories with size of file/directories
-ls -d * / | List only directories
-ls -R | List all files & directories with their corresponding subdirectories down to last file
-ls -r | Display file/directories in reverse alphabetical order
-ls -S | Display file lists according to their size
-ls -lt | Sort the list by displaying modified files at top
-ls -ltr | Sort the list by displaying modified files at bottom
-ls / | Display the contents under root directory
-ls ~ | List the contents under home directory
+cd                          | changing between directories.
+cd ..                       | Go back to previous directory.
+cd dir_1                    | Get into the particular directory.
+cd dir_1/dir_2              | Get into the directory which is inside other directory using path.
+cd ~                        | Directly goes to the home directory.
+cd /                        | Directly goes to the root directory.
+cd -                        | Jump back to the previous state (i.e, where you came from).
+cd -p directory_name        | Get into the directory and Displays the path of the directory where you go.
+cd directory\ name          | Get into the directory which has a space in its name.
 
 ## Different Variations of CD Command:
 
