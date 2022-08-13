@@ -65,7 +65,11 @@ This command is used to move to previous Directory.
 ## cd - 
 This command is used for knowing the previous state where u came from.
 
-![cd-(updated)](https://user-images.githubusercontent.com/110398433/184329606-e590053a-e7db-405a-8af0-5d89c5df32db.png)
+![cd_previous_new](https://user-images.githubusercontent.com/110398433/184473022-c09e8500-1728-4fe3-9506-665458282808.png)
+
+
+![cd_jump_previous_gif](https://user-images.githubusercontent.com/110398433/184473038-246452ba-86f0-460c-ab3d-c80c5cf3ec10.gif)
+
 
 
 
