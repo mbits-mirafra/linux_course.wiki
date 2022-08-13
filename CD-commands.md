@@ -3,9 +3,6 @@
 
 "cd" command in Linux known as change directory command. It is used to change current working directory.
 
-
-
-
 ![cd dia](https://user-images.githubusercontent.com/110509375/183611800-64d03b66-adb8-4ea4-800e-8a4f2322b623.jpg)
 
 
