@@ -5,11 +5,12 @@
 
 ![cd dia](https://user-images.githubusercontent.com/110509375/183611800-64d03b66-adb8-4ea4-800e-8a4f2322b623.jpg)
 
-         Fig-1: These are all the variations that you have in cd command.
+         Fig-1: These are all the variations that you have in "cd" command.
 
-## Different Functionalities of CD Command:
+## Different Variations of CD Command:
 
 ## cd ~
+*********************************************************************
 This command is used to change directory to the home directory.
 
 ![dsasar](https://user-images.githubusercontent.com/110398433/184347252-2fb932d0-568d-487e-84c8-f9e1c4d6fe23.png)
