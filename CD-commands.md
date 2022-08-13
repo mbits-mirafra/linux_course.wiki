@@ -8,7 +8,8 @@
          Fig-1: These are all the variations that you have in "cd" command.
 
 ## **Cheat Sheet for all variations of "cd" commands:**
--- | --
+| **ls commands with different options**         | **description**                                                                      | 
+|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
 ls | Display contents of working directory
 ls * | Display directories with sub-directories
 ls -a | Display hidden files/directories inside working directory
