@@ -12,23 +12,20 @@
 
 | **cd commands with different variations**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-cd                          | changing between directories.
-[cd ..](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2)                       | Go back to previous directory.
-cd dir_1                    | Get into the particular directory.
-cd dir_1/dir_2              | Get into the directory which is inside other directory using path.
-[cd ~](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-)                        | Directly goes to the home directory.
-[cd /](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1)                        | Directly goes to the root directory.
-cd -                        | Jump back to the previous state (i.e, where you came from).
-cd -p directory_name        | Get into the directory and Displays the path of the directory where you go.
-cd directory\ name          | Get into the directory which has a space in its name.
+[cd directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--0) | Get into the particular directory.
+[cd ..](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Go back to previous directory.
+[cd dir_1/dir_2](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Get into the directory which is inside other directory using path.
+[cd ~](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--3) | Directly goes to the home directory.
+[cd /](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--4) | Directly goes to the root directory.
+[cd -](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--5) | Jump back to the previous state (i.e, where you came from).
+[cd -p directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--6) | Get into the directory and Displays the path of the directory where you go.
+[cd directory\ name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--7) | Get into the directory which has a space in its name.
 
 ## Different Variations of CD Command:
 
 ## cd directory_name
 
-
-
-
+This command is used to get into the directory.
 
 
 ## cd .. 
