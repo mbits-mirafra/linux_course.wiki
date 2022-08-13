@@ -75,7 +75,11 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.c
 ## cd "Directory\name"
 This command is used for a directory which has space in between but it is a single directory.
 
-<img width="943" alt="cd dir_name" src="https://user-images.githubusercontent.com/110509375/184293867-98e855ab-e577-43fd-93cc-39a0eb9370e9.png">
+![cd_dir_space](https://user-images.githubusercontent.com/110398433/184473349-519d3f13-0929-497d-a888-70bb11c4e1b9.png)
+
+
+![cd_dir_space_gif](https://user-images.githubusercontent.com/110398433/184473364-b886cd73-8102-49f1-9080-8c412c7632b1.gif)
+
 
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20.csh
