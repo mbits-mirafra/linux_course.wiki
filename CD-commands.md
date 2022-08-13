@@ -12,11 +12,11 @@
 | **cd commands with different variations**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
 [cd](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-)                          | changing between directories.
-cd ..                       | Go back to previous directory.
+[cd ..](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2)                       | Go back to previous directory.
 cd dir_1                    | Get into the particular directory.
 cd dir_1/dir_2              | Get into the directory which is inside other directory using path.
 [cd ~](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-)                        | Directly goes to the home directory.
-cd /                        | Directly goes to the root directory.
+[cd /](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1)                        | Directly goes to the root directory.
 cd -                        | Jump back to the previous state (i.e, where you came from).
 cd -p directory_name        | Get into the directory and Displays the path of the directory where you go.
 cd directory\ name          | Get into the directory which has a space in its name.
