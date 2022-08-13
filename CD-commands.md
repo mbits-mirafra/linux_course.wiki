@@ -28,13 +28,13 @@ https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name
 This command is used to get into the directory.
 
 
-## cd .. 
+## cd ..
 
-This command is used to move to previous Directory.
+This command is used to move to previous Directory from current directory.
 
 ![cd_go_back_new](https://user-images.githubusercontent.com/110398433/184472819-9d4862fa-4881-4355-908c-794d3d94ead8.png)
 
-          Fig-4:
+          Fig : Working of cd .. command
 
 ![cd_go_back_gif](https://user-images.githubusercontent.com/110398433/184472832-ae90ba20-c338-4fcf-a9e2-d39f58026b36.gif)
 
