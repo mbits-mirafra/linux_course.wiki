@@ -5,7 +5,7 @@
 
 ![cd dia](https://user-images.githubusercontent.com/110509375/183611800-64d03b66-adb8-4ea4-800e-8a4f2322b623.jpg)
 
-                Fig-1: These are all the variations that you have in cd command.
+         Fig-1: These are all the variations that you have in cd command.
 
 ## Different Functionalities of CD Command:
 
@@ -14,34 +14,25 @@ This command is used to change directory to the home directory.
 
 ![dsasar](https://user-images.githubusercontent.com/110398433/184347252-2fb932d0-568d-487e-84c8-f9e1c4d6fe23.png)
 
-
-
-
+          Fig-2:
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.csh
 
-
-
- 
 ## cd /
 This command is used to change directory to the Root Directory
+
 ![cd_root](https://user-images.githubusercontent.com/110398433/184330619-84510d47-3197-4aac-9c54-60fd144a1a50.png)
 
-
-
-
+         Fig-3:
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 
 ## cd .. 
 This command is used to move to previous Directory.
 
-
-
 ![newnew](https://user-images.githubusercontent.com/110398433/184335576-1fd494a9-dd3e-4c17-abb7-8f660aab1659.png)
 
-
-
+          Fig-4:
 
 ## cd - 
 This command is used for knowing the previous state where u came from.
