@@ -8,7 +8,10 @@ The grep filter searches a file for a particular pattern of characters, and disp
 **Syntax**:   grep [options] pattern [files]
 ## grep command with no argument - 
 This command is use to find the string in one file or more than one files .
+
+
 **Syntax** : grep <string> <file_name> <file_name>
+
 1. Search string in one file .
 
 **Syntax** : grep <string> <file_name>
