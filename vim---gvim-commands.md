@@ -21,7 +21,7 @@
 
 ![vim5](https://user-images.githubusercontent.com/110448056/184857382-868e742e-63de-433f-b298-52a9a1062c1f.png)
 
-# gvim commands cheat sheet:
+# vim/gvim commands cheat sheet:
 ## 1) cursor movement:
 Sr No. | Vim commands | Description
 | --| -- | --
