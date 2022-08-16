@@ -203,12 +203,9 @@ syntax error because command must have space.
 
 
 ## Solution:
-Refer Command-**`cd `**
+Refer **cd** Command -
 
 ![cd-error-solution (1)](https://user-images.githubusercontent.com/110398433/184861535-ad1035bf-79ba-4b16-a5a9-e364a50c4aa0.png)
-
-
-![cd_error_gif](https://user-images.githubusercontent.com/110398433/184478641-88a53d42-083b-48d0-832e-bd7918dd1a35.gif)
 
 
 
