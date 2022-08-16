@@ -13,7 +13,7 @@
 ![vim5](https://user-images.githubusercontent.com/110448056/184857382-868e742e-63de-433f-b298-52a9a1062c1f.png)
 
 # gvim commands cheat sheet:
-
+## 1) cursor movement:
 Sr No. | Vim commands | Description
 | --| -- | --
 1|h | moves   cursor left
@@ -37,7 +37,25 @@ Sr No. | Vim commands | Description
 19|G | go to the last   line of the document
 20|zz | center   cursor on screen
 
-
+## 2) cut and paste
+Sr No. | Vim commands | Description
+| --| -- | --
+1|yy | yank (copy) a line
+2|2yy | yank (copy) 2 lines
+3|yw | yank (copy) the characters of the word from the cursor position to the start of the next word
+4|yiw | yank (copy) word under the cursor
+5|yaw |  yank (copy) word under the cursor and the space after or before it
+6|y$/Y | yank (copy) to end of line
+7|p | put (paste) the clipboard after cursor
+8|P | put (paste) before cursor
+9|gp | put (paste) the clipboard after cursor and leave cursor after the new text
+10|gP | put (paste) before cursor and leave cursor after the new text
+11|dd | delete (cut) a line
+12|2dd | delete (cut) 2 lines
+13|dw |  delete (cut) the characters of the word from the cursor position to the start of the next word
+14|diw | delete (cut) word under the cursor
+15|d$/D | delete (cut) to the end of the line
+16|x | delete (cut) character
 
 
 
