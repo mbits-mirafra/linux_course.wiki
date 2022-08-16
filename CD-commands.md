@@ -151,7 +151,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20
 ## Error:
 syntax error because command must have space.
 
-![cd-error (1)](https://user-images.githubusercontent.com/110398433/184861225-121af35d-1473-4324-8fce-316fbcf0a6a0.png)
+![cd-error (2)](https://user-images.githubusercontent.com/110398433/184861827-6faec825-c125-4130-aa03-174946550359.png)
+
 
 
 
