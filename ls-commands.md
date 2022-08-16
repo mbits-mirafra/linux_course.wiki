@@ -1,7 +1,7 @@
 # ls Command and it’s variations
 
 ![ls commands variations](https://user-images.githubusercontent.com/110448056/184237931-e70d410e-084f-4c69-bf11-6f632b4583ab.png)
-  **   Figure.1.Representation of ls command variation**
+                          **   Figure.1.Representation of ls command variation**` 
 
 ## ****ls commands cheat sheet****
 
