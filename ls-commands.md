@@ -126,9 +126,8 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
  
 ls -R command to list all files and directories with their corresponding subdirectories down to the last file.
 
-![ls-R](https://user-images.githubusercontent.com/110448382/183618658-941f4cb5-305b-4fff-ae4d-7baafd698466.png)
+![ls-R](https://user-images.githubusercontent.com/110448382/184881630-2c2562fa-692e-44da-a8ea-ca23aeede040.png)
 
-![ls-R](https://user-images.githubusercontent.com/110448382/183618691-4ad19ef7-aa8f-415f-9f1c-85c531cb8918.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-R.csh
 
