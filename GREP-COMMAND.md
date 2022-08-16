@@ -1,4 +1,7 @@
 # GREP COMMAND 
+
+Grep is a commonly used command in Linux (or Unix) to search through 1 or more files for a pattern or word.
+
  'GREP' Stands for "global regular expression print".
 The grep filter searches a file for a particular pattern of characters, and displays all lines that contain that pattern. The pattern that is searched in the file is referred to as the regular expression.
 
@@ -23,6 +26,8 @@ This command is use to find the string in one file or more than one files .
 
 There are different options of grep command and these are -
 ## grep -i 
+
+The -i flag is shorthand for --ignore-case.
 This command is use for case sensitive search . The -i option enables to search for a string case insensitively in the given file. 
 
 **Syntax** : grep -i "<string>" <File_name>
@@ -58,18 +63,6 @@ This command is use to display the file name in which the string or pattern matc
 
 ***
 
-## grep -w
-
-This command by default, matches the given string/pattern even if it is found as a substring in a file. The -w option to grep makes it match only the whole words. 
-
-**Syntax** : grep -w "<string>" <file_name>
-
-**Lab and snap**
-
-
-
-***
-
 
 ## grep -o 
 
@@ -97,7 +90,7 @@ This command is use to show the line number of file with the line matched string
 
 ## grep -v 
 
-This command is use to display the lines that are not matched with the specified search string/pattern in the file .
+This command is use to display the lines that are not matched with the specified search string/pattern in the file . This command use the -v flag along with grep to invert the search. The -v flag is shorthand for --invert-match. This means the search will return all non-matching lines in a file the pattern you are searching for.
 
 **Syntax** : grep -v "<string>" <file_name>
 
@@ -131,5 +124,68 @@ This command is use to matching the lines that end with a string . The $ regular
 
 
 ***
+## grep -r
+
+This command is use when you want to search through multiple files or you are unsure what file contains a pattern you can search recursively through a directory with grep and the -r flag. The -r flag is shorthand for --recursive.
+
+The command will use grep, the -r flag, the pattern/string you want to search for, and the path of the directory to search in.
+This command will search the string/pattern in each file of the given directory .
+
+**Syntax **: grep -r path/directory
+
+**Lab Add**
+
+
+***
+
+## grep -e 
+
+This command is use to search for different pattern/string in more than one file  in one step . grep command specifies expression with -e option .
+
+**Syntax** : grep -e "string" -e "string" -e "string" <file_name> <file_name> <file_name>
+
+**lab add**
+
+
+***
+
+## grep -[option](n) 
+
+This command is use to print particular number of lines after/before the search string . This command displays the specific number of lines in a file before/after a string match along with the matched string itself. 
+
+### grep -A
+-A prints the searched line and n lines after the result.
+It will display N number of lines after the string is matched in the specified file including the matched string.
+
+**Syntax** : $grep -A[Number of Lines(n)] "string" [file]  
+
+**lab add** 
+
+
+***
+### grep -B 
+
+ -B prints the searched line and n lines before the result.
+ This command use to display N number of lines before the matched string in a specific file including the matched string .
+
+**Syntax** : grep -B[Number of lines(n)] "string" [file_name] 
+
+
+ **lab add** 
+
+
+***
+
+## grep --help
+ 
+This command is use  to learn more on Grep command usage . By running this command , it will show all the flag options with their uses.
+
+**Syntax** : grep --help
+
+**lab add** : 
+
+
+***
+
 
 
