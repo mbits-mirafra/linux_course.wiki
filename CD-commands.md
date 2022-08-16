@@ -35,111 +35,125 @@ In the below Fig-2 you can see that by using **cd fruits** command you will ente
 
 ![cd_gif](https://user-images.githubusercontent.com/110398433/184478276-32cef213-b44c-459d-ab42-cbe106d5f3ce.gif)
 
-          Fig-3: 
+          GIF-1: This is for cd directory_name command.
+
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd.csh
 
 
 ## cd ..
 
 This command is used to move to previous directory by one step from current directory.
 
+In the below Fig-3 
+
 ![cd-go-back (1)](https://user-images.githubusercontent.com/110398433/184858014-e15fb6f1-6cc9-42dd-8aa7-f063a953d489.png)
 
 
-          Fig-4: The usage of cd .. command
+          Fig-3: The usage of cd .. command
 
 ![cd_go_back_gif](https://user-images.githubusercontent.com/110398433/184472832-ae90ba20-c338-4fcf-a9e2-d39f58026b36.gif)
 
-          Fig-5:
-
+          GIF-2: This is for cd .. command
 
 
 ## cd dir_1/dir_2/dir_3
 
-This command is for going into multiple sub directories inside a directory.
+This command is for going into multiple sub directories which are from current directory.
 
-In the below figure we can see that
+In the below Fig-4
 
 ![cd-sub (1)](https://user-images.githubusercontent.com/110398433/184858514-48072e4f-0611-4e7d-b648-dec45b23195f.png)
 
+         Fig-4:
 
 ![cd_sub_gif](https://user-images.githubusercontent.com/110398433/184477934-85378282-361c-454f-969f-901112f69101.gif)
 
+          GIF-3: This is for cd dir_1/dir_2/dir_3 command.
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
 
 
-
-
 ## cd ~
 
-This command is used to change directory to the home directory.
+This command is used to change directory to the home directory from current directory.
+
+In the below Fig-5 
 
 ![cd_home](https://user-images.githubusercontent.com/110398433/184854736-e8b32b65-c6e2-4853-ab11-c230150631da.png)
 
-
-
-          Fig-2:
+          Fig-5:
 
 ![cd_home_gif](https://user-images.githubusercontent.com/110398433/184853444-04a408e5-7dc5-4748-a1a0-0455c2dc3019.gif)
 
+          GIF-4: This is for cd ~ command.
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.csh
 
 
-
-
 ## cd /
 
-This command is used to change directory to the Root Directory
+This command is used to change directory to the Root Directory from current directory.
+
+In the below Fig-6
 
 ![cd-root (1)](https://user-images.githubusercontent.com/110398433/184859129-fdba1f90-3814-4ad0-9b1d-69f558fc750b.png)
 
-
-         Fig-3:
+          Fig-6:
 
 ![cd_root_gif](https://user-images.githubusercontent.com/110398433/184472407-580411ad-0d56-409d-b900-4f02f8fa8f4d.gif)
+
+          GIF-5:
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 
 
-
 ## cd -
 
-This command is used for knowing the previous state where u came from.
+This command is used for go back to previous state where you came from.
+
+In the below Fig-7
 
 ![cd -jump_previous (1)](https://user-images.githubusercontent.com/110398433/184857366-c43d63ef-e4b5-43a9-837e-2370af6f2c0e.png)
 
-
+          Fig-7:
 
 ![cd_jump_previous_gif](https://user-images.githubusercontent.com/110398433/184473038-246452ba-86f0-460c-ab3d-c80c5cf3ec10.gif)
+
+          GIF-6:
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.csh
 
 
-
 ## cd -p directory_name
 
-This command is used to represent the path link from the root.
+This command is used to change directory to specified directory from current directory and also provides the path starting from root directory till the directory where you are currently in.
+
+In the below Fig-8
 
 ![cd-path (2)](https://user-images.githubusercontent.com/110398433/184860102-59b54112-5d0a-4412-bb7c-ace8baf6ee74.png)
 
-
-
+          Fig-8:
 
 ![cd_path_gif](https://user-images.githubusercontent.com/110398433/184475485-0a5b7588-ce44-4439-9308-96804c3771a3.gif)
+
+          GIF-7:
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
 
 
-
 ## cd Directory\ name
 
-This command is used for a directory which has space in between but it is a single directory.
+This command is used to change directory which directory name has space in it.
+
+In the below Fig-9
 
 ![cd-dir-space (1)](https://user-images.githubusercontent.com/110398433/184860640-437b4c5f-6c37-4a13-8639-32f245af6020.png)
 
+          Fig-9:
 
 ![cd_dir_space_gif](https://user-images.githubusercontent.com/110398433/184473364-b886cd73-8102-49f1-9080-8c412c7632b1.gif)
+
+          GIF-8:
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20.csh
 
@@ -147,7 +161,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20
 
 ## Errors and Solutions
 
-## Error:
+## Error-1:
 syntax error because command must have space.
 
 ![newerror (1)](https://user-images.githubusercontent.com/110398433/184862380-5dc492c9-6ee3-4f0c-ac9b-32455502483b.png)
