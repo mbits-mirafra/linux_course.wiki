@@ -136,11 +136,11 @@ In the below Fig-8 you can see that by using **cd -p banana** command you will e
 
 ![cd-path (2)](https://user-images.githubusercontent.com/110398433/184860102-59b54112-5d0a-4412-bb7c-ace8baf6ee74.png)
 
-          Fig-8:
+          Fig-8: Usage cd -p directory_name command.
 
 ![cd_path_gif](https://user-images.githubusercontent.com/110398433/184475485-0a5b7588-ce44-4439-9308-96804c3771a3.gif)
 
-          GIF-7:
+          GIF-7: giphy for cd -p directory_name command.
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
 
@@ -152,8 +152,7 @@ This command is used to change directory which directory name has space in it.
 In the below Fig-9 you can see that by using **cd banana\ tree** command you will enter into the **banana tree** directory from **apple** directory.  
 Also, you can see in below Fig-9 it has 2 paths displayed in it they are:  
 Path-1: I have used **pwd** in source file to check the path where you are currently in.  
-Path-2: I have used **pwd** in source file after entering into sub directories by using **cd dir_1/dir_2** command.  
-Path-3: I have used **pwd** in source file to check the path after using **cd -** command.
+Path-2: I have used **pwd** in source file to check the path after entering into directories by using **cd banana\ tree** command.  
 
 ![cd-dir-space (1)](https://user-images.githubusercontent.com/110398433/184860640-437b4c5f-6c37-4a13-8639-32f245af6020.png)
 
