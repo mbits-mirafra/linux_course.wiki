@@ -27,7 +27,7 @@
 
 This command is used to get into a directory from your current directory only if the directory already created. 
 
-In the below [Fig-2](cd -dir (2)) you can see that by using **cd fruits** command you will enter into the **fruits** directory from **cd_commands** directory.  
+In the below [Fig-2]([cd -dir (2)]) you can see that by using **cd fruits** command you will enter into the **fruits** directory from **cd_commands** directory.  
 Also, you can see in below Fig-3 it has 2 paths displayed in it they are:  
 Path-1: I have used **pwd** in source file to check the path where you are currently in.  
 Path-2: I have used **pwd** in source file to check the path after using **cd directory_name** command.  
