@@ -43,7 +43,8 @@ This command is used to get into a directory from your current directory only if
 
 This command is used to move to previous directory by one step from current directory.
 
-![cd_go_back_new](https://user-images.githubusercontent.com/110398433/184472819-9d4862fa-4881-4355-908c-794d3d94ead8.png)
+![cd-go-back (1)](https://user-images.githubusercontent.com/110398433/184858014-e15fb6f1-6cc9-42dd-8aa7-f063a953d489.png)
+
 
           Fig-4: The usage of cd .. command
 
