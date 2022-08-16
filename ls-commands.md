@@ -8,22 +8,22 @@ The below figure represents the ls command variations.
 
 ## ****ls commands cheat sheet****
 
- | **ls commands with different options**         | **description**                                                                   | 
-|:------------------------------------------ | :-------------------------------------------------------------------------------------|
-|[ls](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls) | Display contents of working directory   |       
-|[ls *](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-1)        | Display directories with sub-directories| 
-|[ls -a](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--a) | Display hidden files/directories inside working directory|
-|[ls -l](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--l)   | List the contains of directories in table format|                                          
-|[ls -la](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--la)        | List the contains of directories including hidden file |
-|[ls -lh](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--lh)   | List the file/directories with size of file/directories |
-|[ls -d * /](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--d--)    | List only directories|
-|[ls -R](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--r)    | List all files & directories with their corresponding file|
-|[ls -r](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--r-1)   | Display file/directories in reverse alphabetical order |
-|[ls -S](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--s) | Display file lists according to their size |
-|[ls -lt](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--lt)  | Sort the list by displaying modified files at top|
-|[ls -ltr](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--ltr)     | Sort the list by displaying modified files at bottom|
-|[ls /](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-) | Display the contents under root directory|
-|[ls ~](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-2)    | List the contents under home directory|
+Sr No. | **ls commands with different options**         | **description**                                                                   | 
+|:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
+1|[ls](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls) | Display contents of working directory   |       
+2|[ls *](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-1)        | Display directories with sub-directories| 
+3|[ls -a](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--a) | Display hidden files/directories inside working directory|
+4|[ls -l](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--l)   | List the contains of directories in table format|                                          
+5|[ls -la](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--la)        | List the contains of directories including hidden file |
+6|[ls -lh](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--lh)   | List the file/directories with size of file/directories |
+7|[ls -d * /](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--d--)    | List only directories|
+8|[ls -R](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--r)    | List all files & directories with their corresponding file|
+9|[ls -r](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--r-1)   | Display file/directories in reverse alphabetical order |
+10|[ls -S](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--s) | Display file lists according to their size |
+11|[ls -lt](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--lt)  | Sort the list by displaying modified files at top|
+12|[ls -ltr](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--ltr)     | Sort the list by displaying modified files at bottom|
+13|[ls /](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-) | Display the contents under root directory|
+14|[ls ~](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-2)    | List the contents under home directory|
 
                                             Tabular column.1.ls command cheat sheet
 
