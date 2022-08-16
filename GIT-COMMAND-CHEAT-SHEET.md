@@ -27,4 +27,4 @@ git push origin --delete branch_name | It will   remove branch from server.
 
 
 
-<
+
