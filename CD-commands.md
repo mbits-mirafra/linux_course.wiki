@@ -31,7 +31,7 @@ In the below Fig-2 you can see that by using **cd fruits** command you will ente
 
 ![cd -dir (2)](https://user-images.githubusercontent.com/110398433/184856674-6e1e25c4-9f5d-4bf6-8008-a6befb58827a.png)
 
-          ### **Fig-2:** Working of cd Directory_name command
+          ### Fig-2: Working of cd Directory_name command
 
 ![cd_gif](https://user-images.githubusercontent.com/110398433/184478276-32cef213-b44c-459d-ab42-cbe106d5f3ce.gif)
 
