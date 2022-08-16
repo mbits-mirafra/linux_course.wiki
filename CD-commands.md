@@ -31,7 +31,8 @@ In the below [Fig-2](https://github.com/muneeb-mbytes/linux_course/wiki/CD-comma
 Also, you can see in below Fig-3 it has 2 paths displayed in it they are:  
 Path-1: I have used **pwd** in source file to check the path where you are currently in.  
 Path-2: I have used **pwd** in source file to check the path after using **cd directory_name** command.  
-### ## 
+
+### 
 ![cd -dir (2)](https://user-images.githubusercontent.com/110398433/184856674-6e1e25c4-9f5d-4bf6-8008-a6befb58827a.png)
 
           Fig-2: Usage of cd Directory_name command.
