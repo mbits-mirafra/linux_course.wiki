@@ -70,7 +70,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_su
 
 This command is used to change directory to the home directory.
 
-![cd_home](https://user-images.githubusercontent.com/110398433/184853371-40bcb172-d079-4126-ac8e-f933ac6931b9.png)
+![cd_home](https://user-images.githubusercontent.com/110398433/184854736-e8b32b65-c6e2-4853-ab11-c230150631da.png)
+
 
 
           Fig-2:
