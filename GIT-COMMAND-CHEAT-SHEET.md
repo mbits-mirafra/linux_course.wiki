@@ -6,9 +6,9 @@ git clone paste_the_repository_link | To copy   the Repository to the server/loc
 git add   file_name | Used to   add the files to staged area
 git add . | Add the   all files in the project/repository to staged area (.) is a wildcard
 git add   fil* | Add all   the files to the staged area the file starting with fil*. (*) is a wildcard
-git status | get the   status of current repository whether it is in modified (untracked   files),staged and commit status
-git commit | It will   open the text editor in the terminal we want to write the summary of commit   as  whether in the file we added some   changes in the file,empyted the file
-git commit –m “add commit summary” | It is not display   the text editor we can write the Summary of the commit changes in the   terminal only within the double quotation
+git status | get the status of current repository whether it is in modified (untracked   files),staged and commit status
+git commit | It will open the text editor in the terminal we want to write the summary of commit. 
+git commit –m “add commit summary” | It will 
 git log | Display   the commit history (ID’s) on the terminal
 git log -p | Display   the commit history along with the File line changes  in the each commit
 git log --stat | Display   the commit ID’s, Display the file changes and number of lines   inserted/deleted to the file
