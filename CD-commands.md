@@ -149,15 +149,19 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.
 
 This command is used to change directory which directory name has space in it.
 
-In the below Fig-9 you can see that by using **cd banana\ tree** command you will enter into the **banana tree** directory from **apple** directory.
+In the below Fig-9 you can see that by using **cd banana\ tree** command you will enter into the **banana tree** directory from **apple** directory.  
+Also, you can see in below Fig-9 it has 2 paths displayed in it they are:  
+Path-1: I have used **pwd** in source file to check the path where you are currently in.  
+Path-2: I have used **pwd** in source file after entering into sub directories by using **cd dir_1/dir_2** command.  
+Path-3: I have used **pwd** in source file to check the path after using **cd -** command.
 
 ![cd-dir-space (1)](https://user-images.githubusercontent.com/110398433/184860640-437b4c5f-6c37-4a13-8639-32f245af6020.png)
 
-          Fig-9:
+          Fig-9: Usage of cd directory\ name command.
 
 ![cd_dir_space_gif](https://user-images.githubusercontent.com/110398433/184473364-b886cd73-8102-49f1-9080-8c412c7632b1.gif)
 
-          GIF-8:
+          GIF-8: giphy for cd directory\ name command.
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20.csh
 
