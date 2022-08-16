@@ -27,15 +27,18 @@
 
 This command is used to get into a directory from your current directory only if the directory already created. 
 
-In the below Fig-2 you can see that by using **cd fruits** command you will enter into the fruits directory from **cd_commands** directory.
+In the below Fig-2 you can see that by using **cd fruits** command you will enter into the **fruits** directory from **cd_commands** directory.  
+Also, you can see in below Fig-3 it has 2 paths displayed in it they are:  
+Path-1: I have used **pwd** in source file to check the path where you are currently in.  
+Path-2: I have used **pwd** in source file to check the path after using **cd directory_name** command.  
 
 ![cd -dir (2)](https://user-images.githubusercontent.com/110398433/184856674-6e1e25c4-9f5d-4bf6-8008-a6befb58827a.png)
 
-          Fig-2: Working of cd Directory_name command.
+          Fig-2: Usage of cd Directory_name command.
 
 ![cd_gif](https://user-images.githubusercontent.com/110398433/184478276-32cef213-b44c-459d-ab42-cbe106d5f3ce.gif)
 
-          GIF-1: This is for cd directory_name command.
+          GIF-1: giphy for cd directory_name command.
 
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd.csh
 
@@ -44,57 +47,67 @@ GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_c
 
 This command is used to move to previous directory by one step from current directory.
 
-In the below Fig-3 
+In the below Fig-3 you can see that by using **cd ..** command you will enter into the **apple** directory from **banana** directory.  
+Also, you can see in below Fig-3 it has 2 paths displayed in it they are:  
+Path-1: I have used **pwd** in source file to check the path where you are currently in.  
+Path-2: I have used **pwd** in source file to check the path after using **cd ..** command.
 
 ![cd-go-back (1)](https://user-images.githubusercontent.com/110398433/184858014-e15fb6f1-6cc9-42dd-8aa7-f063a953d489.png)
 
-
-          Fig-3: The usage of cd .. command
+          Fig-3: Usage of cd .. command
 
 ![cd_go_back_gif](https://user-images.githubusercontent.com/110398433/184472832-ae90ba20-c338-4fcf-a9e2-d39f58026b36.gif)
 
-          GIF-2: This is for cd .. command
+          GIF-2: giphy for cd .. command
+
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd_go_back.csh
 
 
 ## cd dir_1/dir_2/dir_3
 
 This command is for going into multiple sub directories which are from current directory.
 
-In the below Fig-4
+In the below Fig-4 you can see that by using **cd dir_1/dir_2/dir_3** command you will enter into the **banana** directory from **cd_commands** directory.  
+Also, you can see in below Fig-4 it has 2 paths displayed in it they are:  
+Path-1: I have used **pwd** in source file to check the path where you are currently in.  
+Path-2: I have used **pwd** in source file to check the path after using **cd dir_1/dir_2/dir_3** command.
 
 ![cd-sub (1)](https://user-images.githubusercontent.com/110398433/184858514-48072e4f-0611-4e7d-b648-dec45b23195f.png)
 
-         Fig-4:
+         Fig-4: Usage of cd dir_1/dir_2/dir_3 command.
 
 ![cd_sub_gif](https://user-images.githubusercontent.com/110398433/184477934-85378282-361c-454f-969f-901112f69101.gif)
 
-          GIF-3: This is for cd dir_1/dir_2/dir_3 command.
+          GIF-3: giphy for cd dir_1/dir_2/dir_3 command.
 
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
 
 
 ## cd ~
 
 This command is used to change directory to the home directory from current directory.
 
-In the below Fig-5 
+In the below Fig-5 you can see that by using **cd ~** command you will enter into the home directory (i.e,**/home/johnshahid** this home path is for me) from **banana** directory.  
+Also, you can see in below Fig-5 it has 2 paths displayed in it they are:  
+Path-1: I have used **pwd** in source file to check the path where you are currently in.  
+Path-2: I have used **pwd** in source file to check the path after using **cd ~** command.
 
 ![cd_home](https://user-images.githubusercontent.com/110398433/184854736-e8b32b65-c6e2-4853-ab11-c230150631da.png)
 
-          Fig-5:
+          Fig-5: Usage of cd ~ command.
 
 ![cd_home_gif](https://user-images.githubusercontent.com/110398433/184853444-04a408e5-7dc5-4748-a1a0-0455c2dc3019.gif)
 
-          GIF-4: This is for cd ~ command.
+          GIF-4: giphy for cd ~ command.
 
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd_home.csh
 
 
 ## cd /
 
 This command is used to change directory to the Root Directory from current directory.
 
-In the below Fig-6 you can see that by using **cd /** command you will enter into the root directory (i.e,**/**) directory from **banana** directory.  
+In the below Fig-6 you can see that by using **cd /** command you will enter into the root directory (i.e,**/**) from **banana** directory.  
 Also, you can see in below Fig-6 it has 2 paths displayed in it they are:  
 Path-1: I have used **pwd** in source file to check the path where you are currently in.  
 Path-2: I have used **pwd** in source file to check the path after using **cd /** command.  
@@ -105,9 +118,9 @@ Path-2: I have used **pwd** in source file to check the path after using **cd /*
 
 ![cd_root_gif](https://user-images.githubusercontent.com/110398433/184472407-580411ad-0d56-409d-b900-4f02f8fa8f4d.gif)
 
-          GIF-5: giphy of cd / command.
+          GIF-5: giphy for cd / command.
 
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd_root.csh
 
 
 ## cd -
@@ -128,7 +141,7 @@ Path-3: I have used **pwd** in source file to check the path after using **cd -*
 
           GIF-6: giphy for cd - command.
 
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd_jump_previous.csh
 
 
 ## cd -p directory_name
@@ -148,7 +161,7 @@ Path-2: After using **cd -p directory_name** command it has worked as **pwd**.
 
           GIF-7: giphy for cd -p directory_name command.
 
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd_path_and_enter.csh
 
 
 ## cd Directory\ name
@@ -168,7 +181,11 @@ Path-2: I have used **pwd** in source file to check the path after entering into
 
           GIF-8: giphy for cd directory\ name command.
 
-https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd%20.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd_dir_space.csh
+
+
+
+
 
 
 
