@@ -37,7 +37,7 @@ Sr No. | Vim commands | Description
 19|G | go to the last   line of the document
 20|zz | center   cursor on screen
 
-## 2) cut and paste
+## 2) cut and paste:
 Sr No. | Vim commands | Description
 | --| -- | --
 1|yy | yank (copy) a line
@@ -57,7 +57,7 @@ Sr No. | Vim commands | Description
 15|d$/D | delete (cut) to the end of the line
 16|x | delete (cut) character
 
-## 3) Insert mode - inserting / appending the text
+## 3) Insert mode - inserting / appending the text:
 Sr No. | Vim commands | Description
 | --| -- | --
 1|i | insert before the cursor
@@ -69,7 +69,7 @@ Sr No. | Vim commands | Description
 7|ea | insert (append) at the end of the word
 8|Esc | exit insert mode
 
-## 4) Global
+## 4) Global:
 Sr No. | Vim commands | Description
 | --| -- | --
 1|:h[elp] keyword | open help for keyword
