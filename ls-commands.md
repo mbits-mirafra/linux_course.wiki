@@ -172,9 +172,8 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
  
 ls -ltr command  will sort the list by displaying recently modified files at bottom.
 
-![ls -ltr](https://user-images.githubusercontent.com/110448382/183674922-26ebae3a-8eb6-443e-a48c-c28131cd78c7.png)
+![ls-ltr](https://user-images.githubusercontent.com/110448382/184877763-b08c0c84-2f34-40b4-a672-85734b57ea34.png)
 
-![ls -ltr](https://user-images.githubusercontent.com/110448382/183675073-8a95229e-b82a-40f0-9880-6a142e9ec676.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-ltr.csh
 
