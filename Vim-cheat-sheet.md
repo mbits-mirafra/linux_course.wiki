@@ -57,5 +57,18 @@ Sr No. | Vim commands | Description
 15|d$/D | delete (cut) to the end of the line
 16|x | delete (cut) character
 
+## 3) Insert mode - inserting / appending the text
+Sr No. | Vim commands | Description
+| --| -- | --
+1|i | insert before the cursor
+2|I | insert at the beginning of the line
+3|a | insert (append) after the cursor
+4|A | insert (append) at the end of the line
+5|o | append (open) a new line below the current line
+6|O | append (open) a new line above the current line
+7|ea | insert (append) at the end of the word
+8|Esc | exit insert mode
+
+
 
 
