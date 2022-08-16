@@ -41,9 +41,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 
 ls * command to list the contents of the directory with its sub-directories.
 
-![ls star](https://user-images.githubusercontent.com/110448382/183617744-fda688c7-178e-4a22-bf58-0d8b42402ceb.png)
 
-![ls star](https://user-images.githubusercontent.com/110448382/183617792-ef33c380-9cb8-497e-86fa-e869af8d9372.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_all.csh
 
