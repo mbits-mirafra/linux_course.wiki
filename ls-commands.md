@@ -1,5 +1,7 @@
 # ls Command and it’s variations
 
+The below figure represents the ls command variations.
+
 ![ls commands variations](https://user-images.githubusercontent.com/110448056/184237931-e70d410e-084f-4c69-bf11-6f632b4583ab.png)
                            
                                  **Figure.1.Representation of ls command variation** 
@@ -33,8 +35,13 @@
 The ls command is used to list files or directories in Linux and other Unix-based operating systems. 
 Just like you navigate in your File explorer with a GUI, the ls command allows you to list all files or directories in the current directory by default, and further interact with them via the command line.
 
+The below figure shows output of ls command, which indicates directory in orange box and files in yellow files.
+
 
 ![ls](https://user-images.githubusercontent.com/110448382/184329485-984ec3c5-1d04-45fb-8bb5-88e5cb69faca.png)
+
+The below GIF shows the whole process from sourcing scripting file till the output. 
+
 ![ls](https://user-images.githubusercontent.com/110448382/184329571-13b15ebd-6516-4744-ad54-c94b4639e883.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls.csh
