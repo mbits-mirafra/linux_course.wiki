@@ -93,7 +93,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.c
 
 This command is used to change directory to the Root Directory
 
-![cd_root_new](https://user-images.githubusercontent.com/110398433/184472397-ae41aeb5-1ecd-48a6-8081-2f6a0430b54c.png)
+![cd-root (1)](https://user-images.githubusercontent.com/110398433/184859129-fdba1f90-3814-4ad0-9b1d-69f558fc750b.png)
+
 
          Fig-3:
 
