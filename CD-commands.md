@@ -122,7 +122,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.c
 
 This command is used to represent the path link from the root.
 
-![cd_path_png (1)](https://user-images.githubusercontent.com/110398433/184475474-2538411d-1ddc-4855-8177-a28d4ae9eac4.png)
+![cd-path (1)](https://user-images.githubusercontent.com/110398433/184859846-724b64dc-d7a1-4a2a-89b6-969613b074d9.png)
+
 
 
 ![cd_path_gif](https://user-images.githubusercontent.com/110398433/184475485-0a5b7588-ce44-4439-9308-96804c3771a3.gif)
