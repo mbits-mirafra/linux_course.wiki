@@ -60,7 +60,8 @@ This command is for going into multiple sub directories inside a directory.
 
 In the below figure we can see that
 
-![cd_sub_dir](https://user-images.githubusercontent.com/110398433/184477841-36631da1-1580-436d-821a-67583fde96a6.png)
+![cd-sub (1)](https://user-images.githubusercontent.com/110398433/184858514-48072e4f-0611-4e7d-b648-dec45b23195f.png)
+
 
 ![cd_sub_gif](https://user-images.githubusercontent.com/110398433/184477934-85378282-361c-454f-969f-901112f69101.gif)
 
