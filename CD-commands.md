@@ -109,21 +109,21 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 
 ## cd -
 
-This command is used for go back to previous state where you came from.
+This command is used for go back to previous state where you came from.  
 
-In the below Fig-7 you can see that by using **cd -** command you will enter into the **cd_commands** directory from **banana** directory.
-Also, you can see in below Fig-7 it has 3 paths displayed because:
-Path-1: I have used **pwd** in source file to check the path where you are currently in.
-Path-2: I have used **pwd** in source file after entering into sub directories by using **cd dir_1/dir_2** command.
-Path-3: I have used **pwd** in source file to check the path after using **cd -** command.
+In the below Fig-7 you can see that by using **cd -** command you will enter into the **cd_commands** directory from **banana** directory.  
+Also, you can see in below Fig-7 it has 3 paths displayed because:  
+Path-1: I have used **pwd** in source file to check the path where you are currently in.  
+Path-2: I have used **pwd** in source file after entering into sub directories by using **cd dir_1/dir_2** command.  
+Path-3: I have used **pwd** in source file to check the path after using **cd -** command.  
 
 ![cd -jump_previous (1)](https://user-images.githubusercontent.com/110398433/184857366-c43d63ef-e4b5-43a9-837e-2370af6f2c0e.png)
 
-          Fig-7: Usage of **cd -** command.
+          Fig-7: Usage of cd - command.
 
 ![cd_jump_previous_gif](https://user-images.githubusercontent.com/110398433/184473038-246452ba-86f0-460c-ab3d-c80c5cf3ec10.gif)
 
-          GIF-6: giphy for **cd -** command.
+          GIF-6: giphy for cd - command.
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.csh
 
