@@ -1,7 +1,8 @@
 # ls Command and it’s variations
 
 ![ls commands variations](https://user-images.githubusercontent.com/110448056/184237931-e70d410e-084f-4c69-bf11-6f632b4583ab.png)
-                          **   Figure.1.Representation of ls command variation**` 
+                           
+                                 **Figure.1.Representation of ls command variation** 
 
 ## ****ls commands cheat sheet****
 
@@ -22,6 +23,8 @@
 | ls /                                     | Display the contents under root directory                                             |
 | ls ~                                       | List the contents under home directory                                                |
 
+                                            Tabular column.1.ls command cheat sheet
+
 
 ----
 
@@ -29,6 +32,7 @@
 
 The ls command is used to list files or directories in Linux and other Unix-based operating systems. 
 Just like you navigate in your File explorer with a GUI, the ls command allows you to list all files or directories in the current directory by default, and further interact with them via the command line.
+
 
 ![ls](https://user-images.githubusercontent.com/110448382/184329485-984ec3c5-1d04-45fb-8bb5-88e5cb69faca.png)
 ![ls](https://user-images.githubusercontent.com/110448382/184329571-13b15ebd-6516-4744-ad54-c94b4639e883.gif)
