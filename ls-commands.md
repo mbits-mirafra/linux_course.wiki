@@ -32,7 +32,8 @@ The below figure represents the ls command variations.
 
 ## ******ls******
 
-ls-listing  
+ls-listing 
+ 
 The ls command is used to list files or directories in Linux and other Unix-based operating systems. 
 Just like you navigate in your File explorer with a GUI, the ls command allows you to list all files or directories in the current directory by default, and further interact with them via the command line.
 
@@ -53,8 +54,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ---
 
 ## ****ls*****
-
-*  - all   
+   
 ls * command to list the contents of the directory with its sub-directories.
 
 The below figure shows output of ls *, which indicates directory in orange box and files in yellow box.
@@ -71,6 +71,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ## ****ls -a****
 
 a - hidden files  
+
 The ls -a command to list files or directories including hidden files or directories. In Linux, anything that begins with a . is considered a hidden file.
 
 The below figure shows output of ls -a, which indicates directory in orange box, files in yellow box and hidden files in brown box.
@@ -87,6 +88,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ## ****ls -l****
 
 l - long listing of content  
+
 ls -l  command to list the contents of the directory in a table format with the below information,
 *  owner of the content
 *  size of the content in bytes
@@ -108,6 +110,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 
 l - long listing the content  
 a - hidden files   
+
 The ls -la command to list files or directories in a table format with extra information including hidden files or directories.
 
 The below figure shows the output of ls -la, where we get the list of files and directories including hidden files.
@@ -127,6 +130,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 
 l - long listing of the content  
 h - file size in human readable format  
+
 ls -lh command to list the files or directories in the same table format above, but with another column representing the size of each file/directory.
 
 The below figure shows the ls -lh output, where we get the file size in human readable format.
@@ -143,6 +147,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ## **ls -d * /**
 
 d - directory   
+
 ls -d */ command to list only directories.  
 
 The below figure shows the output for ls -d */ command, where it will display only directories.
@@ -160,6 +165,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ## ****ls -R****
 
 R - list all directory and sub-directory.   
+
 ls -R command to list all files and directories with their corresponding subdirectories down to the last file.
 
 The below figure shows the output for ls -R command, where it will display directories and sub-directories including last file.
@@ -176,6 +182,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ## ****ls -r****
 
 r - reverse order   
+
 ls -r command displays the list in reverse order.
 
 The below figure shows the output for ls -r command, where the files will be sorting based in alphabetical reverse order.
@@ -192,6 +199,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ## ****ls -S****
  
 S - display size  
+
 ls -S command displays the file list according to their sizes.
 
 The below figure shows the output of ls -S command, where it displays the files and directories with their sizes.
@@ -209,6 +217,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
  
 l - long listing of the content  
 t - sort list based on time  
+
 ls -lt command  will sort the list by displaying recently modified files at top.
 
 The below figure shows the output for ls -lt command, where it will display the file in long listing format with recently modified files at the top. 
@@ -227,6 +236,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 l - long listing of the content  
 t - sorting based on time  
 r - reverse order   
+
 ls -ltr command  will sort the list by displaying recently modified files at bottom.
 
 ![ls-ltr](https://user-images.githubusercontent.com/110448382/184877763-b08c0c84-2f34-40b4-a672-85734b57ea34.png)
@@ -241,6 +251,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ## ****ls /****
 
 / - root directory   
+
 ls / command to list the contents of the root directory.
 
 ![ls_root](https://user-images.githubusercontent.com/110448382/184866539-f59baeb9-2fdb-4f46-b62c-b2aef8f61f96.png)
@@ -255,6 +266,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ## ****ls~****
  
 ~ - home directory  
+
 ls ~ command to list the contents of the home directory.
 
 ![ls_home](https://user-images.githubusercontent.com/110448382/184866604-96d9b39b-7773-420c-be8f-3ed344f1c20d.png)
