@@ -2,7 +2,7 @@
 **Note:-** vim and gvim both are similar but gvim is GUI version of vim editor.
 
 **Step-1:-** run the following command from terminal.
- **command:-** gvim example.txt    (genral format:- vim filename.extension)
+ **command:-** vim example.txt    (genral format:- vim filename.extension)
 ![vim1](https://user-images.githubusercontent.com/110448056/184855090-8e847ca4-156f-4093-b499-0de49843786a.png)
 **Step-2:-** vi editor window will open and it will looks like picture given below.
 ![vim2](https://user-images.githubusercontent.com/110448056/184855553-654024a1-8d8a-4b91-81ba-94f7073d5813.png)
