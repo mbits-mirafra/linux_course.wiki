@@ -20,7 +20,7 @@ git branch | Display   the branches along with it mark the asterisk (*)shows tha
 git branch   –d <branch_name> | It will   delete the branch from local
 git merge   --abort | It is used   to get-out from the merging
 git merge | It will   merge the branch to the current branch
-git push | After the   commit changes we can push the content to github.
+git push origin <branch name> | After the   commit changes we can push the content to github.
 git pull | We can get   the updated details of Repository to the server/local
 git fetch | Fetches a   specific branch, from the repository Leave off to fetch all remote reference.
 git branch   -all | To git all   branches of repository
@@ -28,7 +28,4 @@ git push   origin --delete <branch name> | It will   remove branch from server.
 
 
 
-<!--EndFragment-->
-</body>
-
-</html>
+<
