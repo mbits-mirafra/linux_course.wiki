@@ -94,15 +94,18 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd~.c
 
 This command is used to change directory to the Root Directory from current directory.
 
-In the below Fig-6
+In the below Fig-6 you can see that by using **cd /** command you will enter into the root directory (i.e,**/**) directory from **banana** directory.  
+Also, you can see in below Fig-6 it has 2 paths displayed in it they are:  
+Path-1: I have used **pwd** in source file to check the path where you are currently in.  
+Path-2: I have used **pwd** in source file to check the path after using **cd /** command.  
 
 ![cd-root (1)](https://user-images.githubusercontent.com/110398433/184859129-fdba1f90-3814-4ad0-9b1d-69f558fc750b.png)
 
-          Fig-6:
+          Fig-6: Usage of cd / command.
 
 ![cd_root_gif](https://user-images.githubusercontent.com/110398433/184472407-580411ad-0d56-409d-b900-4f02f8fa8f4d.gif)
 
-          GIF-5:
+          GIF-5: giphy of cd / command.
 
 https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 
@@ -112,7 +115,7 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 This command is used for go back to previous state where you came from.  
 
 In the below Fig-7 you can see that by using **cd -** command you will enter into the **cd_commands** directory from **banana** directory.  
-Also, you can see in below Fig-7 it has 3 paths displayed because:  
+Also, you can see in below Fig-7 it has 3 paths displayed in it they are:  
 Path-1: I have used **pwd** in source file to check the path where you are currently in.  
 Path-2: I have used **pwd** in source file after entering into sub directories by using **cd dir_1/dir_2** command.  
 Path-3: I have used **pwd** in source file to check the path after using **cd -** command.  
@@ -133,6 +136,9 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-.c
 This command is used to change directory to specified directory from current directory and also provides the path starting from root directory till the directory where you are currently in.
 
 In the below Fig-8 you can see that by using **cd -p banana** command you will enter into the **banana** directory from **apple** directory and it will also show you the path without using pwd command.
+Also, you can see in below Fig-8 it has 2 paths displayed in it they are:  
+Path-1: I have used **pwd** in source file to check the path where you are currently in.  
+Path-2: After using **cd -p directory_name** command it has worked as **pwd**.  
 
 ![cd-path (2)](https://user-images.githubusercontent.com/110398433/184860102-59b54112-5d0a-4412-bb7c-ace8baf6ee74.png)
 
