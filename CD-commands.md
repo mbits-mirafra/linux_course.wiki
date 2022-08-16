@@ -6,7 +6,7 @@
 
 ![cd dia](https://user-images.githubusercontent.com/110509375/183611800-64d03b66-adb8-4ea4-800e-8a4f2322b623.jpg)
 
-         Fig-1: These are all the variations that you have in "cd" command.
+         **Fig-1:** These are all the variations that you have in "cd" command.
 
 ## **Cheat Sheet for all variations of "cd" commands:**
 
@@ -27,12 +27,11 @@
 
 This command is used to get into a directory from your current directory only if the directory already created. 
 
+In the below Fig-2 you can see that by using **cd fruits** command you will enter into the fruits directory from **cd_commands** directory.
+
 ![cd -dir (2)](https://user-images.githubusercontent.com/110398433/184856674-6e1e25c4-9f5d-4bf6-8008-a6befb58827a.png)
 
-
-
-
-          Fig-2: 
+          **Fig-2:** Working of cd Directory_name command
 
 ![cd_gif](https://user-images.githubusercontent.com/110398433/184478276-32cef213-b44c-459d-ab42-cbe106d5f3ce.gif)
 
