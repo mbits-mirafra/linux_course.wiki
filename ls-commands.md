@@ -4,7 +4,7 @@ The below figure represents the ls command variations.
 
 ![ls commands variations](https://user-images.githubusercontent.com/110448056/184237931-e70d410e-084f-4c69-bf11-6f632b4583ab.png)
                            
-                                 **Figure.1.Representation of ls command variation** 
+                                       Figure.1.Representation of ls command variation
 
 ## ****ls commands cheat sheet****
 
@@ -39,6 +39,8 @@ The below figure shows output of ls command, which indicates directory in orange
 
 
 ![ls](https://user-images.githubusercontent.com/110448382/184329485-984ec3c5-1d04-45fb-8bb5-88e5cb69faca.png)
+
+                                               Figure.2. ls output
 
 The below GIF shows the whole process from sourcing scripting file till the output. 
 
