@@ -91,9 +91,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
  
 The ls -la command to list files or directories in a table format with extra information including hidden files or directories.
 
-![ls -la](https://user-images.githubusercontent.com/110448382/183618276-121558e9-cd62-4770-8841-60b04bba3c82.png)
-
-![ls -la](https://user-images.githubusercontent.com/110448382/183618321-d0aefe07-fc1f-4261-8823-1e6e2c420551.gif)
+![ls-la](https://user-images.githubusercontent.com/110448382/184884833-82bd07aa-99d6-433f-9da2-a6d657f73309.png)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-la.csh
 
