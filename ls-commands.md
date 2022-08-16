@@ -54,6 +54,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 
 ## ****ls*****
 
+*  - all 
 ls * command to list the contents of the directory with its sub-directories.
 
 The below figure shows output of ls *, which indicates directory in orange box and files in yellow box.
@@ -68,6 +69,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
  
 ## ****ls -a****
 
+a - hidden files
 The ls -a command to list files or directories including hidden files or directories. In Linux, anything that begins with a . is considered a hidden file.
 
 The below figure shows output of ls -a, which indicates directory in orange box, files in yellow box and hidden files in brown box.
@@ -82,6 +84,7 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
  
 ## ****ls -l****
 
+l - long listing of content
 ls -l  command to list the contents of the directory in a table format with the below information,
 *  owner of the content
 *  size of the content in bytes
@@ -92,17 +95,23 @@ The below figure shows the output of ls -l command, where the owner name, file s
 
 ![ls-l](https://user-images.githubusercontent.com/110448382/184865896-7f3d4404-0e8f-4637-887e-8e32ca1707aa.png)
 
-                                                     Figure.5. ls -l output                                                 
+                                                  Figure.5. ls -l output                                                 
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-l.csh
 
 ---
 
 ## ****ls -la****
- 
+
+l - long listing the content
+a - hidden files 
 The ls -la command to list files or directories in a table format with extra information including hidden files or directories.
 
+The below figure shows the output of ls -la, where we get the list of files and directories including hidden files.
+
 ![ls-la](https://user-images.githubusercontent.com/110448382/184884833-82bd07aa-99d6-433f-9da2-a6d657f73309.png)
+
+                                              Figure.6. ls -la Output
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-la.csh
 
@@ -111,20 +120,31 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ---
  
 ## ****ls -lh****
- 
+
+l - long listing of the content
+h - file size in human readable format
 ls -lh command to list the files or directories in the same table format above, but with another column representing the size of each file/directory.
 
+The below figure shows the ls -lh output, where we get the file size in human readable format.
+
 ![ls-lh](https://user-images.githubusercontent.com/110448382/184866022-9659a39f-77f0-4528-854f-2fe1142edc17.png)
+
+                                             Figure.7. ls -lh Output
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-lh.csh
 
 ---
  
 ## **ls -d * /**
- 
+
+d - directory 
 ls -d */ command to list only directories.
 
+The below figure shows the output for ls -d */ command, where it will display only directories.
+
 ![ls-d](https://user-images.githubusercontent.com/110448382/184866253-341447d3-266c-4e34-be41-80498c12445a.png)
+
+                                          Figure.8. ls -d */ Output
 
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-d.csh
@@ -132,22 +152,30 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 ---
  
 ## ****ls -R****
- 
+
+R - list all directory and sub-directory. 
 ls -R command to list all files and directories with their corresponding subdirectories down to the last file.
+
+The below figure shows the output for ls -R command, where it will display directories and sub-directories including last file.
 
 ![ls-R](https://user-images.githubusercontent.com/110448382/184882994-d136264a-6bc1-4ab2-a494-380733ff215d.png)
 
+                                           Figure.9. ls -R Output
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-R.csh
 
 ---
  
 ## ****ls -r****
- 
+
+r - reverse order 
 ls -r command displays the list in reverse order.
+
+The below figure shows the output for ls -r command, where the files will be sorting based in alphabetical reverse order.
 
 ![ls_r](https://user-images.githubusercontent.com/110448382/184866391-6d07f203-dd42-402b-ad75-5a648e38af02.png)
 
+                                           Figure.10. ls -r Output
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-r.csh
 
@@ -155,10 +183,14 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
  
 ## ****ls -S****
  
+S - display size
 ls -S command displays the file list according to their sizes.
+
+The below figure shows the output of ls -S command, where it displays the files and directories with their sizes.
 
 ![ls-S](https://user-images.githubusercontent.com/110448382/184883048-95f599f4-c1e4-481c-8e40-4ccfbf0458b1.png)
 
+                                          Figure.11. ls -S Output
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-S.csh
 
@@ -166,17 +198,25 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
  
 ## ****ls -lt****
  
+l - long listing of the content
+t - sort list based on time
 ls -lt command  will sort the list by displaying recently modified files at top.
+
+The below figure shows the output for ls -lt command, where it will display the file in long listing format with recently modified files at the top. 
 
 ![ls-lt](https://user-images.githubusercontent.com/110448382/184866455-73e10c1b-46cd-4de6-b99a-99a7b0c559b4.png)
 
+                                                  Figure.12. ls -lt Output
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-lt.csh
 
 ---
  
 ## ****ls -ltr****
- 
+
+l - long listing of the content
+t - sorting based on time
+r - reverse order 
 ls -ltr command  will sort the list by displaying recently modified files at bottom.
 
 ![ls-ltr](https://user-images.githubusercontent.com/110448382/184877763-b08c0c84-2f34-40b4-a672-85734b57ea34.png)
