@@ -69,6 +69,13 @@ Sr No. | Vim commands | Description
 7|ea | insert (append) at the end of the word
 8|Esc | exit insert mode
 
-
+## 4) Global
+Sr No. | Vim commands | Description
+| --| -- | --
+1|:h[elp] keyword | open help for keyword
+2|:sav[eas] file | save file as
+3|:clo[se] | close current pane
+4|:ter[minal] | open a terminal window
+5|K | open man page for word under the cursor
 
 
