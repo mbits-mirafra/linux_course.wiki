@@ -105,7 +105,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd
 
 This command is used for knowing the previous state where u came from.
 
-![cd_previous_new](https://user-images.githubusercontent.com/110398433/184473022-c09e8500-1728-4fe3-9506-665458282808.png)
+![cd -jump_previous (1)](https://user-images.githubusercontent.com/110398433/184857366-c43d63ef-e4b5-43a9-837e-2370af6f2c0e.png)
+
 
 
 ![cd_jump_previous_gif](https://user-images.githubusercontent.com/110398433/184473038-246452ba-86f0-460c-ab3d-c80c5cf3ec10.gif)
