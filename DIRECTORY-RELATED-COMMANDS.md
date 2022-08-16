@@ -31,7 +31,8 @@ This command is used simply to create a directory in Linux.
 
 
 
-![sin_dir](https://user-images.githubusercontent.com/106074838/184319249-181be4df-8fc6-4f16-b789-35abdf46fbef.gif)
+![single](https://user-images.githubusercontent.com/106074838/184899880-95d47c87-1dbd-47af-8486-d3c5757d5c8c.gif)  
+
   
 **Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20singlefile.csh
 
@@ -45,7 +46,7 @@ This command is used simply to create a directory in Linux.
 This command is used to create multiple directories with the use of a single command.
 
 
-![mul_dir](https://user-images.githubusercontent.com/106074838/184340409-a1a5dda0-6bdf-4e86-a426-0d1fdf3d1979.gif)    
+   
 **Github lab link: **  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20multipledir.csh
 ***
 
