@@ -29,6 +29,7 @@ This command is used to get into a directory from your current directory only if
 
 ![cd_gif (1)](https://user-images.githubusercontent.com/110398433/184478218-5e4a5d67-2482-4478-9ed2-b81d682c4993.png)
 
+
           Fig-2: 
 
 ![cd_gif](https://user-images.githubusercontent.com/110398433/184478276-32cef213-b44c-459d-ab42-cbe106d5f3ce.gif)
