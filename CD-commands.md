@@ -34,8 +34,7 @@ Path-2: I have used **pwd** in source file to check the path after using **cd di
 
 ![cd -dir (2)](https://user-images.githubusercontent.com/110398433/184856674-6e1e25c4-9f5d-4bf6-8008-a6befb58827a.png)
 
-#### Fig-2: Usage of cd Directory_name command.
-##### Fig-2: Usage of cd Directory_name command.
+> > ##### Fig-2: Usage of cd Directory_name command.
 
 ![cd_gif](https://user-images.githubusercontent.com/110398433/184478276-32cef213-b44c-459d-ab42-cbe106d5f3ce.gif)
 
@@ -55,7 +54,7 @@ Path-2: I have used **pwd** in source file to check the path after using **cd ..
 
 ![cd-go-back (1)](https://user-images.githubusercontent.com/110398433/184858014-e15fb6f1-6cc9-42dd-8aa7-f063a953d489.png)
 
-          #####Fig-3: Usage of cd .. command
+#####Fig-3: Usage of cd .. command
 
 ![cd_go_back_gif](https://user-images.githubusercontent.com/110398433/184472832-ae90ba20-c338-4fcf-a9e2-d39f58026b36.gif)
 
