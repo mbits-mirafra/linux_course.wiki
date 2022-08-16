@@ -11,12 +11,20 @@ pwd -P: Prints the actual path.
 
 A symlink is a symbolic Linux/ UNIX link that points to another file or folder on your computer, or a connected file system. This is similar to a Windows shortcut.
 
+There are two types of symbolic link forms : 
+### Soft link 
 
+Soft links are similar to shortcuts, and can point to another file or directory in any file system.
 
+**link add** : 
 
+***
 
+### Hard link 
 
+Hard links are also shortcuts for files and folders, but a hard link cannot be created for a folder or file in a different file system. These can be created in the following way on Linux and Mac operating systems.
 
+**link add** : 
 
 
 ***
@@ -65,3 +73,4 @@ Use the --help option to see the pwd command help file and the available options
 
 
 ***
+### 
