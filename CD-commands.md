@@ -30,7 +30,7 @@ This command is used to get into a directory from your current directory only if
 In the below Fig-2 you can see that by using **cd fruits** command you will enter into the fruits directory from **cd_commands** directory.
 
 ![cd -dir (2)](https://user-images.githubusercontent.com/110398433/184856674-6e1e25c4-9f5d-4bf6-8008-a6befb58827a.png)
-### Fig-2: 
+          ### Fig-2: 
 
           ### Fig-2: Working of cd Directory_name command
 
