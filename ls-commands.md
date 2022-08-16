@@ -48,6 +48,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![ls](https://user-images.githubusercontent.com/110448382/184910980-2c6fd7d3-7ece-4d70-915a-c167758fe298.gif)
 
+                                               GIF.1. ls Output GIF
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls.csh
 
 
@@ -67,6 +69,8 @@ The below GIF shows the whole process of sourcing ls * scripting file till the f
 
 ![ls_all](https://user-images.githubusercontent.com/110448382/184911096-d21b771a-a2ad-4a54-9b6e-58fc753f96f2.gif)
 
+                                                   GIF.2. ls * Output GIF
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_all.csh
 
 ---
@@ -82,9 +86,12 @@ The below figure shows output of ls -a, which indicates directory in orange box,
 ![ls-a](https://user-images.githubusercontent.com/110448382/184865799-fd1c258e-0f52-49e5-84f0-2e78a158c774.png)
 
                                                     Figure.4. ls -a output
+
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![ls-a](https://user-images.githubusercontent.com/110448382/184911206-4612100b-89e8-4b53-b6de-bec4f9ddffee.gif)
+
+                                                     GIF.3. ls -a Output GIF
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-a.csh
 
@@ -110,6 +117,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![ls-l](https://user-images.githubusercontent.com/110448382/184911286-49c35903-daa3-4a1b-92c9-795a49c7843f.gif)                                          
 
+                                                    GIF.4. ls -l Output GIF
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-l.csh
 
 ---
@@ -130,6 +139,8 @@ The below figure shows the output of ls -la, where we get the list of files and 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![ls-la](https://user-images.githubusercontent.com/110448382/184911367-37abb1aa-2b19-4921-bf90-f7c1a8e7f940.gif)
+
+                                               GIF.5. ls -la Output GIF
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-la.csh
 
@@ -154,6 +165,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![ls-lh](https://user-images.githubusercontent.com/110448382/184911465-af6ca505-6fdb-401e-9b4c-4dedf6e1e47f.gif)
 
+                                               GIF.6. ls -lh Output GIF
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-lh.csh
 
 ---
@@ -171,6 +184,8 @@ The below figure shows the output for ls -d */ command, where it will display on
                                           Figure.8. ls -d */ Output
 
 The below GIF shows the whole process from sourcing scripting file till the output.
+
+                                           GIF.7. ls -d */ Output GIF
 
 ![ls-d](https://user-images.githubusercontent.com/110448382/184911544-18bfc500-2798-4ad5-8652-feb7b97ef886.gif)
 
@@ -195,6 +210,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![ls-R](https://user-images.githubusercontent.com/110448382/184911630-960607a2-5633-4f1a-bda0-a36f91af8fdd.gif)
 
+                                            GIF.8. ls -R Output GIF
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-R.csh
 
 ---
@@ -215,6 +232,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![ls_r](https://user-images.githubusercontent.com/110448382/184911708-8c71fd77-94cb-41c1-900a-ba1f59e870bc.gif)
 
+                                             GIF.9. ls -r Output GIF
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-r.csh
 
 ---
@@ -234,6 +253,8 @@ The below figure shows the output of ls -S command, where it displays the files 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![ls-S](https://user-images.githubusercontent.com/110448382/184911764-1a2426d2-8556-4183-90ec-eb12816162d4.gif)
+
+                                             GIF.10. ls -S Output GIF
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-S.csh
 
@@ -256,6 +277,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![ls-lt](https://user-images.githubusercontent.com/110448382/184911831-93b1bdf3-fc9b-4206-b1b8-8aff3510a47b.gif)
 
+                                                   GIF.11. ls -lt Output GIF
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-lt.csh
 
 ---
@@ -276,6 +299,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![ls-ltr](https://user-images.githubusercontent.com/110448382/184911913-ff0b6cda-b4ec-4312-8c08-78dd61b93b9f.gif)
 
+                                                   GIF.12. ls -ltr Output GIF
+
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-ltr.csh
 
 ---
@@ -294,6 +319,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![ls_root](https://user-images.githubusercontent.com/110448382/184912031-d9e67727-101f-487d-9674-73a45fab8eaa.gif)
 
+                                              GIF.13. ls / Output GIF
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_root.csh
 
@@ -312,6 +338,8 @@ ls ~ command to list the contents of the home directory.
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![ls_home](https://user-images.githubusercontent.com/110448382/184912122-6b803f41-1079-4e39-8b27-5b4d91932ca6.gif)
+
+                                                    GIF.14. ls ~ Output GIF
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_home.csh
 
