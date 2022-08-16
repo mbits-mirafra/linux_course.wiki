@@ -27,7 +27,8 @@
 
 This command is used to get into a directory from your current directory only if the directory already created. 
 
-![cd_gif (1)](https://user-images.githubusercontent.com/110398433/184478218-5e4a5d67-2482-4478-9ed2-b81d682c4993.png)
+![cd -dir (1)](https://user-images.githubusercontent.com/110398433/184856499-70a936fb-d428-498d-81da-b424b1e6a70c.png)
+
 
 
           Fig-2: 
