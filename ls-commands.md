@@ -32,10 +32,11 @@ The below figure represents the ls command variations.
 
 ## ******ls******
 
+ls-listing
 The ls command is used to list files or directories in Linux and other Unix-based operating systems. 
 Just like you navigate in your File explorer with a GUI, the ls command allows you to list all files or directories in the current directory by default, and further interact with them via the command line.
 
-The below figure shows output of ls command, which indicates directory in orange box and files in yellow files.
+The below figure shows output of ls command, which indicates directory in orange box and files in yellow box.
 
 
 ![ls](https://user-images.githubusercontent.com/110448382/184329485-984ec3c5-1d04-45fb-8bb5-88e5cb69faca.png)
@@ -55,8 +56,11 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 
 ls * command to list the contents of the directory with its sub-directories.
 
+The below figure shows output of ls *, which indicates directory in orange box and files in yellow box.
+
 ![ls_all](https://user-images.githubusercontent.com/110448382/184865737-4aedd1a5-33db-4bbf-b1d9-fa36aed7b514.png)
 
+                                                 Figure.3. ls * output
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_all.csh
 
@@ -66,8 +70,11 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 
 The ls -a command to list files or directories including hidden files or directories. In Linux, anything that begins with a . is considered a hidden file.
 
+The below figure shows output of ls -a, which indicates directory in orange box, files in yellow box and hidden files in brown box.
+
 ![ls-a](https://user-images.githubusercontent.com/110448382/184865799-fd1c258e-0f52-49e5-84f0-2e78a158c774.png)
 
+                                                    Figure.4. ls -a output
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-a.csh
 
@@ -81,7 +88,11 @@ ls -l  command to list the contents of the directory in a table format with the 
 *  last modified date / time of the content
 *  file or directory name
 
+The below figure shows the output of ls -l command, where the owner name, file size, modification date and time and file name.
+
 ![ls-l](https://user-images.githubusercontent.com/110448382/184865896-7f3d4404-0e8f-4637-887e-8e32ca1707aa.png)
+
+                                                     Figure.5. ls -l output                                                 
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-l.csh
 
@@ -95,7 +106,7 @@ The ls -la command to list files or directories in a table format with extra inf
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls-la.csh
 
-**NOTE**:- Here ls -l will display contents listwise and ls -la will display hidden contents listwise. so, we can say that ls -la = ls -l + ls -a.
+**NOTE**:- Here ls -l will display contents list wise and ls -la will display hidden contents list wise. so, we can say that ls -la = ls -l + ls -a.
 
 ---
  
