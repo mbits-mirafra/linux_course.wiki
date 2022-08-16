@@ -137,7 +137,8 @@ https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd-p.
 
 This command is used for a directory which has space in between but it is a single directory.
 
-![cd_dir_space](https://user-images.githubusercontent.com/110398433/184473349-519d3f13-0929-497d-a888-70bb11c4e1b9.png)
+![cd-dir-space (1)](https://user-images.githubusercontent.com/110398433/184860640-437b4c5f-6c37-4a13-8639-32f245af6020.png)
+
 
 ![cd_dir_space_gif](https://user-images.githubusercontent.com/110398433/184473364-b886cd73-8102-49f1-9080-8c412c7632b1.gif)
 
