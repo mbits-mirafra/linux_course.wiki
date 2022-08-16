@@ -16,7 +16,7 @@
 
 ![vim4](https://user-images.githubusercontent.com/110448056/184856035-8318eed3-f427-45e6-ada7-6b1bf14f0cf8.png)
 
-**Step-4:-** write the contents in to the file in insert mode and press esc key the type :wq for saving the contents in file and quit.
+**Step-4:-** write the contents into the file in insert mode and press esc key then type :wq for saving the contents in file and quit.
 **Note:-** in esc mode by typing :q! command file closed without saving the contents.
 
 ![vim5](https://user-images.githubusercontent.com/110448056/184857382-868e742e-63de-433f-b298-52a9a1062c1f.png)
