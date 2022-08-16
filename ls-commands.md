@@ -1,6 +1,4 @@
-# Linux ls Command and it’s variations
-
-Linux is one of the most popular Unix based operating systems. It's open source, and is used all over the world across many industries. One amazing feature of the Linux operating system is the Command Line Interface (CLI) which allows users to interact with their computer from a shell.
+# ls Command and it’s variations
 
 ![ls commands variations](https://user-images.githubusercontent.com/110448056/184237931-e70d410e-084f-4c69-bf11-6f632b4583ab.png)
 
@@ -35,18 +33,6 @@ Just like you navigate in your File explorer with a GUI, the ls command allows y
 ![ls](https://user-images.githubusercontent.com/110448382/184329571-13b15ebd-6516-4744-ad54-c94b4639e883.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls.csh
-
-****Steps to run the lab files:****
-
-1. Click on the above GitHub lab link.
-2. Copy the content present in it.
-3. Open the terminal.
-4. Create a file using vim command (Ex: vim ls.csh).
-5. Then paste the copied content and save the file.
-6. Source the file by using source command (Ex: source ls.csh).
-
-
-****Note:**** If user is cloning the linux_course repository means, then creating file is not required.
 
 
 ---
@@ -210,6 +196,10 @@ ls ~ command to list the contents of the home directory.
 ![ls ~](https://user-images.githubusercontent.com/110448382/183619368-a1b5eced-334a-489d-8b6d-81221cb70357.gif)
 
 Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/ls_commands/ls_home.csh
+
+---
+
+## 
  
 
  
