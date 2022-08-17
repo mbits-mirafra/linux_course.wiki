@@ -105,7 +105,8 @@ This command is used if more than 1 file is given. Because of this command, data
 
 In the below Fig-7 you can see that by using this command it does print the file names as precedes and displays two different file contents. It first prints the file name1 and all the contents and prints file name2 and all the contents in it (by default last 10).
 
-![tail_quite_preced_new (1)](https://user-images.githubusercontent.com/110398433/185094781-2707e9d9-fa01-40dd-b918-55992dcbeb30.png)
+![tail_quite_preced_modified (1)](https://user-images.githubusercontent.com/110398433/185153414-44ed5ede-4228-47bc-b125-766d93280efd.png)
+
 
                ### Fig-7: Usage of tail file_name1 file_name2 command.
 
