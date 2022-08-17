@@ -9,20 +9,23 @@ syntax: cp [source file] [destination file]
    
 Example : cp file1.txt file2.txt
     
+The below figure shows the output of cp file1.txt file2.txt, where the file1 content is copied to file2.
+
 ![cp pic](https://user-images.githubusercontent.com/110484152/185111204-99495778-10e8-4024-a9fb-020bb1c979a3.png)
 
-                                        Fig.1. cp command output
+                                          Fig.1. cp command output
 
 The below gif will show how copy command works in linux and copied happens in destination directory from source directory.
  
 ![copy_command](https://user-images.githubusercontent.com/110448056/185128151-c0749588-25d3-458c-b131-aa059dd573a9.gif)
 
-                                        Gif.1. cp command gif
+                                           Gif.1. cp command gif
 
+---
 
 ## **cp -r**  
  
- cp -r command copies all files of the source files to the destination files, creating any files when  needed. 'r'used  to indicate the recursive copying of directories.    
+cp -r command copies all files of the source files to the destination files, creating any files when  needed. 'r'used  to indicate the recursive copying of directories.    
 
 
 syntax: cp -r [source file] [destination file]  
@@ -31,17 +34,18 @@ Example: cp -r [source file] [destination file]
   
 **Note:-** If the Destination file doesn’t exist, cp creates it and copies content of source file recursively. If the destination file exists then copy the contents  of source file  to destination file.
 
-----
 
 The below figure shows the recursive copy operation and it's output.
+
 ![cp-r](https://user-images.githubusercontent.com/110448056/185145746-a127654e-b664-45e5-8003-fb2cb928987c.png)
 
                                        Fig.1. cp -r command output
 
 The below gif shows the how cp -r command copies the contents from source directory to destination directory.
-![cp-r_command](https://user-images.githubusercontent.com/110448056/185155791-a9a72711-7a97-4528-96f0-923dd3da8764.gif)
 
-                                       Gif.1. cp -r command 
+[cp-r_command](https://user-images.githubusercontent.com/110448056/185155791-a9a72711-7a97-4528-96f0-923dd3da8764.gif)
+
+                                              Gif.1. cp -r command 
 
 ---
 
