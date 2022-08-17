@@ -50,6 +50,7 @@ head -v [file _name]
 
 
 ![gif-verbose (3)](https://user-images.githubusercontent.com/110509375/185115853-c756521e-0dfb-443c-be07-df52130ce374.gif)
+## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_verbose.csh
 
 
 
