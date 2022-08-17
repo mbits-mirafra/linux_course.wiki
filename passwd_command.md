@@ -14,7 +14,11 @@ passwd variations:
 
 ## **passwd -l username**
 
+![passwd-l-final](https://user-images.githubusercontent.com/110411714/185076007-d10b13e2-de2e-41ae-9c1e-27409c010ebb.png)
+
 ## **passwd -u username**
+
+![passwd-u-final](https://user-images.githubusercontent.com/110411714/185075746-c7be9ae7-f94d-41a3-8ffb-e99ef570ce40.png)
 
 ## **passwd -d username**
 
