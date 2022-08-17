@@ -45,7 +45,7 @@ The below gif shows the how cp -r command copies the contents from source direct
 
 [cp-r_command](https://user-images.githubusercontent.com/110448056/185155791-a9a72711-7a97-4528-96f0-923dd3da8764.gif)
 
-                                            GIF.2. cp -r command 
+                                            GIF.2. cp -r command gif 
 
 ---
 
