@@ -11,6 +11,7 @@ passwd variations:
 
 ## **passwd -k username**
 
+
 ## **passwd -l username**
 
 ## **passwd -u username**
@@ -29,16 +30,8 @@ passwd variations:
 
 ## **passwd -S username**
 
-shows the account evans was created on 7th September 2020 and has a password set with SHA512 encryption.
+shows the account evans was created on 7th September 2020 and has a password set with SHA512 encryption.  
 
-<html>
-<body>
-<!--StartFragment-->
+![passwd-s-final](https://user-images.githubusercontent.com/110411714/185066270-e4e24a86-a759-4f1e-ac9d-5da5691f6f9e.png)
 
-passwd -S evans
---
-  | evans PS 2020-09-07 0 99999 7 -1 (Password set, SHA512 crypt.)
-
-<!--EndFragment-->
-</body>
-</html>
+          Fig-1:
