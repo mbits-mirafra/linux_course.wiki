@@ -16,7 +16,7 @@ The below figure shows the blank terminal screen and it shows the clear command 
 
                                             Fig.1. clear command output
 
-The below GIF shows the whole process of sourcing scripting fill till the output, here if the user enter clear command means the terminal gets cleared.
+The below GIF shows the whole process of sourcing scripting file till the output, here if the user enter clear command means the terminal gets cleared.
 
 ![clear_command](https://user-images.githubusercontent.com/110448056/185119761-e3517f6d-0a74-4271-b219-1f49327c6d1e.gif)
 
