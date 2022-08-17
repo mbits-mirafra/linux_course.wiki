@@ -61,6 +61,8 @@ head -q [file _name]
 
 ![gif-quiet](https://user-images.githubusercontent.com/110509375/185098356-c58565aa-100f-4b27-bf84-ce18a64eaa79.gif)
 
+## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_quiet.csh
+
 
 
 
