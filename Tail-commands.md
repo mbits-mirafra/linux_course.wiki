@@ -127,14 +127,16 @@ This command is used only if 1 file is given. By using this option, data from th
 
 In the below Fig-8 you can see that by using this command you can first display the corresponding file name and the contents in it (by default last 10).
 
-![tail_verbose (1)](https://user-images.githubusercontent.com/110398433/185153834-0e232981-34f3-45c5-a1b1-caefbd8383db.png)
+![tail_verbose (1)](https://user-images.githubusercontent.com/110398433/185196261-31ae37f2-0d5a-403f-8614-5e878bc3002f.png)
 
 
-              ### Fig-8: Usage of tail file_name1 file_name2 command.
 
-![tail_verbose_gif](https://user-images.githubusercontent.com/110398433/185096241-044bd094-ec42-4fab-b2b1-89642cfbaa28.gif)
+              ### Fig-8: Usage of tail -v file_name command.
 
-               GIF-7: giphy for tail file_name1 file_name2 command.
+![tail_verbose_gif](https://user-images.githubusercontent.com/110398433/185196398-5d1e4fa5-2e04-4516-9254-573e1d8e89bc.gif)
+
+
+               GIF-7: giphy for tail -v file_name command.
 
 
 ## tail --version
@@ -143,17 +145,67 @@ This command is used to display the version of tail which is currently running o
 
 In the below Fig-9 you can see that by using this command we can see the tail version running on my system.
 
-![tail_version (1)](https://user-images.githubusercontent.com/110398433/185154792-646de1b6-692c-4517-b382-6710751f6304.png)
-
-                 ### Fig-9: Usage of tail file_name1 file_name2 command.
-
-![tail_version_gif](https://user-images.githubusercontent.com/110398433/185154976-651247e7-1055-4ee5-bc18-2a1bcd9566fa.gif)
+![tail_version (1)](https://user-images.githubusercontent.com/110398433/185196314-da9ef4cb-da18-467c-8bef-d5aa14028f2a.png)
 
 
-               GIF-8: giphy for tail file_name1 file_name2 command.
+                 ### Fig-9: Usage of tail --version command.
+
+![tail_version_gif](https://user-images.githubusercontent.com/110398433/185196604-1073e308-2871-4739-91bc-9418b778b169.gif)
 
 
-          
+
+               GIF-8: giphy for tail --version command.
+
+
+## tail --help
+
+This command is used to display all possible variations of tail command.
+
+In the below Fig-10 you can see that by using this command we can see all possible variations of tail command.
+
+![tail_help](https://user-images.githubusercontent.com/110398433/185197457-1fcd6185-51da-4e31-b6ce-2e9485c52711.png)
+
+                ### Fig-10: Usage of tail --help command.
+
+![tail_help_gif](https://user-images.githubusercontent.com/110398433/185197656-154748c8-8cd6-4c60-8b8d-96e55b310808.gif)
+
+                GIF-9: giphy for tail --help command.
+
+
+## Tail, Head and pipe
+
+This command is application based usage of tail command.
+
+In the below fig-11 you can see that first head -7 command is used so that it takes first seven lines from the file and piped to tail -3 i.e, the first seven lines are given as input to tail command and tail -3 command takes last three lines from those seven lines and is routed(saved in) to list.txt. Now if you give cat list.txt it will have only last 3 lines.
+
+
+![tail_pipe (1)](https://user-images.githubusercontent.com/110398433/185199226-6e06f745-708d-4178-8d1c-81865f343118.png)
+
+ 
+               ### Fig-11: Application usage using Head and pipe concept
+
+![tail_pipe_gif](https://user-images.githubusercontent.com/110398433/185199600-78c4aafa-70f2-4f57-89ca-84bf3cbbeb6c.gif)
+
+               GIF-10: giphy for tail application.
+
+
+
+
+## Errors
+
+Please check the syntax before pressing enter button. If the syntax is wrong it will show error as below.
+
+![tail_error](https://user-images.githubusercontent.com/110398433/185198019-79a50175-1b1d-41f5-893e-fbd89206dfe4.png)
+
+               ### Fig-12: Syntax error of tail command.
+
+## Solution
+Please look out for spellings and spaces between the words.
+
+![tail_error_gif](https://user-images.githubusercontent.com/110398433/185198385-a4a61143-ec86-462c-9d9c-f5b8da9c3743.gif)
+
+               GIF-11: giphy for solution for syntax error of tail command.
+
 
 
 
