@@ -6,6 +6,8 @@
 * "rm" stands for remove .
 * rm command is used to remove objects such as files, directories, symbolic links and so on from the file system like UNIX. 
 _ Example: _rmdir manipal_b6_dummy_  _
+![rm_single](https://user-images.githubusercontent.com/106074838/185116245-ff0628c4-5766-4324-92e3-c638e490e322.gif)  
+
 **lab add** -
 
 
@@ -16,6 +18,8 @@ _ Example: _rmdir manipal_b6_dummy_  _
 * This command is use to delete the multiple directories .   
 _ Example: _rm -rf manipal_b5_dummy manipal_b6_dummy_   _
  _Here, manipal_b5_dummy and manipal_b6_dummy directories are deleted.  _
+
+![rm_mul](https://user-images.githubusercontent.com/106074838/185121271-6b475f82-f391-4e72-952a-2d3856172b97.gif)  
 
 **lab add **
 
@@ -31,6 +35,7 @@ _ Example: _rm -rf manipal_b5_dummy manipal_b6_dummy_   _
 _Example: _rm -f myfile.txt yourfile.txt_   _
 _Here, files named myfile.txt and yourfile.txt both files will be deleted.  _
 
+
 **lab add**
 
 ***
@@ -38,13 +43,8 @@ _Here, files named myfile.txt and yourfile.txt both files will be deleted.  _
 ## 4. **rm -d dir_name** - 
 This command is used to delete the empty directories only.  
 _Example: _rm -d linux_basics_   _
+![rm_empty](https://user-images.githubusercontent.com/106074838/185127387-adab4804-d1c8-452c-b408-fa00d4f2cc5e.gif)  
+
   **lab add**
-
-***
-
-
-## 5. **rm -i file_name** -
- Like in "cp", the -i option makes the command ask the user for confirmation before removing each file, you have to press y for confirm deletion, any other key leaves the file un-deleted.
-**lab add**
 
 ***
