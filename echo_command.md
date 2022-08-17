@@ -3,9 +3,7 @@ echo command in linux used to display line of text/string that are passed as an 
 text to the screen. 
 
 ## echo  command and its variations
-![1s](https://user-images.githubusercontent.com/110484152/185010721-cfb733f8-e1b9-4090-87c2-7a7ab1a58584.png)
-
-1. Displaying a string
+![2](https://user-images.githubusercontent.com/110484152/185018272-0b4ee620-1e5d-418a-a9ac-6299b380d7d0.png)
    syntax :
 
    echo [option] [string]
