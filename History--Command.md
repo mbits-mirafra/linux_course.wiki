@@ -69,3 +69,16 @@ This command is used to show the previously 5 executed command
 ![history 5](https://user-images.githubusercontent.com/110447489/185210250-1a075c66-75e7-4337-9990-986a1ab47827.gif)  
 
           GIF-3: giphy of history 5 command
+
+# **!<event_number>**  
+
+This command is used to access a particular command from history .
+
+  In this below Fig-4 you can see the when we type history 5 then previously 5 executed command is list out  
+  with event number . 100 event number have ls command so, when we type !100 then ls command is executed  
+
+![! 100](https://user-images.githubusercontent.com/110447489/185229629-52e0fa9d-4ad5-471c-a565-ebee8c183d54.jpg)
+
+
+          Fig-4: Usage of the !<event_num> 
+
