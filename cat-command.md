@@ -23,7 +23,8 @@ The below figure shows the output of cat file1.txt, where the file1.txt content 
 The below figure shows the output of cat file1.txt >> file2.txt, where the output of cat file1.txt will be routed to file2.
 
 ![cat display3](https://user-images.githubusercontent.com/110412474/185102450-af36e68f-99dd-470e-97df-e54618f60e97.png)
-                      Fig.2 Routing the content of file1.txt to file2.txt        
+                     
+                    Fig.2 Routing the content of file1.txt to file2.txt        
                      
 
 The below GIF shows the process of sourcing scripting file and running cat command with routing that output to another file, file2.txt.  
