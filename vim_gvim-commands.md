@@ -6,20 +6,29 @@
 
 ![vim1](https://user-images.githubusercontent.com/110448056/184855090-8e847ca4-156f-4093-b499-0de49843786a.png)
 
+                                                       Figure.1. Creating vim file
+
 
 **Step-2:-** vi editor window will open and it will looks like picture given below.
 
 ![vim2](https://user-images.githubusercontent.com/110448056/184855553-654024a1-8d8a-4b91-81ba-94f7073d5813.png)
+
+                                                       Figure.2. vim editor window
 
 
 **Step-3:-** go to insert mode by pressing i from the keyboard.
 
 ![vim4](https://user-images.githubusercontent.com/110448056/184856035-8318eed3-f427-45e6-ada7-6b1bf14f0cf8.png)
 
+                                                       Figure.3. vim editor in insert mode
+
+
 **Step-4:-** write the contents into the file in insert mode and press esc key then type :wq for saving the contents in file and quit.
 **Note:-** in esc mode by typing :q! command file closed without saving the contents.
 
 ![vim5](https://user-images.githubusercontent.com/110448056/184857382-868e742e-63de-433f-b298-52a9a1062c1f.png)
+
+                                                       Figure.4. Content in file and save  
 
 # vim/gvim commands cheat sheet:
 ## 1) cursor movement:
@@ -46,6 +55,9 @@ Sr No. | Vim commands | Description
 19|G | go to the last   line of the document
 20|zz | center   cursor on screen
 
+                                             Tabular column.1. vim/gvim command cheat sheet
+
+
 ## 2) cut and paste:
 Sr No. | Vim commands | Description
 | --| -- | --
@@ -66,6 +78,9 @@ Sr No. | Vim commands | Description
 15|d$/D | delete (cut) to the end of the line
 16|x | delete (cut) character
 
+                                               Tabular column.2. cut and paste command cheat sheet
+
+
 ## 3) Insert mode - inserting / appending the text:
 Sr No. | Vim commands | Description
 | --| -- | --
@@ -78,6 +93,9 @@ Sr No. | Vim commands | Description
 7|ea | insert (append) at the end of the word
 8|Esc | exit insert mode
 
+                                                 Tabular column.3. Insert command cheat sheet
+
+
 ## 4) Global:
 Sr No. | Vim commands | Description
 | --| -- | --
@@ -86,5 +104,7 @@ Sr No. | Vim commands | Description
 3|:clo[se] | close current pane
 4|:ter[minal] | open a terminal window
 5|K | open man page for word under the cursor
+
+                                                Tabular column.4. Global command cheat sheet
 
 
