@@ -54,4 +54,8 @@ The below GIF shows the whole process of sourcing the scripting file till the ou
 
                                               GIF.2. unalias gif output
 
+---
+
+****To learn copy command****: https://github.com/muneeb-mbytes/linux_course/wiki/cp_command
+
 
