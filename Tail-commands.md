@@ -127,7 +127,8 @@ This command is used only if 1 file is given. By using this option, data from th
 
 In the below Fig-8 you can see that by using this command you can first display the corresponding file name and the contents in it (by default last 10).
 
-![tail_verbose (1)](https://user-images.githubusercontent.com/110398433/185196261-31ae37f2-0d5a-403f-8614-5e878bc3002f.png)
+![verbose (1)](https://user-images.githubusercontent.com/110398433/185202410-ff25df4d-b70c-402f-b6e7-8b8cfb594e12.png)
+
 
 
 
@@ -145,7 +146,8 @@ This command is used to display the version of tail which is currently running o
 
 In the below Fig-9 you can see that by using this command we can see the tail version running on my system.
 
-![tail_version (1)](https://user-images.githubusercontent.com/110398433/185200996-c2563cf2-ce86-4146-bab5-1213b2bb6a91.png)
+![version (1)](https://user-images.githubusercontent.com/110398433/185202258-948eb6d4-e0df-401f-b013-4d07f7bedeca.png)
+
 
 
 
