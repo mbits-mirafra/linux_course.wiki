@@ -34,6 +34,7 @@ _ Example: _rm -rf manipal_b5_dummy manipal_b6_dummy_   _
 **_Note: -f option of rm command will not work for write-protect directories._**
 _Example: _rm -f myfile.txt yourfile.txt_   _
 _Here, files named myfile.txt and yourfile.txt both files will be deleted.  _
+![rm_file](https://user-images.githubusercontent.com/106074838/185128986-29937eed-899d-4480-b842-f3faf0c730e3.gif)  
 
 
 **lab add**
