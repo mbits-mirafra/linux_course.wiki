@@ -27,9 +27,12 @@ Syntax - mkdir [option] directory_name
 <u>**Commands for creating the directory**
 1. **mkdir directory_name** - 
 This command is used simply to create a directory in Linux.
-The below image ........
+
+  The below figure shows directory is created .
+
 ![mkdir1](https://user-images.githubusercontent.com/110443268/185130270-ed59def7-e4ae-4521-989f-a223273b1ae1.png)
-     **fig.1**
+     
+                                         **Figure.1**   Directory created
 
 
 ![single](https://user-images.githubusercontent.com/106074838/184899880-95d47c87-1dbd-47af-8486-d3c5757d5c8c.gif)  
