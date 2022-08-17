@@ -77,6 +77,7 @@ The below figure shows output of du command, which indicates size in human reada
                                        Figure.4. du -h output
 
 The below GIF shows the whole process from sourcing scripting file till the output.
+
 ![du-h](https://user-images.githubusercontent.com/110448382/185116781-5da36761-2f2a-431e-857d-2f57cda50228.gif)
 
                                         GIF.4. du -h output GIF
