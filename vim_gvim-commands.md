@@ -55,7 +55,7 @@ Sr No. | Vim commands | Description
 19|G | go to the last   line of the document
 20|zz | center   cursor on screen
 
-                                  Tabular column.1. vim/gvim command cheat sheet
+                           Tabular column.1. vim/gvim command cheat sheet
 
 
 ## 2) cut and paste:
@@ -78,7 +78,7 @@ Sr No. | Vim commands | Description
 15|d$/D | delete (cut) to the end of the line
 16|x | delete (cut) character
 
-                                               Tabular column.2. cut and paste command cheat sheet
+                             Tabular column.2. cut and paste command cheat sheet
 
 
 ## 3) Insert mode - inserting / appending the text:
@@ -93,7 +93,7 @@ Sr No. | Vim commands | Description
 7|ea | insert (append) at the end of the word
 8|Esc | exit insert mode
 
-                                                 Tabular column.3. Insert command cheat sheet
+                             Tabular column.3. Insert command cheat sheet
 
 
 ## 4) Global:
@@ -105,6 +105,6 @@ Sr No. | Vim commands | Description
 4|:ter[minal] | open a terminal window
 5|K | open man page for word under the cursor
 
-                                                Tabular column.4. Global command cheat sheet
+                             Tabular column.4. Global command cheat sheet
 
 
