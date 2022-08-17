@@ -12,15 +12,15 @@ passwd  [-k]  [-l] [-u [-f]] [-d] [-e] [-n mindays] [-x maxdays] [-w warndays] [
 
 | **passwd commands with different variations**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-[passwd -l [user]]() | Get into the particular directory.
-[passwd -u [user]]() | Go back to previous directory.
-[passwd -d [user]]() | Get into the directory which is inside other directory using path.
-[passwd -e [user]]() | Directly goes to the home directory.
-[passwd -n days [user]]() | Directly goes to the root directory.
-[passwd -x days [user]]() | Jump back to the previous state (i.e, where you came from).
-[passwd -w days [user]]() | Get into the directory and Displays the path of the directory where you go.
-[passwd -i days [user]]() | Get into the directory which has a space in its name.
-[passwd -S [user]]() | 
+[passwd -l user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--l-user) | 
+[passwd -u user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--u-user) | 
+[passwd -d user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--d-user) | 
+[passwd -e user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--e-user) | 
+[passwd -n days user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--n-days-user) | 
+[passwd -x days user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--x-days-user) |  
+[passwd -w days user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--w-days-user) |
+[passwd -i days user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--i-days-user) | 
+[passwd -S user](https://github.com/muneeb-mbytes/linux_course/wiki/passwd_command#passwd--s-user) | 
 
 ## **passwd -k user**
 
