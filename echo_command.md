@@ -26,7 +26,7 @@ Example: echo -e "Hello\vWorld"
 
 The below output shows that the output text 'hello world' with vertical tab spaces.   
 Output: Hello  
-                 World    
+                World    
 ## **Display strings using echo and \t **  
 syntax: echo [option] [string]  
 Example: echo -e "Hello\tWorld"      
