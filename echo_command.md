@@ -21,11 +21,11 @@ The below figure shows that output of echo command and its actual output.
 ## **Display strings using echo and \v**  
 '\v' option uses to make vertical tab spaces. Using 'echo' command combine with special character like '\v' gives vertical alignment to output text.  
  
-syntax: echo [option] [string]  
-Example: echo -e "Hello\vWorld"    
+**syntax**: echo [option] [string]  
+**Example**: echo -e "Hello\vWorld"    
 
 The below output shows that the output text 'hello world' with vertical tab spaces.   
-Output: Hello  
+**Output**: Hello  
                 World    
   
 ## **Display strings using echo and \t **   
