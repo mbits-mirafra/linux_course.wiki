@@ -12,16 +12,17 @@
 
 
 # **history**
-This command is used to show the previously executed commands.  
+This command is used to show the previously executed commands. 
+
+  In this below Fig-1 you can see we type some commands  
+  which are list out with event number and time when we use history command 
 
 
    
   
-![history snap](https://user-images.githubusercontent.com/110447489/185208640-6fdd5f78-47f1-4290-8cfb-b43a945ca867.jpg)
+![history snap (2)](https://user-images.githubusercontent.com/110447489/185218167-a85a9c2a-11fe-4fd7-8624-b60b11fba94a.jpg)
 
-  
-
-          Fig-1: Usage of history command
+           Fig-1: Usage of history command
  
 ![history](https://user-images.githubusercontent.com/110447489/185115111-925e4bec-ea60-4f8a-84cb-cad0dd000f8b.gif)
 
