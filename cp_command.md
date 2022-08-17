@@ -6,5 +6,8 @@
    syntax:
    cp [source file] [destination file]   
    Example : cp file1.txt file2.txt
+ 
+![actual ss](https://user-images.githubusercontent.com/110484152/185048938-2b97b43e-0948-4a97-9425-03b67f11a4bb.png)
+
 
  
