@@ -53,3 +53,8 @@ text to the screen.
    Example: echo "This is the list of directories and files on this system: $(ls)"
    Output:  This is the list of directories and files on this system
             (Also displays the files and directories)
+
+
+---
+
+****To learn clear command****: https://github.com/muneeb-mbytes/linux_course/wiki/clear_command
