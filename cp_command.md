@@ -2,7 +2,7 @@
  
 ## **cp**
    
-cp command is used to copy the source file contents to destination file.
+cp command is used to copy the source file contents to destination file. cp command copies the  files or directories. It creates an exact image of a file on a disk with different file name.
 
 syntax: cp [source file] [destination file]  
    
@@ -20,8 +20,7 @@ gif
 
 
 syntax: cp -r [source file] [destination file]  
+  
 Example: cp -r [source file] [destination file]  
   
 If the Destination file doesn’t exist, cp creates it and copies content of source file recursively. If the destination file exists then copy the contents  of source file  to destination file.
-
-Options:
