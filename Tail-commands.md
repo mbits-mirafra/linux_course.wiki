@@ -119,7 +119,8 @@ This command is used only if 1 file is given. By using this option, data from th
 
 In the below Fig-8 you can see that by using this command you can first display the corresponding file name and the contents in it (by default last 10).
 
-![tail_verbose_gif](https://user-images.githubusercontent.com/110398433/185096085-79ad8da6-627d-4db0-9a57-c085e8143c55.gif)
+![tail_verbose (1)](https://user-images.githubusercontent.com/110398433/185153834-0e232981-34f3-45c5-a1b1-caefbd8383db.png)
+
 
               ### Fig-8: Usage of tail file_name1 file_name2 command.
 
