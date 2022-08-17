@@ -31,3 +31,14 @@ cat file1.txt >> file2.txt
 ## ****cat -n filename.txt****
 
 cat -n filename.txt command used to display contents of a file with line numbers.
+
+![cat-line number](https://user-images.githubusercontent.com/110412474/185062693-9eb45ade-2567-4641-9222-b5076c6ad634.JPG)
+
+
+           Fig.4: Display the content in the file1.txt along with the line numbers in the terminal
+
+![cat-n](https://user-images.githubusercontent.com/110412474/185062936-a97f8ad0-2b39-4107-9896-b1fca364b18e.gif)
+
+
+                      gif.2: shows to user to follow the steps in the gif
+
