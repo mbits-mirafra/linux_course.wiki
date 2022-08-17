@@ -108,3 +108,10 @@ Sr No. | Vim commands | Description
                              Tabular column.4. Global command cheat sheet
 
 
+
+---
+
+**To learn copy command**: https://github.com/muneeb-mbytes/linux_course/wiki/cp_command
+
+
+
