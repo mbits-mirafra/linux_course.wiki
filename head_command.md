@@ -1,4 +1,4 @@
-****# head _command
+# head _command
 head command is a command-line utility, which prints the first 10 lines of the specified files. If more than one file name is provided then data from each file is preceded by its file name.
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/110509375/185039692-0ce2764c-aa9a-424f-8beb-368791190072.png)
