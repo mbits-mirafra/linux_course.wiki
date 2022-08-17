@@ -111,7 +111,7 @@ Sr No. | Vim commands | Description
 
 ---
 
-**To learn copy command**: https://github.com/muneeb-mbytes/linux_course/wiki/cp_command
+****To learn copy command :**** https://github.com/muneeb-mbytes/linux_course/wiki/cp_command
 
 
 
