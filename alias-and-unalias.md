@@ -16,14 +16,15 @@ Here the alias command to create a temporary alias that lasts until the end of t
 
 The below figure shows the output of alias DK "Dilip Krishnappa".
 
-![alias1](https://user-images.githubusercontent.com/110412474/185103366-56073482-5e16-4d87-b6ca-c95d3b62cd7f.png)
-                            
+![aliasnewphoto](https://user-images.githubusercontent.com/110412474/185180108-09fc3c3f-7930-4e48-8dce-7c0f33d137f8.jpg)
+
                                   Figure.1. Output of alias command
 
 
 The below GIF shows the whole process from sourcing scripting file to till the output.  
 
-![aliascommand2](https://user-images.githubusercontent.com/110412474/185103584-a17656da-4358-4b02-af26-67dfbe97d2cb.gif)
+![newalias](https://user-images.githubusercontent.com/110412474/185180290-0780888b-ed30-4534-aea0-5c73535a3403.gif)
+
 
                                         GIF.1. alias output GIF  
 
@@ -40,4 +41,13 @@ unalias: Invoke unalias command
 [alias_name]: shortcut given while doing alias
 
 Here unalias command removes the created alias for Dilip Krishnappa.
+
+![newunalias1](https://user-images.githubusercontent.com/110412474/185180460-44f854f7-33e0-4b20-b9d3-aa09fec6dd65.jpg)
+
+              fig2. output of unalias command
+
+![newunalias1](https://user-images.githubusercontent.com/110412474/185180735-1eeb9acf-c0e5-4ad3-b4f5-0280b43771ae.gif)
+
+                    gif2. unalias gif output
+
 
