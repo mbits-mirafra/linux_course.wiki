@@ -1,6 +1,9 @@
 # Tail command:
 "tail" command is the complementary of head command. The tail command, as the name implies, print the last 'n' number of data of the given input. By default it prints the last 10 lines of the specified files.
 
+![Block_diagram_tail (1)](https://user-images.githubusercontent.com/110398433/185206547-07689453-b371-4ee6-beb6-d8a91293c043.png)
+
+
 
                **Fig-1:** These are the variations in "tail" command
 
