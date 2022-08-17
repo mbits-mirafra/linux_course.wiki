@@ -29,8 +29,7 @@ Use > or >> to include the string in an echo command in a file instead of displa
 syntax : echo -e 'Hello, World' >> test.txt    
          cat test.txt     
 output : Hello World
-
-3. Printing the value of a variable:
+## **Printing the value of a variable**:
    We can declare a variable and set its value using the syntax.
    syntax:
 
@@ -43,8 +42,7 @@ output : Hello World
     echo %var1%
 
     Output: hello world
-
-4. Displaying Command Outputs
+## **Displaying Command Outputs**
     syntax:
 
    echo "[string] $([command])
