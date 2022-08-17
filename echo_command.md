@@ -37,7 +37,7 @@ The below output shows that the output text 'hello world' with vertical tab spac
 Hello  
         World    
   
-## **Display strings using echo and \t **  
+## **Display strings using echo and \t**  
  
 **syntax**:   
 echo [option] [string]   
