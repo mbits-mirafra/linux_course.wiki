@@ -12,6 +12,8 @@ head [file _name]
 
 ![gif-head (2)](https://user-images.githubusercontent.com/110509375/185126304-551442c9-fa8d-4899-b9e4-943f7daa8fd4.gif)
 
+## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head.csh
+
 
 
 ## Options in head
