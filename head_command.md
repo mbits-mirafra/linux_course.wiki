@@ -33,6 +33,7 @@ The 'head -n' option displays specified number of lines.
 head -n [number] [file _name]
 ![linesfile](https://user-images.githubusercontent.com/110509375/185115144-a784fce0-d031-4a11-b263-e23531c285a9.png)
 ![gif-lines](https://user-images.githubusercontent.com/110509375/185119445-a3618dda-d373-4c3c-9c5e-3154647c84da.gif)
+## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_lines.csh
 
 
 
