@@ -18,6 +18,8 @@ passwd variations:
 
 ## **passwd -d username**
 
+![passwd-x-final](https://user-images.githubusercontent.com/110411714/185075040-f06af381-8ec6-4c9c-9e94-427ca2db3cbe.png)
+
 ## **passwd -e username**
 
 ![passwd-e-final (2)](https://user-images.githubusercontent.com/110411714/185074683-a8dec4f1-5cef-4139-928e-04db4e8ed3ca.png)
