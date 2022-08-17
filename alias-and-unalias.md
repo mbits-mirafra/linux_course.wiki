@@ -1,0 +1,28 @@
+# alias and unalias
+
+## ****alias****
+
+In Linux, an alias is a shortcut that references a command. An alias replaces a string that invokes a command in the Linux shell with another user-defined string. Aliases are mostly used to replace long commands, improving efficiency and avoiding potential spelling errors.  
+
+****Syntax****: alias [alias_name] "[name]"
+
+alias: Invokes the alias command.  
+[alias_name]: Defines the new shortcut that references a command.  
+[name]: Specifies the command the alias references.
+
+****Example****: alias DK "Dilip Kumar"  
+
+Here the alias command to create a temporary alias that lasts until the end of the current terminal session. For instance, creating DK as an alias for Dilip Kumar.  
+  
+
+## ****unalias****
+
+To remove an alias, use the unalias command as shown below,
+
+****Syntax****: unalias [alias_name]
+
+unalias: Invoke unalias command
+[alias_name]: shortcut given while doing alias
+
+Here unalias command removes the created alias for Dilip Kumar.
+
