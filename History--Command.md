@@ -11,9 +11,13 @@
 
 # **history**
 This command is used to show the previously executed commands.  
- 
+
+
+   
   
-![history snap](https://user-images.githubusercontent.com/110447489/185114945-136147fb-0922-4344-b06a-74a0cf7f267c.jpg)
+![history snap](https://user-images.githubusercontent.com/110447489/185208640-6fdd5f78-47f1-4290-8cfb-b43a945ca867.jpg)
+
+  
 
           Fig-1: Usage of history command
  
@@ -22,7 +26,27 @@ This command is used to show the previously executed commands.
           GIF-1: giphy of history command
 
 # **history -c**
-This command is used to remove the whole history
+This command is used to remove the whole history  
+
+ 
+![history -c snap](https://user-images.githubusercontent.com/110447489/185208965-af582175-5fef-4bbe-bfcb-65dc0b623c97.jpg)  
+
+          Fig-2: Usage of history -c command  
+
+![history -c](https://user-images.githubusercontent.com/110447489/185209587-4acb8591-3071-4a4f-908c-f59c607c8fba.gif)  
+
+          GIF-2: giphy of history -c command
+
+
 
 # **history 5**
-This command is used to show the previously 5 executed command
+This command is used to show the previously 5 executed command  
+
+![history 5 snap](https://user-images.githubusercontent.com/110447489/185211731-5af23af4-fde5-45e5-a21a-e3b77759e5bb.jpg)
+
+          Fig-3: Usage of history 5 command  
+
+
+![history 5](https://user-images.githubusercontent.com/110447489/185210250-1a075c66-75e7-4337-9990-986a1ab47827.gif)  
+
+          GIF-3: giphy of history 5 command
