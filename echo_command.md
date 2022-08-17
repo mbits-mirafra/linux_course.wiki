@@ -5,7 +5,8 @@ text to the screen.
 ## **echo  command and its variations**  
 The below figure shows echo command and its options.
 ![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png)   
-  Fig 1: Echo command and its variations  
+             Fig 1: Echo command and its variations   
+ 
 
 The below figure shows that output of echo command and its actual output. 
 ![echo outline](https://user-images.githubusercontent.com/110484152/185201623-6a5d785a-5a47-405e-8a01-9f1140e0f46f.png)
