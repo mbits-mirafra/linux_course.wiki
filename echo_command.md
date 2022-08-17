@@ -15,13 +15,15 @@ The below figure shows that output of echo command and its actual output.
 ![echo1 gif](https://user-images.githubusercontent.com/110484152/185114169-99936646-079b-4557-8cd3-6e43181b68b5.gif)    
 
 ##**Display strings**  
-'\v' option used to make vertical tab spaces.  
+'\v' option uses to make vertical tab spaces.
  
 syntax: echo [option] [string]
-Example: echo -e "Hello \v World
+Example: echo -e "Hello \v World    
+
+The below output shows that the output text 'hello world' with vertical tab spaces. 
 Output: Hello
                 World  
-The above   
+  
 ##**Writing to a file**  
 
 Use > or >> to include the string in an echo command in a file instead of displaying it as output:  
