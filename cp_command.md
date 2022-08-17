@@ -12,7 +12,7 @@ Example : cp file1.txt file2.txt
 
 gif
  
-![cp screengif1 ](https://user-images.githubusercontent.com/110484152/185111383-6124636c-de3c-47be-8a87-4a884f381a03.gif)
+![copy_command](https://user-images.githubusercontent.com/110448056/185128151-c0749588-25d3-458c-b131-aa059dd573a9.gif)
 
 
 ##cp -r 
