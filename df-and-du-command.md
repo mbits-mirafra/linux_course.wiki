@@ -12,11 +12,15 @@ df [OPTION]... [FILE]...
 
 ![df](https://user-images.githubusercontent.com/110448382/185102749-27bee068-47f4-4920-ace7-f8cb429429e3.png)
 
+![df](https://user-images.githubusercontent.com/110448382/185116613-02f4aaee-2f26-4f9c-93a3-3ec81ff71d7b.gif)
+
 ## df -h
 
 Use -h option to display size in its human readable (K, M, G) format.
 
 ![df-h](https://user-images.githubusercontent.com/110448382/185102797-1bb09b2d-8b2b-4c46-b546-35a62f6c47bb.png)
+
+![df-h](https://user-images.githubusercontent.com/110448382/185116664-36b1fda6-9bc7-4635-a427-fb6c5e3ccc26.gif)
 
 
 ## du
@@ -29,8 +33,12 @@ du [OPTION]... [FILE]...
 
 ![du](https://user-images.githubusercontent.com/110448382/185102901-2aa309c0-eda8-46f4-978c-3286b5a03617.png)
 
+![du](https://user-images.githubusercontent.com/110448382/185116730-75d83990-fca3-4966-bc38-d0f7e5ed1f7e.gif)
+
 ## du -h
 
 Use -h option to display size in its human readable (K, M, G) format.
 
 ![du-h](https://user-images.githubusercontent.com/110448382/185102943-a4074ab0-7c86-430a-a7cf-7fe435bfeb5d.png)
+
+![du-h](https://user-images.githubusercontent.com/110448382/185116781-5da36761-2f2a-431e-857d-2f57cda50228.gif)
