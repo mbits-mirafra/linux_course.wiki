@@ -22,7 +22,7 @@ passwd variations:
 
 ## **passwd -d username**
 
-![passwd-x-final](https://user-images.githubusercontent.com/110411714/185075040-f06af381-8ec6-4c9c-9e94-427ca2db3cbe.png)
+![passwd-d-final](https://user-images.githubusercontent.com/110411714/185082963-a0d9299e-ef6b-434f-938e-e0cfefdc6742.png)
 
 ## **passwd -e username**
 
