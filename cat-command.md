@@ -4,23 +4,29 @@ cat short for ‘concatenate’, is a very useful command.  Using the cat comman
 
 ## ****cat filename.txt****
 
-cat filename.txt command displays the file contents. The most basic and common usage of the cat command is to read the contents of files.  
+cat filename.txt command displays the file contents. The most basic and common usage of the cat command is to read the contents of files.Instead of displaying the output on the terminal, you can redirect it to a file.  
 
-Instead of displaying the output on the terminal, you can redirect it to a file.
+****Syntax****: cat filename
+
+Example: cat file1.txt
 
 The below command will copy the contents of file1.txt to file2.txt using the (>) operator, this is called as Routing.
 
-cat file1.txt >> file2.txt
+cat file1.txt >> file2.txt  
+
+The below figure shows the output of cat file1.txt, where the file1.txt content is displayed on the terminal.
 
 ![cat display](https://user-images.githubusercontent.com/110412474/185057716-b3897a8e-ecba-47f8-aaea-4d7264e986ef.JPG)
 
                  Fig.1 :Read the Content of file1.txt and give the output on the terminal
 
+The below figure shows the output of cat file1.txt >> file2.txt, where the output of cat file1.txt will be routed to file2.
 
 ![cat display2](https://user-images.githubusercontent.com/110412474/185059930-fe27d6f4-a16d-47db-abde-b1d7cb06ee81.JPG)
 
+                            Fig.2 Routing the content of file1.txt to file2.txt
 
-                  Fig.2 Routing the content of file1.txt to file2.txt
+The below GIF shows the process of sourcing scripting file and running cat command with routing that output to another file, file2.txt.  
 
 ![Animation](https://user-images.githubusercontent.com/110412474/185054733-5ecabea6-fade-45bc-898f-0375223d12ad.gif)
 
