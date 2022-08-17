@@ -9,9 +9,9 @@ passwd  [-k]  [-l] [-u [-f]] [-d] [-e] [-n mindays] [-x maxdays] [-w warndays] [
 
 passwd variations:
 
-## **passwd -k <username>**
+## **passwd -k username**
 
-## **passwd -l <username>**
+## **passwd -l [username]**
 
 ## **passwd -u <username>**
 
