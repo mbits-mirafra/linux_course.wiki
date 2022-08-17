@@ -20,7 +20,7 @@
 
 ![vim4](https://user-images.githubusercontent.com/110448056/184856035-8318eed3-f427-45e6-ada7-6b1bf14f0cf8.png)
 
-                                                       Figure.3. vim editor in insert mode
+                                           Figure.3. vim editor in insert mode
 
 
 **Step-4:-** write the contents into the file in insert mode and press esc key then type :wq for saving the contents in file and quit.
@@ -28,7 +28,7 @@
 
 ![vim5](https://user-images.githubusercontent.com/110448056/184857382-868e742e-63de-433f-b298-52a9a1062c1f.png)
 
-                                                       Figure.4. Content in file and save  
+                                            Figure.4. Content in file and save  
 
 # vim/gvim commands cheat sheet:
 ## 1) cursor movement:
@@ -55,7 +55,7 @@ Sr No. | Vim commands | Description
 19|G | go to the last   line of the document
 20|zz | center   cursor on screen
 
-                                             Tabular column.1. vim/gvim command cheat sheet
+                                  Tabular column.1. vim/gvim command cheat sheet
 
 
 ## 2) cut and paste:
