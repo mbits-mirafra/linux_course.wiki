@@ -13,13 +13,19 @@ alias: Invokes the alias command.
 ****Example****: alias DK "Dilip Krishnappa"  
 
 Here the alias command to create a temporary alias that lasts until the end of the current terminal session. For instance, creating DK as an alias for Dilip Krishnappa.  
+
+The below figure shows the output of alias DK "Dilip Krishnappa".
+
 ![alias1](https://user-images.githubusercontent.com/110412474/185103366-56073482-5e16-4d87-b6ca-c95d3b62cd7f.png)
                             
-                                  fig.1: Alias is Cr
+                                  Figure.1. Output of alias command
+
+The below GIF shows the whole process from sourcing scripting file to till the output.  
 
 ![aliascommand2](https://user-images.githubusercontent.com/110412474/185103584-a17656da-4358-4b02-af26-67dfbe97d2cb.gif)
 
-  
+                                        GIF.1. alias output GIF  
+
 
 ## ****unalias****
 
