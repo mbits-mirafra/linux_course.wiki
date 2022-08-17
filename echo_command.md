@@ -2,16 +2,14 @@
 echo command in linux used to display line of text/string that are passed as an argument.It is mostly used in batch files to output status
 text to the screen. 
 
-## **echo  command and its variations**
+## **echo  command and its variations**  
+The below figure shows echo command and its options.
 ![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png)
+                                                   Fig 1: Echo command    
+The below figure shows that output of echo command and its actual output. 
+![echo1 gif](https://user-images.githubusercontent.com/110484152/185114169-99936646-079b-4557-8cd3-6e43181b68b5.gif)  
 
-                                              Fig 1: Echo command
-
-
-![echo1 gif](https://user-images.githubusercontent.com/110484152/185114169-99936646-079b-4557-8cd3-6e43181b68b5.gif)
-
-
-1. Display strings
+ Display strings
    syntax
    echo [option] [string]
    \v option used to make vertical tab spaces.
