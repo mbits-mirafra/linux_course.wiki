@@ -5,9 +5,9 @@
 
    cp command is used to copy the source file contents to destination file. cp command copies the  files or directories. It creates an exact image of a file on a disk with different file name.
 
-syntax: cp [source file] [destination file]  
+**syntax:** cp [source file] [destination file]  
    
-Example : cp file1.txt file2.txt
+**Example:** cp file1.txt file2.txt
     
 The below figure shows the output of cp file1.txt file2.txt, where the file1 content is copied to file2.
 
@@ -28,9 +28,9 @@ The below gif will show how copy command works in linux and copied happens in de
 cp -r command copies all files of the source files to the destination files, creating any files when  needed. 'r'used  to indicate the recursive copying of directories.    
 
 
-syntax: cp -r [source file] [destination file]  
+**syntax:** cp -r [source file] [destination file]  
   
-Example: cp -r [source file] [destination file]  
+**Example:** cp -r [source file] [destination file]  
   
 **Note:-** If the Destination file doesn’t exist, cp creates it and copies content of source file recursively. If the destination file exists then copy the contents  of source file  to destination file.
 
@@ -39,13 +39,13 @@ The below figure shows the recursive copy operation and it's output.
 
 ![cp-r](https://user-images.githubusercontent.com/110448056/185145746-a127654e-b664-45e5-8003-fb2cb928987c.png)
 
-                                       Figure.2. cp -r command output
+                                           Figure.2. cp -r command output
 
 The below gif shows the how cp -r command copies the contents from source directory to destination directory.
 
-[cp-r_command](https://user-images.githubusercontent.com/110448056/185155791-a9a72711-7a97-4528-96f0-923dd3da8764.gif)
+![cp-r_command](https://user-images.githubusercontent.com/110448056/185199317-f66fdc16-25aa-4b49-a563-b6b3d612624e.gif)
 
-                                            GIF.2. cp -r command gif 
+                                             GIF.2. cp -r command gif 
 
 ---
 
