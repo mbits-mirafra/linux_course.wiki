@@ -16,6 +16,8 @@ The below figure shows how to move a file into directory.
 
                            Figure.1. Usage of mv command
 
+The below GIF shows the whole process from sourcing scripting file till the output.
+
 ![mv](https://user-images.githubusercontent.com/106074838/185203579-636aa8e8-5b47-4d2b-9781-f208c691d9fd.gif)  
 
 ***
@@ -30,7 +32,9 @@ The below figure shows how to rename the files name.
  
 ![Untitled Diagram-Page-8 drawio](https://user-images.githubusercontent.com/110447788/185234658-c7c0b928-0796-43eb-9c69-cfe31b4bdc43.png)
 
-                              Figure.2. Usage of rename command
+                              Figure.2. Usage of rename command 
+
+The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![rn_mv](https://user-images.githubusercontent.com/106074838/185204387-06b02c6a-16d6-465b-b9d2-e5eb2256062d.gif)  
 
