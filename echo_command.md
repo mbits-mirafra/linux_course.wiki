@@ -25,15 +25,14 @@ syntax: echo [option] [string]
 Example: echo -e "Hello\vWorld"    
 
 The below output shows that the output text 'hello world' with vertical tab spaces.   
-Output: Hello
-                World    
+Output: Hello  
+                 World    
 ## **Display strings using echo and \t **  
 syntax: echo [option] [string]  
 Example: echo -e "Hello\tWorld"      
 
 The below output shows that the output text 'hello world' with horizontal tab spaces.   
-Output: Hello   
-              World    
+Output: Hello  World    
   
 ## **Writing to a file**  
 the '>>' command holds the string and display the string in a file output.  
