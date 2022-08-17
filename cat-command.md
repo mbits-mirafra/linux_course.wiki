@@ -1,4 +1,4 @@
-# cat command
+# cat 
 
 cat short for ‘concatenate’, is a very useful command.  Using the cat command, you can create a file, view file content, concatenate files, and file output redirection.
 
