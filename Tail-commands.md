@@ -70,7 +70,8 @@ This command prints the last 'n' bytes from the file specified. Any newline enco
 
 In the below Fig-5 you can see that initially all the contents are displayed and after using the command and as we used tail -c +20 it is gonna count all the first 20 bytes of the file and print only them.
 
-![tail_bytes_pos (1)](https://user-images.githubusercontent.com/110398433/185090857-a622541c-bf2a-4c0b-9668-ebf06d149f16.png)
+![pos_bytes](https://user-images.githubusercontent.com/110398433/185148347-550e210f-40e5-45ae-b72a-916f6e2eadd8.png)
+
 
                ### Fig-5: Usage of tail -c +n file_name command.
 
