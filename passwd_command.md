@@ -30,7 +30,7 @@ passwd variations:
 
 hi  
 
-![passwd-i-final](https://user-images.githubusercontent.com/110411714/185068238-12fb96dd-e046-4f0d-a747-02136e2c71e3.png)
+![passwd-i-final](https://user-images.githubusercontent.com/110411714/185069153-af2aaee3-70f8-4822-a84b-bc480c2a7330.png)
 
           Fig-
 
