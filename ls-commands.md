@@ -130,6 +130,18 @@ a - hidden files
 
 The ls -la command to list files or directories in a table format with extra information including hidden files or directories.
 
+A link in UNIX is a pointer to a file. Like pointers in any programming languages, links in UNIX are pointers pointing to a file or a directory. Creating links is a kind of shortcuts to access a file.
+
+There are two types of links :
+Soft Link or Symbolic links  
+Hard Links  
+
+1. Soft link:  
+Soft Link contains the path for original file and not the contents.
+
+2. Hard link:  
+Links have actual file contents
+
 The below figure shows the output of ls -la, where we get the list of files and directories including hidden files.
 
 ![ls-la](https://user-images.githubusercontent.com/110448382/184884833-82bd07aa-99d6-433f-9da2-a6d657f73309.png)
