@@ -4,6 +4,7 @@ text to the screen.
 
 ## echo  command and its variations
 [![2](https://user-images.githubusercontent.com/110484152/185018272-0b4ee620-1e5d-418a-a9ac-6299b380d7d0.png)]
+                                         Fig 1: Echo command
 
 
 ![echo1 gif](https://user-images.githubusercontent.com/110484152/185114169-99936646-079b-4557-8cd3-6e43181b68b5.gif)
