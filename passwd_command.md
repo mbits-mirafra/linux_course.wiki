@@ -32,7 +32,7 @@ passwd variations:
 
 ![passwd-n-final](https://user-images.githubusercontent.com/110411714/185082040-29766b2f-8e9d-4002-b49b-ee231011dcd5.png)
 
-![passwd-n1-final](https://user-images.githubusercontent.com/110411714/185074264-c73d70b0-dba3-4efe-a098-8e741778ac73.png)
+![passwd-n1-final](https://user-images.githubusercontent.com/110411714/185084287-4463cba1-f651-4bbd-80db-1fc629637f5e.png)
 
 ## **passwd -x no of days username**
 
