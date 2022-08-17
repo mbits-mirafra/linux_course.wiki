@@ -6,7 +6,7 @@ df and du commands every system administrator runs frequently. while df command 
 
 ## df
 
-The df (disk free) command, is used to display information related to file systems about total space and available space.Disk space is shown in 1K blocks by default.
+The df (disk free) command, is used to display the information related to file systems about total space and available space.Disk space is shown in 1K blocks by default.
 
 ### Syntax :
 
@@ -15,12 +15,12 @@ df [OPTION]... [FILE]...
 The below figure shows output of df command, which indicates filesystem, size in 1k blocks, used space, available space, use in percentage and disk use on a mounted filesystem in red box.
 ![df](https://user-images.githubusercontent.com/110448382/185102749-27bee068-47f4-4920-ace7-f8cb429429e3.png)
 
-                                                     Figure.1. df output
+                                              Figure.1. df output
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 ![df](https://user-images.githubusercontent.com/110448382/185116613-02f4aaee-2f26-4f9c-93a3-3ec81ff71d7b.gif)
 
-                                                     GIF.1. df output GIF
+                                              GIF.1. df output GIF
 
 ---
 
