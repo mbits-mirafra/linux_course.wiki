@@ -12,24 +12,23 @@ The below figure shows that output of echo command and its actual output.
 ![echo outline](https://user-images.githubusercontent.com/110484152/185201623-6a5d785a-5a47-405e-8a01-9f1140e0f46f.png)
     
 The below figure shows that output of echo command and its actual output. 
-![echo1 gif](https://user-images.githubusercontent.com/110484152/185114169-99936646-079b-4557-8cd3-6e43181b68b5.gif)  
+![echo1 gif](https://user-images.githubusercontent.com/110484152/185114169-99936646-079b-4557-8cd3-6e43181b68b5.gif)    
 
- Display strings
-   syntax
-   echo [option] [string]
-   \v option used to make vertical tab spaces.
-    echo -e "Hello \v World
+##**Display strings**  
+'\v' option used to make vertical tab spaces.  
+ 
+syntax: echo [option] [string]
+Example: echo -e "Hello \v World
+Output: Hello
+                World  
+The above   
+##**Writing to a file**  
 
-   Output: Hello
-                  World
-2. Writing to a file
-   Use > or >> to include the string in an echo command in a file, instead of displaying it as output:
-   syntax :
+Use > or >> to include the string in an echo command in a file instead of displaying it as output:  
 
-   echo -e 'Hello, World' >> test.txt
-   cat test.txt
-
-   output : Hello World
+syntax : echo -e 'Hello, World' >> test.txt    
+         cat test.txt     
+output : Hello World
 
 3. Printing the value of a variable:
    We can declare a variable and set its value using the syntax.
