@@ -1,8 +1,9 @@
-# cp_command
+# cp_command  
+
  
-## **cp**
-   
-cp command is used to copy the source file contents to destination file. cp command copies the  files or directories. It creates an exact image of a file on a disk with different file name.
+## **cp**  
+
+   cp command is used to copy the source file contents to destination file. cp command copies the  files or directories. It creates an exact image of a file on a disk with different file name.
 
 syntax: cp [source file] [destination file]  
    
