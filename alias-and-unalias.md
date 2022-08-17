@@ -40,14 +40,18 @@ To remove an alias, use the unalias command as shown below,
 unalias: Invoke unalias command
 [alias_name]: shortcut given while doing alias
 
-Here unalias command removes the created alias for Dilip Krishnappa.
+Here unalias command removes the created alias.
+
+The below figure displays the Output of unalias command, where the created alias DK "Dilip Krishnappa" will be removed. The removal of alias can be verified by using which DK command.
 
 ![nowunaliasedited](https://user-images.githubusercontent.com/110412474/185183093-925298a8-c3c6-4923-aa32-4b622c9adaa5.jpg)
 
-                    fig2. output of unalias command
+                                       Figure.2. Output of unalias command
+
+The below GIF shows the whole process of sourcing the scripting file till the output, here initially alias is created for Dilip Krishnappa as DK and the creation of alias is checked by giving which DK and to remove alias, the command - unalias DK, is used. Then to verify the removal of alias, again we can use which DK.
 
 ![newunalias1](https://user-images.githubusercontent.com/110412474/185180735-1eeb9acf-c0e5-4ad3-b4f5-0280b43771ae.gif)
 
-                    gif2. unalias gif output
+                                              GIF.2. unalias gif output
 
 
