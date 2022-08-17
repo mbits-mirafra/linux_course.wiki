@@ -3,7 +3,8 @@ echo command in linux used to display line of text/string that are passed as an 
 text to the screen. 
 
 ## **echo  command and its variations**
-![chrome_fS9vNZzWjd](https://user-images.githubusercontent.com/110484152/185189994-d56bba77-db45-4b67-b74b-5cf52010ba7b.png)
+![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png)
+
                                               Fig 1: Echo command
 
 
