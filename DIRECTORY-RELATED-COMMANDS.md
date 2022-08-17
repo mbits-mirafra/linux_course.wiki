@@ -58,7 +58,7 @@ This command is used to create multiple directories with the use of a single com
 
 ![mkdir2 drawio](https://user-images.githubusercontent.com/110447788/185192308-75965918-e51f-4b2a-8737-59afa5c67e3e.png)
 
-                                                 Figure.2. Representing two directories is created
+                                            Figure.2. Representing two directories is created .
 
 
 The below GIF shows the whole process from sourcing scripting file till the output.
@@ -84,7 +84,7 @@ The below figure shows bangalore , mangalore are parent directories and manipal 
 
 ![mkdir3 drawio](https://user-images.githubusercontent.com/110447788/185193776-d4dc471b-be4e-4701-a178-1cdeda4c1bb6.png)
  
-                                                     Figure.3. Representation of parent and sub directory
+                                              Figure.3. Representation of parent and sub directory
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
@@ -97,7 +97,7 @@ In the next example - two parent directories are created and one child directory
   
 syntax : mkdir -p parent/child/sub-child    
 
-The below figure shows two parent and one child directory is created
+The below figure shows two parent and one child directory is created .
 
 ![mkdir 4 drawio](https://user-images.githubusercontent.com/110447788/185194975-d4ea9ce2-4539-4ba6-9bb1-2bf9bb284a34.png)
 
@@ -123,7 +123,7 @@ The below figure shows directory is created with read, write and execute permiss
 
 ![mkdir5 drawio](https://user-images.githubusercontent.com/110447788/185196387-307bb12a-dd31-404d-81c0-d1d322c3a3ba.png)
 
-                                                     Figure.5. Directory created with rwx permission .
+                                              Figure.5. Directory created with rwx permission .
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
@@ -147,7 +147,7 @@ The below figure shows directory is created and receive feedback from CLI .
 ![Untitled Diagram-Page-12 drawio](https://user-images.githubusercontent.com/110447788/185200298-3dd00f49-129c-476e-bcff-94a57ae71435.png)
 
 
-                                                    Figure.6. 
+                                                Figure.6. 
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
