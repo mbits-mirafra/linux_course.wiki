@@ -42,7 +42,7 @@ unalias: Invoke unalias command
 
 Here unalias command removes the created alias.
 
-The below figure displays the Output of unalias command, where the created alias DK "Dilip Krishnappa" will be removed. The removal of alias can be verified by using which DK command.
+The below figure displays the Output of unalias command, where the created alias DK "Dilip Krishnappa" will be removed. The removal of alias can be verified by using which DK command and it will display command not found.
 
 ![nowunaliasedited](https://user-images.githubusercontent.com/110412474/185183093-925298a8-c3c6-4923-aa32-4b622c9adaa5.jpg)
 
