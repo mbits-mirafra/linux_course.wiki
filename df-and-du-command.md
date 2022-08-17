@@ -17,6 +17,7 @@ The below figure shows output of df command, which indicates filesystem, size in
 
                                                            Figure.1. df output
 
+The below GIF shows the whole process from sourcing scripting file till the output.
 ![df](https://user-images.githubusercontent.com/110448382/185116613-02f4aaee-2f26-4f9c-93a3-3ec81ff71d7b.gif)
 
                                                            GIF.1. df output GIF
@@ -32,6 +33,7 @@ The below figure shows output of df -h command, which indicates filesystem, size
 
                                                            Figure.2. df -h output
 
+The below GIF shows the whole process from sourcing scripting file till the output.
 ![df-h](https://user-images.githubusercontent.com/110448382/185116664-36b1fda6-9bc7-4635-a427-fb6c5e3ccc26.gif)
 
                                                            GIF.2. df -h output GIF
@@ -51,6 +53,7 @@ The below figure shows output of du command, which indicates size and list of th
 
                                                            Figure.3. du output
 
+The below GIF shows the whole process from sourcing scripting file till the output.
 ![du](https://user-images.githubusercontent.com/110448382/185116730-75d83990-fca3-4966-bc38-d0f7e5ed1f7e.gif)
 
                                                            GIF.3. du output GIF
@@ -66,6 +69,7 @@ The below figure shows output of du command, which indicates size in human reada
 
                                                            Figure.4. du -h output
 
+The below GIF shows the whole process from sourcing scripting file till the output.
 ![du-h](https://user-images.githubusercontent.com/110448382/185116781-5da36761-2f2a-431e-857d-2f57cda50228.gif)
 
                                                            GIF.4. du -h output GIF
