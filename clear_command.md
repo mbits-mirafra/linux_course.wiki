@@ -13,11 +13,11 @@ doesn't take any argument and it is almost similar to cls command on a number of
 The below figure shows the blank terminal screen and it shows the clear command output.
 ![clear](https://user-images.githubusercontent.com/110448056/185096388-c0e19612-b595-45e4-aee6-c2900a86764e.png)
 
-                                                           Fig.1. clear command output
+                                                          Fig.1. clear command output
 
 ![clear_command](https://user-images.githubusercontent.com/110448056/185119761-e3517f6d-0a74-4271-b219-1f49327c6d1e.gif)
 
-                                                           Gif.1. clear command
+                                                          Gif.1. clear command
 
 
 
