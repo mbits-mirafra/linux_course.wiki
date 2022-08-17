@@ -1,5 +1,13 @@
 pwd stands for Print Working Directory. It prints the path of the working directory, starting from the root. $PWD is an [environment variable] which stores the path of the current directory.
 
+The below figure shows the path of working directory starting from the root .
+
+![pwd 11 drawio](https://user-images.githubusercontent.com/110447788/185214061-b273b6e6-b847-4e8f-a271-2a60df4d204c.png)
+
+                                   Figure.1. Prints the working directory
+
+
+
 ![pwd_pre](https://user-images.githubusercontent.com/106074838/185098477-9e34055c-5764-4b28-9b10-1f8780c85168.gif)  
 There are two main flags in pwd command .  
 
