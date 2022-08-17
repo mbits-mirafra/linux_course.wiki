@@ -34,6 +34,9 @@ This command is used simply to create a directory in Linux.
      
                                          Figure.1.  Directory created
 
+The below GIF shows the whole process from sourcing scripting file till the output.
+
+
 
 ![single](https://user-images.githubusercontent.com/106074838/184899880-95d47c87-1dbd-47af-8486-d3c5757d5c8c.gif)  
 
@@ -55,7 +58,12 @@ This command is used to create multiple directories with the use of a single com
 
 ![mkdir2 drawio](https://user-images.githubusercontent.com/110447788/185192308-75965918-e51f-4b2a-8737-59afa5c67e3e.png)
 
-                                                        Figure.2. Representing two directories is created
+                                                 Figure.2. Representing two directories is created
+
+
+The below GIF shows the whole process from sourcing scripting file till the output.
+
+
   
 ![mul](https://user-images.githubusercontent.com/106074838/185051565-fb302db9-853b-4a88-9d70-aa22519dc64b.gif)  
   
@@ -72,11 +80,14 @@ _Either the director is already created , while executing this command it will n
  
 syntax : mkdir -p parent1 paren2/child
  
-The below figure shows bangalore , mangalore are parent directories and manipal is sub directory
+The below figure shows bangalore , mangalore are parent directories and manipal is sub directory .
 
 ![mkdir3 drawio](https://user-images.githubusercontent.com/110447788/185193776-d4dc471b-be4e-4701-a178-1cdeda4c1bb6.png)
  
-                                                          Figure.3. Representation of parent and sub directory
+                                                     Figure.3. Representation of parent and sub directory
+
+The below GIF shows the whole process from sourcing scripting file till the output.
+
   
 ![2gen mul](https://user-images.githubusercontent.com/106074838/185045126-4d523ca1-8a33-459b-8b23-e42376bde8d5.gif)  
        
@@ -92,6 +103,9 @@ The below figure shows two parent and one child directory is created
 
                                        Figure.4. Representation  of parent and child directory .
 
+The below GIF shows the whole process from sourcing scripting file till the output.
+
+
 ![3gen mul](https://user-images.githubusercontent.com/106074838/185049310-8b5ead8e-86ac-4c70-8459-d79018b3f75b.gif)  
      
 **Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%202generations.csh  
@@ -105,11 +119,15 @@ The below figure shows two parent and one child directory is created
 The mkdir command by default gives rwx permissions for the current user only.
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
 
-The below figure shows 
+The below figure shows directory is created with read, write and execute permission .
 
 ![mkdir5 drawio](https://user-images.githubusercontent.com/110447788/185196387-307bb12a-dd31-404d-81c0-d1d322c3a3ba.png)
 
-                                                        Figure.5.
+                                                     Figure.5. Directory created with rwx permission .
+
+The below GIF shows the whole process from sourcing scripting file till the output.
+
+
 ![mkdir_777](https://user-images.githubusercontent.com/106074838/185056004-5d9827f4-1044-44ac-99f1-9a62dea53a58.gif)  
 
 
@@ -123,6 +141,16 @@ The below figure shows
 
 ##  **mkdir –v dir_name(s)** -
 This command gives the feedback of the command. To verify whether the directory is created or not, no need to use the "ls" command after using this command. It will give the output after processing the command.
+
+The below figure shows directory is created and receive feedback from CLI .
+
+![Untitled Diagram-Page-12 drawio](https://user-images.githubusercontent.com/110447788/185200298-3dd00f49-129c-476e-bcff-94a57ae71435.png)
+
+
+                                                    Figure.6. 
+
+The below GIF shows the whole process from sourcing scripting file till the output.
+
 ![verbose](https://user-images.githubusercontent.com/106074838/185055039-a7a25155-eb58-490c-b35e-ab869a400dee.gif)  
 
 
