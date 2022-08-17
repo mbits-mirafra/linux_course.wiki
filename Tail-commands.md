@@ -25,7 +25,8 @@ In the below Fig-2 you can see that initially all the contents are displayed and
                ### Fig-2: Usage of tail file_name command.
 
 
-![tail_gif](https://user-images.githubusercontent.com/110398433/185085978-3480c7fc-8fc6-4a04-8291-4a1025f4b9b4.gif)
+![tail_gif](https://user-images.githubusercontent.com/110398433/185194755-d0aa387c-3a17-467d-86ba-d730871f7e4e.gif)
+
        
                GIF-1: giphy for tail file_name command.
 
@@ -40,7 +41,8 @@ In the below Fig-3 you can see that initially all the contents are displayed and
 
                ### Fig-3: Usage of tail -n file_name command.
 
-![tail_num_gif](https://user-images.githubusercontent.com/110398433/185087903-6cb7ea83-214b-43c9-96d4-fdbbe7a7b93e.gif)
+![tail_num_gif](https://user-images.githubusercontent.com/110398433/185194830-88b798f9-f778-4b7e-890f-cd2ade914da8.gif)
+
 
                GIF-2: giphy for tail -n file_name command.
 
@@ -56,7 +58,8 @@ In the below Fig-4 you can see that initially all the contents are displayed and
 
                ### Fig-4: Usage of tail -c -n file_name command.
 
-![tail_bytes_neg_gif](https://user-images.githubusercontent.com/110398433/185090270-f9cf0ddd-5fe1-4431-973c-8dd95173fa94.gif)
+![tail_bytes_neg_gif](https://user-images.githubusercontent.com/110398433/185194954-ee7295fa-bed7-404c-898c-80ba47af5d07.gif)
+
 
                GIF-3: giphy for tail -c -n file_name command.
 
@@ -76,7 +79,8 @@ In the below Fig-5 you can see that initially all the contents are displayed and
 
                ### Fig-5: Usage of tail -c +n file_name command.
 
-![tail_bytes_pos_gif](https://user-images.githubusercontent.com/110398433/185091199-afea95ef-e17d-48d3-b0fd-bf1e8041d985.gif)
+![tail_bytes_pos_gif](https://user-images.githubusercontent.com/110398433/185195034-33db2a8d-363a-4d39-b198-6343c8f8cc77.gif)
+
 
 
                GIF-4: giphy for tail -c +n file_name command.
@@ -89,10 +93,13 @@ This command is used if more than 1 file is given. Because of this command, data
 
 In the below Fig-6 you can see that by using tail -q command it does not print file names even though it displays as together two different file contents. It continues to print the file2 after the contents of file one (by default last 10).
 
-![tail_quite_no_preced (1)](https://user-images.githubusercontent.com/110398433/185093517-a0cfc4ab-750b-4d32-855c-ffe4bcffff98.png)
+
+![tail_quite_no_preced (1)](https://user-images.githubusercontent.com/110398433/185195504-4d3091c3-6db5-448b-8bed-702b9318606b.png)
+
 
                ### Fig-6: Usage of tail -q file_name1 file_name2 command.
 
+![tail_quite_gif](https://user-images.githubusercontent.com/110398433/185195435-9a837393-8cb7-474f-ab68-c6f20c2c1001.gif)
 
                GIF-5: giphy for tail -q file_name1 file_name2 command.
 
@@ -110,6 +117,7 @@ In the below Fig-7 you can see that by using this command it does print the file
 
                ### Fig-7: Usage of tail file_name1 file_name2 command.
 
+![tail_preceding_gif](https://user-images.githubusercontent.com/110398433/185195306-0c9a7e36-c947-4b75-a031-e1daaa65efc5.gif)
 
                GIF-6: giphy for tail file_name1 file_name2 command.
 
