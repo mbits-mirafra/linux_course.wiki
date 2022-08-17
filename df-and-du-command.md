@@ -82,3 +82,5 @@ The below GIF shows the whole process from sourcing scripting file till the outp
                                         GIF.4. du -h output GIF
 
 ---
+
+****To learn echo command****: https://github.com/muneeb-mbytes/linux_course/wiki/echo_command
