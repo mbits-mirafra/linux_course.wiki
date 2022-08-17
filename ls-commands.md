@@ -361,6 +361,8 @@ Link to GitHub lab:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_ka
 
 To list all ls command options, type ls --help. The system lists all available options.  
 
+---
+
 ****To learn cat command****: https://github.com/muneeb-mbytes/linux_course/wiki/cat-command
  
 
