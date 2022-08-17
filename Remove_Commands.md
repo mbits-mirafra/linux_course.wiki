@@ -22,6 +22,8 @@ The below figure shows removing a directory or a file .
 
                           Figure.1. Usage of rmdir command .
 
+The below GIF shows the whole process from sourcing scripting file till the output.
+
 ![rm_single](https://user-images.githubusercontent.com/106074838/185116245-ff0628c4-5766-4324-92e3-c638e490e322.gif)  
 
 **lab add** -
@@ -40,6 +42,8 @@ The below figure shows how to remove multiple directories .
 ![rm2drawio](https://user-images.githubusercontent.com/110447788/185225536-b7f96dfc-ecbc-41ee-85db-f14e05323dea.png)
 
                          Figure.2. Usage of rm -rf command 
+
+The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![rm_mul](https://user-images.githubusercontent.com/106074838/185121271-6b475f82-f391-4e72-952a-2d3856172b97.gif)  
 
@@ -63,6 +67,8 @@ The below figure shows how to remove multiple files .
 
                          Figure.3. Usage of rm -f command .
 
+The below GIF shows the whole process from sourcing scripting file till the output.
+
 ![rm_file](https://user-images.githubusercontent.com/106074838/185128986-29937eed-899d-4480-b842-f3faf0c730e3.gif)  
 
 
@@ -79,6 +85,8 @@ The below figure shows how to delete empty directories .
 ![Untitled Diagram-Page-6 drawio (1)](https://user-images.githubusercontent.com/110447788/185226415-3dc4ff48-ed0b-4249-ae84-c5d8ef508801.png)
 
                              Figure.4. Usage of rm -d command .
+
+The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![rm_empty](https://user-images.githubusercontent.com/106074838/185127387-adab4804-d1c8-452c-b408-fa00d4f2cc5e.gif)  
 
