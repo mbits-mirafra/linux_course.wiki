@@ -3,6 +3,17 @@ head command is a command-line utility, which prints the first 10 lines of the s
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/110509375/185039692-0ce2764c-aa9a-424f-8beb-368791190072.png)
 
+## Cheat sheet of head command
+
+| **head commands**     | **description**                                                                      | 
+|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
+|head | prints only the first 10 lines of the file |
+|head -c <num> [file_name] | it prints the number of characters or bytes as mentined |
+|head -n <num> [file_name] | show the specified number of lines
+|head -q [file_name] | don't separate the content of multiple files with a file name tag |
+|head -v [file_name] |show the file name tag |
+|head file1 file2 | prints the first 10 lines of each file|
+
 
 
 ##  syntax
@@ -17,9 +28,7 @@ In the below fig-1 its showing that printing the first 10 lines defaultly when w
 ![gif-head (2)](https://user-images.githubusercontent.com/110509375/185126304-551442c9-fa8d-4899-b9e4-943f7daa8fd4.gif)
 
 ## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head.csh
-
-
-
+ 
 ## Options in head
 ## syntax
 head [option] ..[file _name]
