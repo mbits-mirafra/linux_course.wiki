@@ -46,7 +46,9 @@ This command is used simply to create a directory in Linux.
 This command is used to create multiple directories with the use of a single command.
 
 
-   
+  
+![mul](https://user-images.githubusercontent.com/106074838/185051565-fb302db9-853b-4a88-9d70-aa22519dc64b.gif)  
+  
 **Github lab link: **  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20multipledir.csh
 ***
 
@@ -56,16 +58,18 @@ This command is used to create multiple directories with the use of a single com
 
 This command is used to create subdirectories in a parent directory. Here, the dir_name1 is the parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name2.  
 This command is for creating multiple directories but with a hierarchy of parent and child and sub-child.
-_Either the director is already created , while executing this command it will not show any error. It will execute successfully._  
+_Either the director is already created , while executing this command it will not show any error. It will execute successfully. 
  
 syntax : mkdir -p parent1 paren2/child  
-![2ger](https://user-images.githubusercontent.com/106074838/184327410-20c902e9-030a-43b2-92c5-968c8a263bab.gif)       
+![2gen mul](https://user-images.githubusercontent.com/106074838/185045126-4d523ca1-8a33-459b-8b23-e42376bde8d5.gif)  
+       
 **Github lab link: **   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%203generations.csh    
 
 In the next example - two parent directories are created and one child directory.    
   
 syntax : mkdir -p parent/child/sub-child    
-![3ger](https://user-images.githubusercontent.com/106074838/184335995-3a25170e-2cfe-4d11-b9d0-32622015e65d.gif)      
+![3gen mul](https://user-images.githubusercontent.com/106074838/185049310-8b5ead8e-86ac-4c70-8459-d79018b3f75b.gif)  
+     
 **Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%202generations.csh  
 
 ***
@@ -76,10 +80,11 @@ syntax : mkdir -p parent/child/sub-child
  This command is used to create a directory DirM with [rwx permissions]
 The mkdir command by default gives rwx permissions for the current user only.
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
+![mkdir_777](https://user-images.githubusercontent.com/106074838/185056004-5d9827f4-1044-44ac-99f1-9a62dea53a58.gif)  
 
 
  
-![nope](https://user-images.githubusercontent.com/106074838/184341090-ce5e9cee-99c5-4ef9-9b85-095d2b9d8717.gif)    
+    
 **Github lab link: **  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20NOpermissions.csh  
 
 
@@ -88,8 +93,10 @@ To add read, write, and execute permission for all users, add the -m option with
 
 ##  **mkdir –v dir_name(s)** -
 This command gives the feedback of the command. To verify whether the directory is created or not, no need to use the "ls" command after using this command. It will give the output after processing the command.
+![verbose](https://user-images.githubusercontent.com/106074838/185055039-a7a25155-eb58-490c-b35e-ab869a400dee.gif)  
 
-![ver](https://user-images.githubusercontent.com/106074838/184344605-acde8a4a-5da0-4653-b5f0-95adcd2d6cab.gif)  
+
+  
 
 **Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20verbose.csh
 
@@ -97,6 +104,7 @@ This command gives the feedback of the command. To verify whether the directory 
 
 ## **mkdir  --version** -
 This command is use to display the version number  with some information regarding the license and exits . 
+
 
 
 
