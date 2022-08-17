@@ -11,20 +11,20 @@ passwd variations:
 
 ## **passwd -k username**
 
-## **passwd -l [username]**
+## **passwd -l username**
 
-## **passwd -u <username>**
+## **passwd -u username**
 
-## **passwd -d <username>**
+## **passwd -d username**
 
-## **passwd -e <username>**
+## **passwd -e username**
 
-## **passwd -n <no of days> <username>**
+## **passwd -n no of days username**
 
-## **passwd -x <no of days> <username>**
+## **passwd -x no of days username**
 
-## **passwd -w <no of days> <username>**
+## **passwd -w no of days username**
 
-## **passwd -i <no of days> <username>**
+## **passwd -i no of days username**
 
-## **passwd -S <username>**
+## **passwd -S username**
