@@ -42,15 +42,13 @@ passwd variations:
 
 ## **passwd -w no of days username**
 
-![passwd-w-final (2)](https://user-images.githubusercontent.com/110411714/185069744-6759ccd6-2a2a-42f7-887b-8e860f029425.png)
+![passwd-w-final](https://user-images.githubusercontent.com/110411714/185085232-3065e3fa-360f-4011-9043-455932817e5e.png)
 
           Fig-
 
 ## **passwd -i no of days username**
 
-hi  
-
-![passwd-i-final](https://user-images.githubusercontent.com/110411714/185069153-af2aaee3-70f8-4822-a84b-bc480c2a7330.png)
+![passwd-i-final](https://user-images.githubusercontent.com/110411714/185084987-734efd42-4b32-4254-b719-6f91549194fd.png)
 
           Fig-
 
@@ -58,6 +56,6 @@ hi
 
 shows the account evans was created on 7th September 2020 and has a password set with SHA512 encryption.  
 
-![passwd-s-final](https://user-images.githubusercontent.com/110411714/185066270-e4e24a86-a759-4f1e-ac9d-5da5691f6f9e.png)
+![passwd-s-final](https://user-images.githubusercontent.com/110411714/185084682-4f5f85b7-d4cf-4394-9b85-6d86093fa579.png)
 
           Fig-
