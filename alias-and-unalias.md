@@ -20,6 +20,7 @@ The below figure shows the output of alias DK "Dilip Krishnappa".
                             
                                   Figure.1. Output of alias command
 
+
 The below GIF shows the whole process from sourcing scripting file to till the output.  
 
 ![aliascommand2](https://user-images.githubusercontent.com/110412474/185103584-a17656da-4358-4b02-af26-67dfbe97d2cb.gif)
