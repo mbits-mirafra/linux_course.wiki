@@ -8,7 +8,7 @@
 
 ![diag history](https://user-images.githubusercontent.com/110447489/185112116-c47b809a-51ab-44bd-aaaf-06e56530dc7b.jpg)
 
-          Fig: These are all the variations that you have in "cd" command.
+          Fig: These are all the variations that you have in "history" command.
 
 
 # **history**
