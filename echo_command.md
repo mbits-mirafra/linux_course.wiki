@@ -5,7 +5,7 @@ text to the screen.
 ## **echo  command and its variations**  
 The below figure shows echo command and its options.
 ![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png)   
-             Fig 1: Echo command and its variations   
+                                              Fig 1: Echo command and its variations   
  
 
 The below figure shows that output of echo command and its actual output. 
@@ -25,11 +25,11 @@ Output: Hello
                 World  
   
 ##**Writing to a file**  
-
-Use > or >> to include the string in an echo command in a file instead of displaying it as output:  
+the '>>' command holds the string and display the string in a file output.  
 
 syntax : echo -e 'Hello, World' >> test.txt    
-         cat test.txt     
+         cat test.txt   
+The below output shows that the string 'Hello.World' writes to a file 'test.txt' file and display using cat command.     
 output : Hello World
 ## **Printing the value of a variable**:
    We can declare a variable and set its value using the syntax.
