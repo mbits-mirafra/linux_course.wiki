@@ -19,7 +19,9 @@ Here the alias command to create a temporary alias that lasts until the end of t
 
 To remove an alias, use the unalias command as shown below,
 
-****Syntax****: unalias [alias_name]
+****Syntax****: unalias [alias_name]  
+
+****Example****: unalias DK
 
 unalias: Invoke unalias command
 [alias_name]: shortcut given while doing alias
