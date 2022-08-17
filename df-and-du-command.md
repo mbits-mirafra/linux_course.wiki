@@ -10,10 +10,13 @@ The df (disk free) command, is used to display information related to file syste
 
 df [OPTION]... [FILE]...
 
+![df](https://user-images.githubusercontent.com/110448382/185102749-27bee068-47f4-4920-ace7-f8cb429429e3.png)
+
 ## df -h
 
 Use -h option to display size in its human readable (K, M, G) format.
 
+![df-h](https://user-images.githubusercontent.com/110448382/185102797-1bb09b2d-8b2b-4c46-b546-35a62f6c47bb.png)
 
 
 ## du
@@ -24,6 +27,10 @@ The du (disk usage) command, is used to display information related to file syst
 
 du [OPTION]... [FILE]...
 
+![du](https://user-images.githubusercontent.com/110448382/185102901-2aa309c0-eda8-46f4-978c-3286b5a03617.png)
+
 ## du -h
 
 Use -h option to display size in its human readable (K, M, G) format.
+
+![du-h](https://user-images.githubusercontent.com/110448382/185102943-a4074ab0-7c86-430a-a7cf-7fe435bfeb5d.png)
