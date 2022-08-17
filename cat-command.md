@@ -21,10 +21,9 @@ The below figure shows the output of cat file1.txt, where the file1.txt content 
                  Fig.1 :Read the Content of file1.txt and give the output on the terminal
 
 The below figure shows the output of cat file1.txt >> file2.txt, where the output of cat file1.txt will be routed to file2.
-
-![cat display2](https://user-images.githubusercontent.com/110412474/185059930-fe27d6f4-a16d-47db-abde-b1d7cb06ee81.JPG)
-
-                            Fig.2 Routing the content of file1.txt to file2.txt
+![cat display3](https://user-images.githubusercontent.com/110412474/185102450-af36e68f-99dd-470e-97df-e54618f60e97.png)
+                             
+                      Fig.2 Routing the content of file1.txt to file2.txt
 
 The below GIF shows the process of sourcing scripting file and running cat command with routing that output to another file, file2.txt.  
 
@@ -44,9 +43,9 @@ cat -n filename command used to display contents of a file with line numbers.
 
 The below figure shows the output of cat -n file1.txt, where it will display the content of file1 with the line numbers.  
 
-![cat-line number](https://user-images.githubusercontent.com/110412474/185062693-9eb45ade-2567-4641-9222-b5076c6ad634.JPG)
+   ![cat-line number](https://user-images.githubusercontent.com/110412474/185102835-7688e9fb-b637-4b7a-91fe-7d1934769988.JPG)
 
-             Fig.4: Display the content in the file1.txt along with the line numbers in the terminal
+                    Fig.4: Display the content in the file1.txt along with the line numbers in the terminal
 
 The below GIF shows the whole process from sourcing scripting file till the output.          
 
