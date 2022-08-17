@@ -25,8 +25,8 @@ S.No | History commands |Description |
 # **history**
 This command is used to show the previously executed commands. 
 
-  In this below Fig-1 you can see we type some commands  
-  which are list out with event number and time when we use history command 
+  In this below Fig-1 you can see we type some commands , then these commands  
+   are list out with event number and time when we use history command 
 
 
    
@@ -42,6 +42,8 @@ This command is used to show the previously executed commands.
 # **history -c**
 This command is used to remove the whole history  
 
+In this below Fig-2 you can see the we type some commands then we type history -c  
+which is remove the all previously executed commands
  
 ![history -c snap](https://user-images.githubusercontent.com/110447489/185208965-af582175-5fef-4bbe-bfcb-65dc0b623c97.jpg)  
 
@@ -55,6 +57,9 @@ This command is used to remove the whole history
 
 # **history 5**
 This command is used to show the previously 5 executed command  
+
+ In this below Fig-3 you can see we use some commands then use the command history 5   
+ which is list out the previously latest 5 executed commands 
 
 ![history 5 snap](https://user-images.githubusercontent.com/110447489/185211731-5af23af4-fde5-45e5-a21a-e3b77759e5bb.jpg)
 
