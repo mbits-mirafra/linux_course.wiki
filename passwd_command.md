@@ -1,4 +1,4 @@
-# **passwd**
+# **passwd Command**
 
 The passwd command is used to changes passwords for user accounts.  
 A normal user may only change the password for their own account, while the superuser may change the password for any account.  
@@ -7,22 +7,23 @@ passwd also changes the account or associated password validity period. This tas
 
 passwd  [-k]  [-l] [-u [-f]] [-d] [-e] [-n mindays] [-x maxdays] [-w warndays] [-i inactivedays] [-S] [--stdin] [username]
 
+
 ## **Cheat Sheet for all variations of "passwd" commands:**
 
 | **passwd commands with different variations**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-[passwd -l username](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name) | Get into the particular directory.
-[cd ..](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-) | Go back to previous directory.
-[cd dir_1/dir_2](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-dir_1dir_2) | Get into the directory which is inside other directory using path.
-[cd ~](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Directly goes to the home directory.
-[cd /](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Directly goes to the root directory.
-[cd -](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--) | Jump back to the previous state (i.e, where you came from).
-[cd -p directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--p-directory_name) | Get into the directory and Displays the path of the directory where you go.
-[cd directory\ name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory-name) | Get into the directory which has a space in its name.
+[lock](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name) | Get into the particular directory.
+[passwd -u user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-) | Go back to previous directory.
+[passwd -d user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-dir_1dir_2) | Get into the directory which is inside other directory using path.
+[passwd -e user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Directly goes to the home directory.
+[passwd -n days user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Directly goes to the root directory.
+[passwd -x days user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--) | Jump back to the previous state (i.e, where you came from).
+[passwd -w days user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--p-directory_name) | Get into the directory and Displays the path of the directory where you go.
+[passwd -i days user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory-name) | Get into the directory which has a space in its name.
 
-## **passwd -k username**
+## **passwd -k user**
 
-## **passwd -l username**
+## **passwd -l user**
 
 The -l option is used to lock the password of a specified account, and it is available to root only. The result is that the user cannot use the password to log in to the system but can use other means such as SSH public key authentication.
 
@@ -30,13 +31,13 @@ The -l option is used to lock the password of a specified account, and it is ava
 
           Fig-
 
-## **passwd -u username**
+## **passwd -u user**
 
 ![passwd-u-final](https://user-images.githubusercontent.com/110411714/185075746-c7be9ae7-f94d-41a3-8ffb-e99ef570ce40.png)
 
           Fig-
 
-## **passwd -d username**
+## **passwd -d user**
 
 This is a quick way to delete a password for an account.  
 
@@ -44,7 +45,7 @@ This is a quick way to delete a password for an account.
 
           Fig-
 
-## **passwd -e username**
+## **passwd -e user**
 
 This is a quick way to expire a password for an account. The user will be forced to change the password during the next login attempt.
 
@@ -52,7 +53,7 @@ This is a quick way to expire a password for an account. The user will be forced
 
           Fig-
 
-## **passwd -n no of days username**
+## **passwd -n days user**
 
 This sets the number of days before a password can be changed. By default, a value of zero is set, which indicates that the user may change their password at any time.
 
@@ -70,7 +71,7 @@ The value of 10 after the date indicates the minimum number of days until the pa
 
           Fig-
 
-## **passwd -x no of days username**
+## **passwd -x days user**
 
 This means after 90 days, the password is required to be changed.
 
@@ -85,7 +86,7 @@ The value of 90 after 10 indicates the maximum password lifetime.
 
            Fig-
 
-## **passwd -w no of days username**
+## **passwd -w days user**
 
 This will set the number of days in advance the user will begin receiving warnings that the password will expire.
 This means the user will receive warnings that the password will expire 7 days before the expiration.
@@ -94,7 +95,7 @@ This means the user will receive warnings that the password will expire 7 days b
 
           Fig-
 
-## **passwd -i no of days username**
+## **passwd -i days user**
 
 This option is used to disable an account after the password has been expired for a number of days. After a user account has had an expired password for INACTIVE days, the user may no longer sign on to the account.
 This means after a user account has had an expired password for 5 days, the user may no longer sign on to the account.
@@ -103,7 +104,7 @@ This means after a user account has had an expired password for 5 days, the user
 
           Fig-
 
-## **passwd -S username**
+## **passwd -S user**
 
 shows the account evans was created on 7th September 2020 and has a password set with SHA512 encryption.  
 
