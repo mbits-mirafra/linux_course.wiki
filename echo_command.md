@@ -21,14 +21,14 @@ The below figure shows that output of echo command and its actual output.
 ## **Display strings using echo and \v**  
 '\v' option uses to make vertical tab spaces. Using 'echo' command combine with special character like '\v' gives vertical alignment to output text.  
  
-syntax: echo [option] [string]
+syntax: echo [option] [string]  
 Example: echo -e "Hello\vWorld"    
 
 The below output shows that the output text 'hello world' with vertical tab spaces. 
 Output: Hello
                 World    
 ## **Display strings using echo and \t **  
-syntax: echo [option] [string]
+syntax: echo [option] [string]  
 Example: echo -e "Hello\tWorld"      
 
 The below output shows that the output text 'hello world' with horizontal tab spaces. 
@@ -47,12 +47,11 @@ output : Hello World
 We can declare a variable and set its value.    
 echo %variable _name%  prints the value of variable.  
 
-syntax:  set variable _name=value
-         echo %variable _name%  
+syntax:  set variable _name=value  
+echo %variable _name%  
 
-Example:
-    set var_1 = 'hello world'
-    echo %var1%
+Example: set var_1 = 'hello world'  
+         echo %var1%
 The below output shows that declare a variable name 'var_1' and store the 'hello world' value to var_1. Then display the stored value in 'var_1' using echo command.  
 
 Output: hello world  
@@ -61,7 +60,7 @@ Output: hello world
 
 syntax: echo "[string] $([command])  
 
-[string]: The string you want to include with echo
+[string]: The string you want to include with echo  
 [command]: The command you want to combine with the echo command to display the result.  
 
 Example: echo "This is the list of directories and files on this system: $(ls)"  
