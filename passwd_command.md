@@ -7,11 +7,20 @@ passwd also changes the account or associated password validity period. This tas
 
 passwd  [-k]  [-l] [-u [-f]] [-d] [-e] [-n mindays] [-x maxdays] [-w warndays] [-i inactivedays] [-S] [--stdin] [username]
 
-passwd variations:
+## **Cheat Sheet for all variations of "passwd" commands:**
+
+| **passwd commands with different variations**     | **description**                                                                      | 
+|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
+[passwd -l username](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name) | Get into the particular directory.
+[cd ..](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-) | Go back to previous directory.
+[cd dir_1/dir_2](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-dir_1dir_2) | Get into the directory which is inside other directory using path.
+[cd ~](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Directly goes to the home directory.
+[cd /](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Directly goes to the root directory.
+[cd -](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--) | Jump back to the previous state (i.e, where you came from).
+[cd -p directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--p-directory_name) | Get into the directory and Displays the path of the directory where you go.
+[cd directory\ name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory-name) | Get into the directory which has a space in its name.
 
 ## **passwd -k username**
-
-
 ## **passwd -l username**
 
 ![passwd-l-final](https://user-images.githubusercontent.com/110411714/185076007-d10b13e2-de2e-41ae-9c1e-27409c010ebb.png)
