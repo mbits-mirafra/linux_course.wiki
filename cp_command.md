@@ -43,3 +43,7 @@ The below gif shows the how cp -r command copies the contents from source direct
 
                                        Gif.1. cp -r command 
 
+---
+
+****To learn cd command****: https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands
+
