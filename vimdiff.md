@@ -12,4 +12,4 @@ version to another version of the same file. and same as the gvim window also.
 
 in each window the 'diff' option will be set, which causes the differences to be highlighted.
 
-image of all window 
+image of all windows
