@@ -145,7 +145,8 @@ This command is used to display the version of tail which is currently running o
 
 In the below Fig-9 you can see that by using this command we can see the tail version running on my system.
 
-![tail_version (1)](https://user-images.githubusercontent.com/110398433/185196314-da9ef4cb-da18-467c-8bef-d5aa14028f2a.png)
+![tail_version (1)](https://user-images.githubusercontent.com/110398433/185200996-c2563cf2-ce86-4146-bab5-1213b2bb6a91.png)
+
 
 
                  ### Fig-9: Usage of tail --version command.
