@@ -1,6 +1,9 @@
 pwd stands for Print Working Directory. It prints the path of the working directory, starting from the root. $PWD is an [environment variable] which stores the path of the current directory.
 
-There are two main flags in pwd command . 
+![pwd_pre](https://user-images.githubusercontent.com/106074838/185098477-9e34055c-5764-4b28-9b10-1f8780c85168.gif)  
+There are two main flags in pwd command .  
+
+  
 
 pwd -L: Prints the symbolic path.
 
@@ -47,6 +50,8 @@ Prints the path to the current directory. All the components are directory names
 
 **Syntax** : pwd --P
  **lab add **  
+ **gif of Both pwd -L and pwd -P command **
+![pwd_-L ](https://user-images.githubusercontent.com/106074838/185111054-117db35f-07b0-42ca-9d3d-5d884637dfc5.gif)  
 
 
 ***********
