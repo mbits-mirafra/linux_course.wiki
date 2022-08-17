@@ -26,7 +26,7 @@ passwd variations:
 
 ## **passwd -e username**
 
-![passwd-e-final (2)](https://user-images.githubusercontent.com/110411714/185074683-a8dec4f1-5cef-4139-928e-04db4e8ed3ca.png)
+![passwd-e-final](https://user-images.githubusercontent.com/110411714/185083824-f209be60-84a3-4336-8ac1-64f371186f50.png)
 
 ## **passwd -n no of days username**
 
