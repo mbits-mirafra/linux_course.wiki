@@ -32,7 +32,7 @@ This command is used simply to create a directory in Linux.
 
 ![mkdir1](https://user-images.githubusercontent.com/110443268/185130270-ed59def7-e4ae-4521-989f-a223273b1ae1.png)
      
-                                         **Figure.1**   Directory created
+                                         Figure.1.  Directory created
 
 
 ![single](https://user-images.githubusercontent.com/106074838/184899880-95d47c87-1dbd-47af-8486-d3c5757d5c8c.gif)  
@@ -50,6 +50,12 @@ This command is used simply to create a directory in Linux.
 This command is used to create multiple directories with the use of a single command.
 
 
+   The below figure shows two directories is created .
+
+
+![mkdir2 drawio](https://user-images.githubusercontent.com/110447788/185192308-75965918-e51f-4b2a-8737-59afa5c67e3e.png)
+
+                                                        Figure.2. Representing two directories is created
   
 ![mul](https://user-images.githubusercontent.com/106074838/185051565-fb302db9-853b-4a88-9d70-aa22519dc64b.gif)  
   
@@ -64,7 +70,14 @@ This command is used to create subdirectories in a parent directory. Here, the d
 This command is for creating multiple directories but with a hierarchy of parent and child and sub-child.
 _Either the director is already created , while executing this command it will not show any error. It will execute successfully. 
  
-syntax : mkdir -p parent1 paren2/child  
+syntax : mkdir -p parent1 paren2/child
+ 
+The below figure shows bangalore , mangalore are parent directories and manipal is sub directory
+
+![mkdir3 drawio](https://user-images.githubusercontent.com/110447788/185193776-d4dc471b-be4e-4701-a178-1cdeda4c1bb6.png)
+ 
+                                                          Figure.3. Representation of parent and sub directory
+  
 ![2gen mul](https://user-images.githubusercontent.com/106074838/185045126-4d523ca1-8a33-459b-8b23-e42376bde8d5.gif)  
        
 **Github lab link: **   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%203generations.csh    
@@ -72,6 +85,13 @@ syntax : mkdir -p parent1 paren2/child
 In the next example - two parent directories are created and one child directory.    
   
 syntax : mkdir -p parent/child/sub-child    
+
+The below figure shows two parent and one child directory is created
+
+![mkdir 4 drawio](https://user-images.githubusercontent.com/110447788/185194975-d4ea9ce2-4539-4ba6-9bb1-2bf9bb284a34.png)
+
+                                       Figure.4. Representation  of parent and child directory .
+
 ![3gen mul](https://user-images.githubusercontent.com/106074838/185049310-8b5ead8e-86ac-4c70-8459-d79018b3f75b.gif)  
      
 **Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%202generations.csh  
@@ -84,6 +104,12 @@ syntax : mkdir -p parent/child/sub-child
  This command is used to create a directory DirM with [rwx permissions]
 The mkdir command by default gives rwx permissions for the current user only.
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
+
+The below figure shows 
+
+![mkdir5 drawio](https://user-images.githubusercontent.com/110447788/185196387-307bb12a-dd31-404d-81c0-d1d322c3a3ba.png)
+
+                                                        Figure.5.
 ![mkdir_777](https://user-images.githubusercontent.com/106074838/185056004-5d9827f4-1044-44ac-99f1-9a62dea53a58.gif)  
 
 
