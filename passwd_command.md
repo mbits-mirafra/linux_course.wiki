@@ -28,10 +28,14 @@ passwd variations:
 
 ## **passwd -i no of days username**
 
+![passwd-i-final](https://user-images.githubusercontent.com/110411714/185067651-bd9ff0c8-0eaa-4b1f-b752-f70e7be9183c.png)
+
+          Fig-
+
 ## **passwd -S username**
 
 shows the account evans was created on 7th September 2020 and has a password set with SHA512 encryption.  
 
 ![passwd-s-final](https://user-images.githubusercontent.com/110411714/185066270-e4e24a86-a759-4f1e-ac9d-5da5691f6f9e.png)
 
-          Fig-1:
+          Fig-
