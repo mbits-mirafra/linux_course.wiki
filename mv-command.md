@@ -9,6 +9,13 @@ It has two distinct functions:
 2. It moves a group of files to a different directory. 
 
  **Syntax**: mv [options] source destination
+
+The below figure shows how to move a file into directory.
+
+![Untitled Diagram-Page-7 drawio (1)](https://user-images.githubusercontent.com/110447788/185234416-5f54f922-d8f7-499a-be0b-3ff8e4deccbb.png)
+
+                           Figure.1. Usage of mv command
+
 ![mv](https://user-images.githubusercontent.com/106074838/185203579-636aa8e8-5b47-4d2b-9781-f208c691d9fd.gif)  
 
 ***
@@ -17,7 +24,13 @@ It has two distinct functions:
 "rename' stand for rename the files. The rename command is not available by default.  
 To use mv to rename a file type . after moving the contains old file will be deleted.  
 **Syntax**: mv [options] source destination  
+
+The below figure shows how to rename the files name.
+
  
+![Untitled Diagram-Page-8 drawio](https://user-images.githubusercontent.com/110447788/185234658-c7c0b928-0796-43eb-9c69-cfe31b4bdc43.png)
+
+                              Figure.2. Usage of rename command
 
 ![rn_mv](https://user-images.githubusercontent.com/106074838/185204387-06b02c6a-16d6-465b-b9d2-e5eb2256062d.gif)  
 
