@@ -20,6 +20,16 @@ pwd -L: Prints the symbolic path.
 pwd -P: Prints the actual path.
 
 ***
+
+
+## Cheat Sheet for pwd command 
+S.No | pwd commands | Description|
+:------|:------------|:-----------|
+1.|[pwd](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd)| Give the present working path|
+2.|[pwd -P](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd--p---)|Print the actual path|
+3.|[pwd -L](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd--l--) |Print the symbolic path|
+
+***
 ## Symbolic Links
 
 A symlink is a symbolic Linux/ UNIX link that points to another file or folder on your computer, or a connected file system. This is similar to a Windows shortcut.
