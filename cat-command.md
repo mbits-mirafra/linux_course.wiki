@@ -1,4 +1,4 @@
-# cat 
+# cat command
 
 cat short for ‘concatenate’, is a very useful command.  Using the cat command, you can create a file, view file content, concatenate files, and file output redirection.
 
@@ -12,12 +12,13 @@ The below command will copy the contents of file1.txt to file2.txt using the (>)
 
 cat file1.txt >> file2.txt
 
-![cat operation](https://user-images.githubusercontent.com/110412474/185053990-26e6c57b-4502-42d7-b99f-b17fd588e221.JPG)
+![cat display](https://user-images.githubusercontent.com/110412474/185057716-b3897a8e-ecba-47f8-aaea-4d7264e986ef.JPG)
 
                  Fig.1 :Read the Content of file1.txt and give the output on the terminal
 
 
-![Routing](https://user-images.githubusercontent.com/110412474/185054264-087c57e4-35c0-4b47-883b-3b7d0a2fc511.JPG)
+![cat display2](https://user-images.githubusercontent.com/110412474/185059930-fe27d6f4-a16d-47db-abde-b1d7cb06ee81.JPG)
+
 
                   Fig.2 Routing the content of file1.txt to file2.txt
 
