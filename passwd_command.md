@@ -28,3 +28,17 @@ passwd variations:
 ## **passwd -i no of days username**
 
 ## **passwd -S username**
+
+shows the account evans was created on 7th September 2020 and has a password set with SHA512 encryption.
+
+<html>
+<body>
+<!--StartFragment-->
+
+passwd -S evans
+--
+  | evans PS 2020-09-07 0 99999 7 -1 (Password set, SHA512 crypt.)
+
+<!--EndFragment-->
+</body>
+</html>
