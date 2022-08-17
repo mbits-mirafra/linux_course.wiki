@@ -12,8 +12,16 @@ S.No | Remove Commands | Description|
 
 ## 1. **rmdir dir_name** - 
 * "rm" stands for remove .
-* rm command is used to remove objects such as files, directories, symbolic links and so on from the file system like UNIX. 
+* rm command is used to remove objects such as files, directories, symbolic links and so on from the file system like UNIX.
+ 
 _ Example: _rmdir manipal_b6_dummy_  _
+
+The below figure shows removing a directory or a file .
+
+![Untitled Diagram-Page-3 drawio](https://user-images.githubusercontent.com/110447788/185224359-42e2c486-f760-4081-ab09-cf16d9ecbb7f.png)
+
+                          Figure.1. Removing a single directory .
+
 ![rm_single](https://user-images.githubusercontent.com/106074838/185116245-ff0628c4-5766-4324-92e3-c638e490e322.gif)  
 
 **lab add** -
@@ -26,6 +34,12 @@ _ Example: _rmdir manipal_b6_dummy_  _
 * This command is use to delete the multiple directories .   
 _ Example: _rm -rf manipal_b5_dummy manipal_b6_dummy_   _
  _Here, manipal_b5_dummy and manipal_b6_dummy directories are deleted.  _
+
+The below figure shows how to remove multiple directories .
+
+![rm2drawio](https://user-images.githubusercontent.com/110447788/185225536-b7f96dfc-ecbc-41ee-85db-f14e05323dea.png)
+
+                         Figure.2. Removing two directories 
 
 ![rm_mul](https://user-images.githubusercontent.com/106074838/185121271-6b475f82-f391-4e72-952a-2d3856172b97.gif)  
 
@@ -42,6 +56,13 @@ _ Example: _rm -rf manipal_b5_dummy manipal_b6_dummy_   _
 **_Note: -f option of rm command will not work for write-protect directories._**
 _Example: _rm -f myfile.txt yourfile.txt_   _
 _Here, files named myfile.txt and yourfile.txt both files will be deleted.  _
+
+The below figure shows how to remove multiple files .
+
+![rm44 drawio](https://user-images.githubusercontent.com/110447788/185225884-8b847dc9-a439-4541-a577-880fbd38364c.png)
+
+                         Figure.3. Removing multiple files .
+
 ![rm_file](https://user-images.githubusercontent.com/106074838/185128986-29937eed-899d-4480-b842-f3faf0c730e3.gif)  
 
 
@@ -52,6 +73,13 @@ _Here, files named myfile.txt and yourfile.txt both files will be deleted.  _
 ## 4. **rm -d dir_name** - 
 This command is used to delete the empty directories only.  
 _Example: _rm -d linux_basics_   _
+
+The below figure shows how to delete empty directories .
+
+![Untitled Diagram-Page-6 drawio (1)](https://user-images.githubusercontent.com/110447788/185226415-3dc4ff48-ed0b-4249-ae84-c5d8ef508801.png)
+
+                             Figure.4. Removing empty directory 
+
 ![rm_empty](https://user-images.githubusercontent.com/106074838/185127387-adab4804-d1c8-452c-b408-fa00d4f2cc5e.gif)  
 
   **lab add**
