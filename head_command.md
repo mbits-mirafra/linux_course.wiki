@@ -24,6 +24,7 @@ head -c [number] [file _name]
 
 ![bytesfile](https://user-images.githubusercontent.com/110509375/185122760-8b0f52d4-08cd-45e3-ad28-dcc44bc1daef.png)
 ![gif-byte](https://user-images.githubusercontent.com/110509375/185137257-2ff29b6a-8e82-4573-8a66-bbc6613f0d70.gif)
+## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_bytes.csh
 
 
 ## head -n 
