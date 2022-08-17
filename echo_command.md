@@ -14,7 +14,7 @@ The below figure shows that output of echo command and its actual output.
 The below figure shows that output of echo command and its actual output. 
 ![echo1 gif](https://user-images.githubusercontent.com/110484152/185114169-99936646-079b-4557-8cd3-6e43181b68b5.gif)    
 
-##**Display strings**  
+## **Display strings**  
 '\v' option uses to make vertical tab spaces.
  
 syntax: echo [option] [string]
@@ -24,26 +24,28 @@ The below output shows that the output text 'hello world' with vertical tab spac
 Output: Hello
                 World  
   
-##**Writing to a file**  
+## **Writing to a file**  
 the '>>' command holds the string and display the string in a file output.  
 
 syntax : echo -e 'Hello, World' >> test.txt    
          cat test.txt   
-The below output shows that the string 'Hello.World' writes to a file 'test.txt' file and display using cat command.     
+The below output shows that the string 'Hello, World' writes to a file 'test.txt' file and display using cat command.     
 output : Hello World
-## **Printing the value of a variable**:
-   We can declare a variable and set its value using the syntax.
-   syntax:
+## **Printing the value of a variable**  
 
-   set variable_name=value
-   echo %variable_name%
+We can declare a variable and set its value.    
+echo %variable _name%  prints the value of variable.  
 
-   echo %variable_name% print the value of variable.
-   Example:
+syntax:  set variable _name=value
+         echo %variable _name%  
+
+Example:
     set var_1 = 'hello world'
     echo %var1%
+The below output shows that declare a variable name 'var_1' and store the 'hello world' value to var_1. Then display the stored value in 'var_1' using echo command.  
 
-    Output: hello world
+Output: hello world  
+
 ## **Displaying Command Outputs**
     syntax:
 
