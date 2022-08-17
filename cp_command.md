@@ -11,9 +11,13 @@ Example : cp file1.txt file2.txt
     
 ![cp pic](https://user-images.githubusercontent.com/110484152/185111204-99495778-10e8-4024-a9fb-020bb1c979a3.png)
 
-gif
+                                       Fig.1. cp command output
+
+The below gif will show how copy command works in linux and copied happens in destination directory from source directory.
  
 ![copy_command](https://user-images.githubusercontent.com/110448056/185128151-c0749588-25d3-458c-b131-aa059dd573a9.gif)
+
+                                       Gif.1. cp command gif
 
 
 ## **cp -r**  
