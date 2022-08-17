@@ -7,6 +7,4 @@
    cp [source file] [destination file]   
    Example : cp file1.txt file2.txt
     
-![pp1](https://user-images.githubusercontent.com/110484152/185109668-0dd5935e-ab7c-4eba-9a31-5b91673d2b1c.png)
-
-
+![cp pic](https://user-images.githubusercontent.com/110484152/185111204-99495778-10e8-4024-a9fb-020bb1c979a3.png)
