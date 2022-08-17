@@ -61,7 +61,8 @@ _The permissions digit of a specific user class is the sum of the values of the 
 6 (4+2+0) – Read and write permissions.
 
 7 (4+2+1) – Read, write, and execute permission.
-
+![ch](https://user-images.githubusercontent.com/106074838/185075752-cd58bdbd-ae89-4e37-8fc5-3298d1cca610.gif)  
+**Github lab link: **
 
 ***
 
