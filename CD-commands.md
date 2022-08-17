@@ -40,6 +40,9 @@ Path-2: I have used **pwd** in source file to check the path after using **cd di
 
           GIF-1: giphy for cd directory_name command.
 
+![tail_gif](https://user-images.githubusercontent.com/110398433/185054560-8e8a0f86-0e46-44bd-a7e9-73e6da48fe90.gif)
+
+
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd.csh
 
 
