@@ -42,9 +42,9 @@ unalias: Invoke unalias command
 
 Here unalias command removes the created alias for Dilip Krishnappa.
 
-![newunalias1](https://user-images.githubusercontent.com/110412474/185180460-44f854f7-33e0-4b20-b9d3-aa09fec6dd65.jpg)
+![nowunaliasedited](https://user-images.githubusercontent.com/110412474/185183093-925298a8-c3c6-4923-aa32-4b622c9adaa5.jpg)
 
-              fig2. output of unalias command
+                    fig2. output of unalias command
 
 ![newunalias1](https://user-images.githubusercontent.com/110412474/185180735-1eeb9acf-c0e5-4ad3-b4f5-0280b43771ae.gif)
 
