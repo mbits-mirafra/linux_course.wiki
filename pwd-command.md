@@ -6,6 +6,8 @@ The below figure shows the path of working directory starting from the root .
 
                                    Figure.1. Prints the working directory
 
+The below GIF shows the whole process from sourcing scripting file till the output.
+
 
 
 ![pwd_pre](https://user-images.githubusercontent.com/106074838/185098477-9e34055c-5764-4b28-9b10-1f8780c85168.gif)  
