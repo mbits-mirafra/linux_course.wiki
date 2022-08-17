@@ -21,41 +21,53 @@ The below figure shows that output of echo command and its actual output.
 ## **Display strings using echo and \v**  
 '\v' option uses to make vertical tab spaces. Using 'echo' command combine with special character like '\v' gives vertical alignment to output text.  
  
-**syntax**: echo [option] [string]  
-**Example**: echo -e "Hello\vWorld"    
+**syntax**:    
+echo [option] [string]    
+
+**Example**:   
+echo -e "Hello\vWorld"    
 
 The below output shows that the output text 'hello world' with vertical tab spaces.   
-**Output**: Hello  
-                World    
+**Output**:  
+Hello  
+        World    
   
 ## **Display strings using echo and \t **   
  
-**syntax**: echo [option] [string]  
-**Example**: echo -e "Hello\tWorld"      
+**syntax**:   
+echo [option] [string]   
+ 
+**Example**:   
+echo -e "Hello\tWorld"      
 
 The below output shows that the output text 'hello world' with horizontal tab spaces.   
   
-**Output**: Hello  World    
+**Output**:  
+Hello  World    
   
 ## **Writing to a file**  
-the '>>' command holds the string and display the string in a file output.  
+The '>>' command holds the string and display the string in a file output.  
 
-**syntax** : echo -e 'Hello, World' >> test.txt      
-             cat test.txt  
+**syntax** :  
+echo -e 'Hello, World' >> test.txt      
+cat test.txt  
      
-**Example**: echo -e 'Hello, World' >> test.txt      
-             cat test.txt    
+**Example**:   
+echo -e 'Hello, World' >> test.txt      
+cat test.txt    
 
 The below output shows that the string 'Hello, World' writes to a file 'test.txt' file and display using cat command.   
     
-**output** : Hello World  
+**output** :  
+Hello World  
 
 ## **Printing the value of a variable**  
 
-We can declare a variable and set its value.    
+Declare a variable and set its value.    
 echo %variable _name%  prints the value of variable.  
 
-**syntax** : set variable _name=value  
+**syntax** :  
+set variable _name=value  
 echo %variable _name%  
 
 **Example**:   
@@ -64,21 +76,29 @@ echo %var1%
 
 The below output shows that declare a variable name 'var_1' and store the 'hello world' value to var_1. Then display the stored value in 'var_1' using echo command.  
 
-**Output**: hello world  
+**Output**:   
+hello world  
 
 ## **Displaying Command Outputs**  
 
-**syntax**: echo "[string] $([command])  
+**syntax**:   
+echo "[string] $([command])  
 
 [string]: The string you want to include with echo  
 [command]: The command you want to combine with the echo command to display the result.  
 
-**Example**: echo "This is the list of directories and files on this system: $(ls)"  
+**Example**:  
+echo "This is the list of directories and files on this system: $(ls)"  
 
 The below output shows that string combines with command. The string 'This is the list of directories and files on the system' combines with 'ls' command. Using 'ls' command it displays the list of files and directories   
 
-**Output**:  This is the list of directories and files on this system
-            (Also displays the files and directories)
+**Output**:   
+This is the list of directories and files on this system  
+file.txt  
+file1.txt  
+dir1  
+dir2  
+
 
 
 ---
