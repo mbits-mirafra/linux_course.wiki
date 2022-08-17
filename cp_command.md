@@ -6,6 +6,7 @@
    syntax:
    cp [source file] [destination file]   
    Example : cp file1.txt file2.txt
-![ss1](https://user-images.githubusercontent.com/110484152/185062558-9f7a5d70-d743-4eea-997d-6e226f040026.png)
- 
+    
+![pp1](https://user-images.githubusercontent.com/110484152/185109668-0dd5935e-ab7c-4eba-9a31-5b91673d2b1c.png)
+
 
