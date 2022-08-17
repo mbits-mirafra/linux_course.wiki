@@ -27,19 +27,25 @@ Example: echo -e "Hello\vWorld"
 The below output shows that the output text 'hello world' with vertical tab spaces.   
 Output: Hello  
                 World    
-## **Display strings using echo and \t **  
+  
+## **Display strings using echo and \t **   
+ 
 syntax: echo [option] [string]  
+  
 Example: echo -e "Hello\tWorld"      
 
 The below output shows that the output text 'hello world' with horizontal tab spaces.   
+  
 Output: Hello  World    
   
 ## **Writing to a file**  
 the '>>' command holds the string and display the string in a file output.  
 
 syntax : echo -e 'Hello, World' >> test.txt      
-         cat test.txt   
-The below output shows that the string 'Hello, World' writes to a file 'test.txt' file and display using cat command.     
+         cat test.txt     
+
+The below output shows that the string 'Hello, World' writes to a file 'test.txt' file and display using cat command.   
+    
 output : Hello World  
 
 ## **Printing the value of a variable**  
@@ -50,8 +56,10 @@ echo %variable _name%  prints the value of variable.
 syntax:  set variable _name=value  
 echo %variable _name%  
 
-Example: set var_1 = 'hello world'  
-         echo %var1%
+Example:   
+set var_1 = 'hello world'    
+echo %var1%  
+
 The below output shows that declare a variable name 'var_1' and store the 'hello world' value to var_1. Then display the stored value in 'var_1' using echo command.  
 
 Output: hello world  
