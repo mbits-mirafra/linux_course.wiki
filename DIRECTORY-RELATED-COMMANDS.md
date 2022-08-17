@@ -15,8 +15,9 @@ You can go into your home directory anytime using the following command −
 
 
 ***
-
-
+## ****mkdir command cheat sheet****
+|S.No.    |**mkdir different options**    |**description**   |
+|:-------|:--------------------------------|:-----------------|
 
  ## **MKDIR COMMANDS**-   
  MKDIR commands are the basic commands to create the directory.
@@ -26,6 +27,7 @@ Syntax - mkdir [option] directory_name
 
 <u>**Commands for creating the directory**
 1. **mkdir directory_name** - 
+
 This command is used simply to create a directory in Linux.
 
   The below figure shows directory is created .
