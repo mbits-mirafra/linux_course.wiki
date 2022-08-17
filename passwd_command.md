@@ -12,14 +12,15 @@ passwd  [-k]  [-l] [-u [-f]] [-d] [-e] [-n mindays] [-x maxdays] [-w warndays] [
 
 | **passwd commands with different variations**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-[lock](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name) | Get into the particular directory.
-[passwd -u user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-) | Go back to previous directory.
-[passwd -d user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-dir_1dir_2) | Get into the directory which is inside other directory using path.
-[passwd -e user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Directly goes to the home directory.
-[passwd -n days user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Directly goes to the root directory.
-[passwd -x days user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--) | Jump back to the previous state (i.e, where you came from).
-[passwd -w days user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--p-directory_name) | Get into the directory and Displays the path of the directory where you go.
-[passwd -i days user](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory-name) | Get into the directory which has a space in its name.
+[passwd -l [user]]() | Get into the particular directory.
+[passwd -u [user]]() | Go back to previous directory.
+[passwd -d [user]]() | Get into the directory which is inside other directory using path.
+[passwd -e [user]]() | Directly goes to the home directory.
+[passwd -n days [user]]() | Directly goes to the root directory.
+[passwd -x days [user]]() | Jump back to the previous state (i.e, where you came from).
+[passwd -w days [user]]() | Get into the directory and Displays the path of the directory where you go.
+[passwd -i days [user]]() | Get into the directory which has a space in its name.
+[passwd -S [user]]() | 
 
 ## **passwd -k user**
 
