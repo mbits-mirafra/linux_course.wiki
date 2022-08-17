@@ -6,14 +6,14 @@
 
 ![vim1](https://user-images.githubusercontent.com/110448056/184855090-8e847ca4-156f-4093-b499-0de49843786a.png)
 
-                                                       Figure.1. Creating vim file
+                                          Figure.1. Creating vim file
 
 
 **Step-2:-** vi editor window will open and it will looks like picture given below.
 
 ![vim2](https://user-images.githubusercontent.com/110448056/184855553-654024a1-8d8a-4b91-81ba-94f7073d5813.png)
 
-                                                       Figure.2. vim editor window
+                                           Figure.2. vim editor window
 
 
 **Step-3:-** go to insert mode by pressing i from the keyboard.
