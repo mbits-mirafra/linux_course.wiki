@@ -128,6 +128,23 @@ In the below Fig-8 you can see that by using this command you can first display 
 
                GIF-7: giphy for tail file_name1 file_name2 command.
 
+
+## tail --version
+
+This command is used to display the version of tail which is currently running on your system.
+
+In the below Fig-9 you can see that by using this command we can see the tail version running on my system.
+
+![tail_version (1)](https://user-images.githubusercontent.com/110398433/185154792-646de1b6-692c-4517-b382-6710751f6304.png)
+
+                 ### Fig-9: Usage of tail file_name1 file_name2 command.
+
+![tail_version_gif](https://user-images.githubusercontent.com/110398433/185154976-651247e7-1055-4ee5-bc18-2a1bcd9566fa.gif)
+
+
+               GIF-8: giphy for tail file_name1 file_name2 command.
+
+
           
 
 
