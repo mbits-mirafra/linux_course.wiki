@@ -26,10 +26,11 @@ passwd variations:
 
 ## **passwd -w no of days username**
 
-## **passwd -i no of days username**  
+## **passwd -i no of days username**
 
-  
-![passwd-i-final](https://user-images.githubusercontent.com/110411714/185067893-eb6367c7-2076-4255-bc36-1c6eb0eafc8b.png)
+hi  
+
+![passwd-i-final](https://user-images.githubusercontent.com/110411714/185068238-12fb96dd-e046-4f0d-a747-02136e2c71e3.png)
 
           Fig-
 
