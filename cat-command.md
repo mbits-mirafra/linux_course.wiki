@@ -8,7 +8,7 @@ cat filename.txt command displays the file contents. The most basic and common u
 
 ****Syntax****: cat filename
 
-Example: cat file1.txt
+****Example****: cat file1.txt
 
 The below command will copy the contents of file1.txt to file2.txt using the (>) operator, this is called as Routing.
 
@@ -30,21 +30,29 @@ The below GIF shows the process of sourcing scripting file and running cat comma
 
 ![Animation](https://user-images.githubusercontent.com/110412474/185054733-5ecabea6-fade-45bc-898f-0375223d12ad.gif)
 
-                   gif.1: Display the content of file1.txt and routing of content file1.txt to file2.txt
+                   gif.1: Process of sourcing cat file1.txt file and routing the output to file2
 
                   
 
-## ****cat -n filename.txt****
+## ****cat -n filename****
 
-cat -n filename.txt command used to display contents of a file with line numbers.
+cat -n filename command used to display contents of a file with line numbers.  
+
+****Syntax****: cat -n filename  
+
+****Example****: cat -n filename.txt  
+
+The below figure shows the output of cat -n file1.txt, where it will display the content of file1 with the line numbers.  
 
 ![cat-line number](https://user-images.githubusercontent.com/110412474/185062693-9eb45ade-2567-4641-9222-b5076c6ad634.JPG)
 
+             Fig.4: Display the content in the file1.txt along with the line numbers in the terminal
 
-           Fig.4: Display the content in the file1.txt along with the line numbers in the terminal
+The below GIF shows the whole process from sourcing scripting file till the output.          
 
 ![cat-n](https://user-images.githubusercontent.com/110412474/185062936-a97f8ad0-2b39-4107-9896-b1fca364b18e.gif)
 
+                              gif.2: Process of sourcing cat -n file1.txt
 
-                      gif.2: shows to user to follow the steps in the gif
 
+                            
