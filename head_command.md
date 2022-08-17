@@ -23,7 +23,7 @@ In the below fig-1 its showing that printing the first 10 lines defaultly when w
 
 ![headfile](https://user-images.githubusercontent.com/110509375/185112185-2905728b-f40c-4f4e-8be3-4c29432d1f33.png)
 
-                                             *Fig-1*
+                                             *Fig-1* - head[file_name]
 
 ![gif-head (2)](https://user-images.githubusercontent.com/110509375/185126304-551442c9-fa8d-4899-b9e4-943f7daa8fd4.gif)
 
@@ -41,7 +41,7 @@ In this fig-2 it shows the number of bytes or characters which we mentioned .Her
 
 ![bytesfile](https://user-images.githubusercontent.com/110509375/185122760-8b0f52d4-08cd-45e3-ad28-dcc44bc1daef.png)
 
-                                           *FIG-2*
+                                           *FIG-2* - head -c <num> [file_name]
 ![gif-byte](https://user-images.githubusercontent.com/110509375/185137257-2ff29b6a-8e82-4573-8a66-bbc6613f0d70.gif)
 ## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_bytes.csh
 
@@ -55,7 +55,7 @@ Here head -n <num> file _name (or) head -n<num> file _name same.
 
 ![linesfile](https://user-images.githubusercontent.com/110509375/185115144-a784fce0-d031-4a11-b263-e23531c285a9.png)
 
-                                         *FIG-3*
+                                         *FIG-3* - head -n <num> [file_name]
 ![gif-lines](https://user-images.githubusercontent.com/110509375/185119445-a3618dda-d373-4c3c-9c5e-3154647c84da.gif)
 
 ## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_lines.csh
@@ -72,7 +72,7 @@ In the below fig-4 we can see the contents with the file _name.Here we have cons
 ![verbosefile](https://user-images.githubusercontent.com/110509375/185110984-118ea2d7-926f-4c80-ab91-fbce5635931f.png)
 
 
-                                            *FIG-4*
+                                            *FIG-4* - head -v file_name
 
 
 ![gif-verbose (3)](https://user-images.githubusercontent.com/110509375/185115853-c756521e-0dfb-443c-be07-df52130ce374.gif)
@@ -84,16 +84,30 @@ In the below fig-4 we can see the contents with the file _name.Here we have cons
 ## head -q
 Display the content without the filename.
 ### syntax
-head -q [file _name]
+head -q [file _name] [file2_name]
 
 In fig-5 we can see the contents without the file name .Here we have considered the 2  files and we used the head -q file1 file2 command it gives us the contents without file name regardlessly as one file.
 
 ![quietfile](https://user-images.githubusercontent.com/110509375/185109055-bfd52634-0347-4d24-9898-d3d0d8b864ee.png)
 
-                                                *FIG-5*
+                                                *FIG-5* - head -q [file1] [file2]
 ![gif-quiet](https://user-images.githubusercontent.com/110509375/185098356-c58565aa-100f-4b27-bf84-ce18a64eaa79.gif)
 
-## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_quiet.csh
+## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_quiet.csh 
+## head [file1] [file2]
+This command prints the first 10 lines of each file.
+### syntax
+In fig-6 we can see that first 10 lines of each file wih file names.Here we have used the head [file1_name] [file2_name] command
+so it prints only first 10 lines of the each file.
+
+![multiplefile](https://user-images.githubusercontent.com/110509375/185220558-767f7970-3583-4d6c-83db-5805b2d1974e.png)
+
+                                         *FIG-6* - head [file1_name] [file2_name]
+
+![gif-multiple](https://user-images.githubusercontent.com/110509375/185223581-d37ff0d1-4b96-43ca-b4dd-27eea1025e3b.gif)
+
+
+
 
 
 
