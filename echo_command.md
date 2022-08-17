@@ -1,6 +1,6 @@
 # **echo command**
-echo command in linux used to display line of text/string that are passed as an argument.It is mostly used in batch files to output status
-text to the screen. 
+Echo is a simple command that simply prints its arguments on the display.  
+It is mostly used in files to output status text to the screen.
 
 ## **echo  command and its variations**  
 The below figure shows echo command and its options.
