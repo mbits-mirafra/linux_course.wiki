@@ -39,3 +39,7 @@ The below figure shows the recursive copy operation and it's output.
                                        Fig.1. cp -r command output
 
 The below gif shows the how cp -r command copies the contents from source directory to destination directory.
+![cp-r_command](https://user-images.githubusercontent.com/110448056/185155791-a9a72711-7a97-4528-96f0-923dd3da8764.gif)
+
+                                       Gif.1. cp -r command 
+
