@@ -54,5 +54,9 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
                               gif.2: Process of sourcing cat -n file1.txt
 
+---
+
+****To learn df command****:https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command 
+
 
                             
