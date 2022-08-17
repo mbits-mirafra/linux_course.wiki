@@ -10,6 +10,8 @@ head [file _name]
 
 ![headfile](https://user-images.githubusercontent.com/110509375/185112185-2905728b-f40c-4f4e-8be3-4c29432d1f33.png)
 
+                                        **Fig-1**
+
 ![gif-head (2)](https://user-images.githubusercontent.com/110509375/185126304-551442c9-fa8d-4899-b9e4-943f7daa8fd4.gif)
 
 ## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head.csh
