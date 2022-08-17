@@ -3,9 +3,9 @@ echo command in linux used to display line of text/string that are passed as an 
 text to the screen. 
 
 ## echo  command and its variations
-![2](https://user-images.githubusercontent.com/110484152/185018272-0b4ee620-1e5d-418a-a9ac-6299b380d7d0.png)
-   syntax :
+[![2](https://user-images.githubusercontent.com/110484152/185018272-0b4ee620-1e5d-418a-a9ac-6299b380d7d0.png)]
 1. Display strings
+   syntax
    echo [option] [string]
    \v option used to make vertical tab spaces.
     echo -e "Hello \v World
