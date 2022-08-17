@@ -37,14 +37,14 @@ text to the screen.
 
     Output: hello world
 
-4.Displaying Command Outputs
-  syntax:
+4. Displaying Command Outputs
+    syntax:
 
-  echo "[string] $([command])
+   echo "[string] $([command])
 
-  [string]: The string you want to include with echo
-  [command]: The command you want to combine with the echo command to display the result. 
+   [string]: The string you want to include with echo
+   [command]: The command you want to combine with the echo command to display the result. 
   
-  Example: echo "This is the list of directories and files on this system: $(ls)"
-  Output:  This is the list of directories and files on this system
+   Example: echo "This is the list of directories and files on this system: $(ls)"
+   Output:  This is the list of directories and files on this system
             (Also displays the files and directories)
