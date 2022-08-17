@@ -54,8 +54,8 @@ Hello  World
 The '>>' command holds the string and display the string in a file output.  
 
 **syntax** :  
-echo -e 'Hello, World' >> test.txt      
-cat test.txt  
+echo -e [string] >> file.txt      
+cat file.txt  
      
 **Example**:   
 echo -e 'Hello, World' >> test.txt      
