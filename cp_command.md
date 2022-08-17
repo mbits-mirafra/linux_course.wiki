@@ -29,8 +29,10 @@ syntax: cp -r [source file] [destination file]
   
 Example: cp -r [source file] [destination file]  
   
-If the Destination file doesn’t exist, cp creates it and copies content of source file recursively. If the destination file exists then copy the contents  of source file  to destination file.
+**Note:-** If the Destination file doesn’t exist, cp creates it and copies content of source file recursively. If the destination file exists then copy the contents  of source file  to destination file.
+
 ----
+
 The below figure shows the recursive copy operation and it's output.
 ![cp-r](https://user-images.githubusercontent.com/110448056/185145746-a127654e-b664-45e5-8003-fb2cb928987c.png)
 
