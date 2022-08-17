@@ -4,7 +4,11 @@ text to the screen.
 
 ## **echo  command and its variations**  
 The below figure shows echo command and its options.
-![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png)   
+
+
+![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png) 
+
+  
                                                 *Fig 1: Echo command and its variations*   
  
 
