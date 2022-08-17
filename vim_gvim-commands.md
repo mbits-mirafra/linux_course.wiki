@@ -6,29 +6,32 @@
 
 ![vim1](https://user-images.githubusercontent.com/110448056/184855090-8e847ca4-156f-4093-b499-0de49843786a.png)
 
-                                          Figure.1. Creating vim file
+                                                Figure.1. Creating vim file
 
 
 **Step-2:-** vi editor window will open and it will looks like picture given below.
 
-![vim2](https://user-images.githubusercontent.com/110448056/184855553-654024a1-8d8a-4b91-81ba-94f7073d5813.png)
+![vim2](https://user-images.githubusercontent.com/110448056/185191890-3c94d806-ed61-4b1d-85d4-6fdf97861b92.png)
 
-                                           Figure.2. vim editor window
+
+                                                Figure.2. vim editor window
 
 
 **Step-3:-** go to insert mode by pressing i from the keyboard.
 
-![vim4](https://user-images.githubusercontent.com/110448056/184856035-8318eed3-f427-45e6-ada7-6b1bf14f0cf8.png)
+![vim3](https://user-images.githubusercontent.com/110448056/185192082-86d9954c-b908-43d6-a278-a519080a3386.png)
 
-                                           Figure.3. vim editor in insert mode
+
+                                                Figure.3. vim editor in insert mode
 
 
 **Step-4:-** write the contents into the file in insert mode and press esc key then type :wq for saving the contents in file and quit.
+
 **Note:-** in esc mode by typing :q! command file closed without saving the contents.
 
-![vim5](https://user-images.githubusercontent.com/110448056/184857382-868e742e-63de-433f-b298-52a9a1062c1f.png)
+![vim4](https://user-images.githubusercontent.com/110448056/185192167-a9df6172-1b75-490d-b0ea-67c63d85827a.png)
 
-                                            Figure.4. Content in file and save  
+                                                Figure.4. Content in file and save  
 
 # vim/gvim commands cheat sheet:
 ## 1) cursor movement:
