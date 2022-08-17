@@ -16,7 +16,7 @@ gif
 ![copy_command](https://user-images.githubusercontent.com/110448056/185128151-c0749588-25d3-458c-b131-aa059dd573a9.gif)
 
 
-##**cp -r**  
+## **cp -r**  
  
  cp -r command copies all files of the source files to the destination files, creating any files when  needed. 'r'used  to indicate the recursive copying of directories.    
 
