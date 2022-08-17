@@ -14,3 +14,6 @@ gif
  
 ![cp screengif1 ](https://user-images.githubusercontent.com/110484152/185111383-6124636c-de3c-47be-8a87-4a884f381a03.gif)
 
+
+##cp -r 
+
