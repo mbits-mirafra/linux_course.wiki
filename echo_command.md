@@ -6,7 +6,7 @@ It is mostly used in files to output status text to the terminal screen.
 The below figure shows echo command and its options.
 
 
-![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png) 
+![image](https://user-images.githubusercontent.com/110484152/185394871-a63a4e67-e525-4ff9-b379-e91949c96da4.png)
 
   
                                           Figure 1: Echo command and its variations
