@@ -100,7 +100,8 @@ This command is use to display the file name in which the string or pattern matc
 
 The below figure display the file in which string is matches.
 
-![grep -l drawio](https://user-images.githubusercontent.com/110447788/185366124-01909f78-3b87-46fa-a9db-735b0947bdf7.png)
+![grep -l](https://user-images.githubusercontent.com/106074838/185386052-e22f29d7-0554-4126-93ec-70bd13cb952c.gif)  
+  
 
                       Figure.5. Usage of grep -l command
 
@@ -143,7 +144,8 @@ The below figure shows the line number of file with the line matched string.
 
                           Figure.7. Usage of grep -n command
 
-![grep -n](https://user-images.githubusercontent.com/106074838/185332499-781276df-580a-42ee-b46e-9d848c3af15f.gif)  
+
+![grep -n](https://user-images.githubusercontent.com/106074838/185332499-781276df-580a-42ee-b46e-9d848c3af15f.gif)    
 
 
 
@@ -159,14 +161,15 @@ This command is use to display the lines that are not matched with the specified
 
 **Syntax** : grep -v string file_name 
  
-The below figure shows the lines that are not matched with specified search string.
+The below figure shows the lines that are not matched with specified search string.  
 
-![grep-Page-11 drawio (1)](https://user-images.githubusercontent.com/110447788/185382199-cd47561f-cf1f-4a
+![grep -v](https://user-images.githubusercontent.com/106074838/185387506-e22675de-64b9-41e7-827a-6c8ac52410a4.gif)  
+
 
 
                         Figure.8. Usage of grep -v command
 
-![grep-Page-11 drawio (1)](https://user-images.githubusercontent.com/110447788/185382708-ef7db56d-4319-4d49-b87a-7e924de694df.png)
+![grep-Page-11 drawio (1)](https://user-images.githubusercontent.com/110447788/185382708-ef7db56d-4319-4d49-b87a-7e924de694df.png)  
  
 
 
@@ -182,10 +185,11 @@ This command will search the string/pattern in each file of the given directory 
 
 **Syntax **: grep -r path/directory
 
-The below figure shows it will search recursively through the directory with command.
+The below figure shows it will search recursively through the directory with command.  
 
 
-![grep -r9 drawio](https://user-images.githubusercontent.com/110447788/185366721-096f6ec4-4a3f-4930-83ca-05540a30d300.png)
+![grep -r](https://user-images.githubusercontent.com/106074838/185387439-655610c6-4509-4ed0-a4d8-1cb87b9fd191.gif)  
+    
 
                        Figure.9. Usage of grep -r command
 
@@ -201,9 +205,10 @@ This command is use to search for different pattern/string in more than one file
 
 **Syntax** : grep -e string -e string -e string file_name
 
-The below figure display how to search for different pattern in more than one file.
+The below figure display how to search for different pattern in more than one file.  
 
-![grep -e0 drawio](https://user-images.githubusercontent.com/110447788/185368129-7f98faa3-f515-4d73-9fd2-353b4a0f6a8b.png)
+
+![grep -e](https://user-images.githubusercontent.com/106074838/185387734-8aa1616c-88af-4a14-9057-e9a45cf46d43.gif)  
 
                        Figure.10. Usage of grep -e command
 
