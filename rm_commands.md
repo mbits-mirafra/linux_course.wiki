@@ -14,7 +14,7 @@ S.No | Remove Commands | Description|
 3.| [rm -f file_name](https://github.com/muneeb-mbytes/linux_course/wiki/Remove_Commands/_edit#3-rm--f-file_nametxt--)|Remove the directory forcely|
 4.| [rm -d dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/Remove_Commands/_edit#4-rm--d-dir_name--) | Remove the empty directory|
 
-## 1. **rmdir dir_name** - 
+## 1. **rmdir dir_name**
 * "rm" stands for remove .
 * rm command is used to remove objects such as files, directories, symbolic links and so on from the file system like UNIX.
  
@@ -36,7 +36,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 ***
 
 
-## 2. **rmdir dir_name1 dir_name2 dir_name3** - 
+## 2. **rm -rf dir_name1 dir_name2 dir_name3**
 * This command is use to delete the multiple directories .   
 _ Example: _rm -rf manipal_b5_dummy manipal_b6_dummy_   _
  _Here, manipal_b5_dummy and manipal_b6_dummy directories are deleted.  _
@@ -56,7 +56,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ***
 
-## 3. **rm -f file_name.txt** - 
+## 3. **rm -f file_name**
 * Flag "f" stands for force deletion 
 * If a file is write protected. The -f option overrides this minor protection and removes the file forcefully.
 
@@ -80,7 +80,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ***
 
-## 4. **rm -d dir_name** - 
+## 4. **rm -d dir_name**
 This command is used to delete the empty directories only.  
 _Example: _rm -d linux_basics_   _
 
