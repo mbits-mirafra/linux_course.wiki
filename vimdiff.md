@@ -1,7 +1,10 @@
 ###  vimdiff  - can edit two or three versions of a file with Vim.  
 
-  **syntax**  vimdiff file1 file2 [file3]  
+  **syntax**  vimdiff file1 file2 [file3] 
+ 
   **syntax** gvimdiff file1 file2 [file3]  
+or 
+  **syntax** vim -d file1 file2
   
  Vimdiff starts Vim on two (or three) files. 
  
