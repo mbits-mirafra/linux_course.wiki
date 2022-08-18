@@ -3,7 +3,7 @@
 
 rm stands for remove here. rm command is used to remove objects such as files, directories, symbolic links and so on from the file system like UNIX. 
          
-The below figure represents the remove command variation.
+The Figure.1. represents the remove command variation.
 
 ![Untitled Diagram drawio (18)](https://user-images.githubusercontent.com/110447788/185300186-a2a3428b-6eaf-4d92-91ab-15a7a722c8a7.png)
   
@@ -24,13 +24,13 @@ S.No | Remove Commands | Description|
  
 _ Example: _rmdir manipal_b6_dummy_  _
 
-The below figure shows removing a directory or a file .
+The Figure.2. shows removing a directory or a file .
 
 ![Untitled Diagram-Page-3 drawio](https://user-images.githubusercontent.com/110447788/185224359-42e2c486-f760-4081-ab09-cf16d9ecbb7f.png)
 
                           Figure.2. Usage of rmdir command .
 
-The below GIF shows the whole process from sourcing scripting file till the output.
+The  GIF-1 shows the whole process from sourcing scripting file till the output.
 
 ![rm_single](https://user-images.githubusercontent.com/106074838/185116245-ff0628c4-5766-4324-92e3-c638e490e322.gif)  
 
@@ -47,13 +47,13 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 _ Example: _rm -rf manipal_b5_dummy manipal_b6_dummy_   _
  _Here, manipal_b5_dummy and manipal_b6_dummy directories are deleted.  _
 
-The below figure shows how to remove multiple directories .
+The Figure.3. shows how to remove multiple directories .
 
 ![rm2drawio](https://user-images.githubusercontent.com/110447788/185225536-b7f96dfc-ecbc-41ee-85db-f14e05323dea.png)
 
                          Figure.3. Usage of rm -rf command 
 
-The below GIF shows the whole process from sourcing scripting file till the output.
+The  GIF-2 shows the whole process from sourcing scripting file till the output.
 
 ![rm_mul](https://user-images.githubusercontent.com/106074838/185121271-6b475f82-f391-4e72-952a-2d3856172b97.gif)  
 
@@ -73,13 +73,13 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 _Example: _rm -f myfile.txt yourfile.txt_   _
 _Here, files named myfile.txt and yourfile.txt both files will be deleted.  _
 
-The below figure shows how to remove multiple files .
+The Figure.4. shows how to remove multiple files .
 
 ![rm44 drawio](https://user-images.githubusercontent.com/110447788/185225884-8b847dc9-a439-4541-a577-880fbd38364c.png)
 
                          Figure.4. Usage of rm -f command .
 
-The below GIF shows the whole process from sourcing scripting file till the output.
+The  GIF-3 shows the whole process from sourcing scripting file till the output.
 
 ![rm_file](https://user-images.githubusercontent.com/106074838/185128986-29937eed-899d-4480-b842-f3faf0c730e3.gif)  
 
@@ -93,13 +93,13 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 This command is used to delete the empty directories only.  
 _Example: _rm -d linux_basics_   _
 
-The below figure shows how to delete empty directories .
+The Figure.5. shows how to delete empty directories .
 
 ![Untitled Diagram-Page-6 drawio (1)](https://user-images.githubusercontent.com/110447788/185226415-3dc4ff48-ed0b-4249-ae84-c5d8ef508801.png)
 
                              Figure.5. Usage of rm -d command .
 
-The below GIF shows the whole process from sourcing scripting file till the output.
+The GIF-4 shows the whole process from sourcing scripting file till the output.
 
 ![rm_empty](https://user-images.githubusercontent.com/106074838/185127387-adab4804-d1c8-452c-b408-fa00d4f2cc5e.gif)  
 
