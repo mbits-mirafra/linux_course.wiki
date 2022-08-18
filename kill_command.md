@@ -46,6 +46,12 @@ Steps are as follows-
 1.ps command is used to list the currently running processes and their PIDs along with some other information depends on different options. 
 
 2.After getting the process ID .Use the 'kill -9' command to kill the particular process .  
+ 
+Below image show the working of kill -9 command .
+
+![Untitled Diagram drawio (12)](https://user-images.githubusercontent.com/110443268/185376052-f98178c3-dc89-4fbc-95e9-2c7b000957ce.png)
+         Figure.2. Kill -9 command .
+
 
 ![ps](https://user-images.githubusercontent.com/106074838/185368481-40ecee4f-1958-46c2-ab7e-eb3767e69254.gif)  
 
