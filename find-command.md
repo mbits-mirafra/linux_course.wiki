@@ -71,24 +71,17 @@ In the figure Fig-6 you can seen that before using the command we have file2.txt
 
           ###Fig-6: Find_delete command usage
 
-![Untitled design (3)](https://user-images.githubusercontent.com/110509375/185390861-80cb0362-d908-442a-9370-4d9ed88d7e72.gif)
-  
+![Untitled design (2)](https://user-images.githubusercontent.com/110509375/185386557-0389715c-ac80-43de-9780-7fbbdf93d0cc.gif)  
 
           ###Gif-5: giffy for find_delete command
 
-## find_modified
-
-This command is used to find the files which are created on specific date or time.
-
-In the below figure Fig-7 you can see that by giving find -mtime -5 it will find for all the 
+# **find_modified**
 
 ![find modifi](https://user-images.githubusercontent.com/110447489/185388839-7ddd366f-461b-4013-9eba-7c30e5523eb6.jpg)
 
-          ###Fig-7: Find_modified command usage
+![Untitled design](https://user-images.githubusercontent.com/110447489/185392071-49471000-7a76-461b-a08f-a388b3a160d6.gif)
 
 
-
-          ###Gif-6: giffy for find_modified command
 
 
 
