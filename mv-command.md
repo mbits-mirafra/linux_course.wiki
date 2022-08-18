@@ -4,11 +4,13 @@
 
 It has two distinct functions:
 
-1. It renames a file or folder.
- 
-2. It moves a group of files to a different directory. 
+S.No | mv commands | Description|
+:------|:------------|:-----------|
+1.|[mv source destination](https://github.com/muneeb-mbytes/linux_course/wiki/mv-command/_edit#mv-command)| Moves a file to different path|
+2.|[mv old_name new_name](https://github.com/muneeb-mbytes/linux_course/wiki/mv-command/_edit#rename-command)|Renames the file|
 
- **Syntax**: mv [options] source destination
+
+ **Syntax**: mv source destination
 
 The below figure shows how to move a file into directory.
 
@@ -25,7 +27,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 # rename command
 "rename' stand for rename the files. The rename command is not available by default.  
 To use mv to rename a file type . after moving the contains old file will be deleted.  
-**Syntax**: mv [options] source destination  
+**Syntax**: mv old_name new_name  
 
 The below figure shows how to rename the files name.
 
