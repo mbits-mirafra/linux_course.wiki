@@ -105,6 +105,7 @@ This command is use to display the file name in which the string or pattern matc
 
 The below figure display the file in which string is matches.
 
+![grep -l drawio](https://user-images.githubusercontent.com/110447788/185451027-74e32b3e-6c7f-41c9-a657-230fc8eb0f29.png)
 
 
                       Figure.5. Usage of grep -l command
@@ -198,6 +199,8 @@ This command will search the string/pattern in each file of the given directory 
 
 The below figure shows it will search recursively through the directory with command.  
 
+![grep -r9 drawio](https://user-images.githubusercontent.com/110447788/185450673-1adfef72-6c4d-428b-b000-44026a1ca9ec.png)
+
 
                        Figure.9. Usage of grep -r command
 
@@ -218,6 +221,8 @@ This command is use to search for different pattern/string in more than one file
 **Syntax** : grep -e string -e string -e string file_name
 
 The below figure display how to search for different pattern in more than one file.  
+
+![grep -e0 drawio](https://user-images.githubusercontent.com/110447788/185450817-d1f8c608-4a50-4bb5-90b5-498efc05f13b.png)
 
 
                        Figure.10. Usage of grep -e command
