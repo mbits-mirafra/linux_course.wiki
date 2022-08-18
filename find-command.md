@@ -10,12 +10,12 @@ The find command in UNIX is a command line utility for walking a file hierarchy.
 
 **Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-1|[find file](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name) | Get into the particular directory.
-2|[find ](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-) | Go back to previous directory.
-3|[find -name "*.txt"](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-dir_1dir_2dir_3) | Get into the directory which is inside other directory using path.
-4|[find -empty](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Directly goes to the home directory.
-5|[find delete](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Directly goes to the root directory.
-6|[find -mtime -no_of_days](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--) | Jump back to the previous state (i.e, where you came from).
+1|[find file]() | Used to find the file and directory.
+2|[find case]() | Used to find the file and directory which will not bother about the text case.
+3|[find extension]() | Used to find the all the files and directories which has a pirticular extension.
+4|[find empty]() | Used to find the all empty files and directories.
+5|[find delete]() | Used to find and delete the pirticular file and directory.
+6|[find modified_date]() | Used to find all the files and directories with in the mentioned modified date.
 
 ## find -name file
 
