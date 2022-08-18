@@ -1,6 +1,9 @@
 # Environmental_Variables
 
-In Linux based systems environment variables are a set of dynamic named values, stored within the system that are used by applications launched in shells or subshells.
+In Linux based systems environment variables are a set of dynamic named values, stored within the system that are used by applications launched in shells or subshells.  
+
+ ![Untitled Diagram (5)](https://user-images.githubusercontent.com/110447489/185458300-74ae4011-da78-4056-a471-5f7bc80da314.jpg)
+
 
 
 ## printenv_value
