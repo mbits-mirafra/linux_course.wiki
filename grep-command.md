@@ -17,6 +17,8 @@ This command is use to find the string in one file or more than one files .
 **Syntax** : grep <string> <file_name>
 
 **lab and snap add** -
+![grep](https://user-images.githubusercontent.com/106074838/185327706-49166093-023e-4cf5-a8b5-a52e1d698a93.gif)  
+
 
 2.Search string in more than one file.
 
@@ -24,7 +26,7 @@ This command is use to find the string in one file or more than one files .
 
 **lab and snap add** 
 ***
-![grep](https://user-images.githubusercontent.com/106074838/185322749-9c89111a-4385-4904-91d9-6dfe86d944f3.gif)  
+  
 
 
 
