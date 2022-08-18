@@ -27,10 +27,9 @@ You can go into your home directory anytime using the following command −
 1|[mkdir dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-directory_name--) |Use to created single directory|
 2|[mkdir dir_name1 dir_name2 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-dir_name1-dir_name2-dir_name3--)|Use to create multiple directory|
 3|[mkdir -p dir_name1/dir_name2/dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir--p-dir_name1dir_name2dir_name3--)| use to create the parent directory and subdirectory .|
-4|[mkdir -m 777 Dirm](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir--p-dir_name1dir_name2dir_name3--)|Use to give the read,write and execute permission to the directory|
-5|[mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-v-dir_names--) |Use to get the confirmation of directory created or not as output|
-6|[mkdir --version](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir----version--)|Give the license information|
-7|[mkdir --help](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir---help--)| Give more information about mkdir command|
+4|[mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-v-dir_names--) |Use to get the confirmation of directory created or not as output|
+5|[mkdir --version](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir----version--)|Give the license information|
+6|[mkdir --help](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir---help--)| Give more information about mkdir command|
 
 
 
@@ -47,14 +46,13 @@ Syntax - mkdir [option] directory_name
 <u>**Commands for creating the directory**
 1. ### **mkdir directory_name** - 
 
-This command is used simply to create a directory in Linux.
+This command is used simply to create a directory in Linux. Refer to [fig.]
 
   The below figure shows directory is created .
 
 ![mkdir1](https://user-images.githubusercontent.com/110443268/185130270-ed59def7-e4ae-4521-989f-a223273b1ae1.png)
      
                                Figure.1 Usage of mkdir command
-
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 
