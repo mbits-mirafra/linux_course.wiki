@@ -6,7 +6,7 @@ In Linux based systems environment variables are a set of dynamic named values, 
 ## printenv_value
 This command is used to print the value assigned to an environmental variable or execute the command assigned to an environmental variable which is already created.
 
-In the below figure Fig-1 you can see that by giving printenv we can print the value which is assigned to the environmental variable 'sample'  by the user before. 
+In the below figure Fig-1 you can see that by giving printenv we can print the value which is assigned to the environmental variable 'sample'  by us  before. 
 
 
 ![printenv file](https://user-images.githubusercontent.com/110509375/185201464-56fa9abc-138d-45db-85cb-66d4c5862084.png)
