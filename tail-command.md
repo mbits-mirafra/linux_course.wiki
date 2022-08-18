@@ -224,7 +224,8 @@ Please check the syntax before pressing enter button. If the syntax is wrong it 
 ## Solution
 Please look out for spellings and spaces between the words.
 
-![tail_error_gif](https://user-images.githubusercontent.com/110398433/185198385-a4a61143-ec86-462c-9d9c-f5b8da9c3743.gif)
+![tail_error_gif](https://user-images.githubusercontent.com/110398433/185381472-60ba0a85-5f78-48f6-b387-80f6ee42248e.gif)
+
 
                GIF-11: giphy for solution for syntax error of tail command.
 
