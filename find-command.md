@@ -35,7 +35,7 @@ In the below figure Fig-3 you can see that the file 'STATE' is upper case but by
 
 This command is used to find multiple files of same extension.
 
-In the below figure Fig-4 you can see that if there are more files with same extension in fig it is '.txt' you can use the command so that it will show all possible files with '.txt' extension on your sysytem.
+In the below figure Fig-4 you can see that if there are more files with same extension in fig it is '.txt' you can use the command so that it will show all possible files with '.txt' extension on your system along with their paths.
 
 
 ![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110509375/185370328-ea8f0d92-ccd5-48ac-9475-cf2822c40b6f.png)
