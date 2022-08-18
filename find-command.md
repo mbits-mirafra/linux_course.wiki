@@ -4,7 +4,20 @@ The find command in UNIX is a command line utility for walking a file hierarchy.
 
 ![find](https://user-images.githubusercontent.com/110411714/185396386-48dc3f6f-3af8-462d-b7c6-72f58bfc4ded.png)
 
-## find 
+          Fig-1: All variations of **find** command
+
+### Cheat sheet for **find** command:
+
+**Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
+|:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
+1|[find file](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name) | Get into the particular directory.
+2|[find ](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-) | Go back to previous directory.
+3|[find -name "*.txt"](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-dir_1dir_2dir_3) | Get into the directory which is inside other directory using path.
+4|[find -empty](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--1) | Directly goes to the home directory.
+5|[find delete](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--2) | Directly goes to the root directory.
+6|[find -mtime -no_of_days](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--) | Jump back to the previous state (i.e, where you came from).
+
+## find -name file
 
 This command is used to find the specific file name.
 
@@ -13,93 +26,82 @@ In the below figure Fig-2, you can see that we are finding a file 'state'. It di
 ![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110509375/185367835-98c95611-3ad7-4025-b426-0ca4b8a2cfab.png)
 
 
-          ###Fig-2: Find command usage
+          Fig-2: Find command usage
 
 ![gif-find](https://user-images.githubusercontent.com/110509375/185310326-d187fa4b-3536-428e-ac8f-77fbf01107da.gif)
 
-          ###Gif-1: giffy for find command
-## find_case
+          GIF-1: giphy for find command
+
+## find -iname file
 
 This command is used to find the file irrespective of it's case sensitive. 
 
-In the below figure Fig-3 you can see that the file 'STATE' is upper case but by using find case command even if you give lower case characters for file 'STATE' it will match and find the file where it is.
+In the below figure Fig-3 you can see that the file 'STATE' is upper case but by using find case command even if you give lower case characters for file   'STATE' it will match and find the file where it is.
 
 ![Untitled Diagram drawio (10)](https://user-images.githubusercontent.com/110509375/185368734-e99a58b5-4b45-47c6-b789-8cb62eea29b6.png)
 
-          ###Fig-3: Find_case command usage
+          Fig-3: Find -iname command usage
 
 ![gif-findcase](https://user-images.githubusercontent.com/110509375/185310698-a256928e-ceda-4fc8-bdd4-6e4412331beb.gif)
 
-          ###Gif-2: giffy for find_case command
+          GIF-2: giphy for find_case command
 
 
-## find_extension
+## find extension
 
 This command is used to find multiple files of same extension.
 
-In the below figure Fig-4 you can see that if there are more files with same extension in fig it is '.txt' you can use the command so that it will show all possible files with '.txt' extension on your system along with their paths.
-
+In the below figure Fig-4 you can see that if there are more files with same extension in fig it is '.txt' you can use the command so that it will show   all possible files with '.txt' extension on your system along with their paths.
 
 ![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110509375/185370328-ea8f0d92-ccd5-48ac-9475-cf2822c40b6f.png)
 
-          ###Fig-4: Find_extension command usage# 
+          Fig-4: Find_extension command usage# 
 
 ![gif-find extension](https://user-images.githubusercontent.com/110509375/185310469-41a84b04-c19c-4dd9-96dd-d3228c418ff1.gif)
 
-           ###Gif-3: giffy for find_extension command
+          GIF-3: giphy for find_extension command
 
 
-## find _empty
+## find empty
 
 This command is used to find all the empty files and directories.
 
-In the below figure Fig-5 you can see that the files and directories those are empty will be found and displayed along with it's path where it is located on your system.
+In the below figure Fig-5 you can see that the files and directories those are empty will be found and displayed along with it's path where it is located   on your system.
 
 ![findempty](https://user-images.githubusercontent.com/110509375/185310839-8d64de71-9b71-4e08-9761-747097e49323.png)
 
-          ###Fig-5: Find_empty command usage
+          Fig-5: Find_empty command usage
 
 ![gif-find empty](https://user-images.githubusercontent.com/110509375/185310998-3cfa142e-1c71-44b7-aa19-9a1fb887f615.gif)
 
-          ###Gif-4: giffy for find_empty command
+          GIF-4: giphy for find_empty command
 
-## find_delete
+## find delete
 
 This command will first find the file and then delete it automatically.
 
-In the figure Fig-6 you can seen that before using the command we have file2.txt but after using the command it will find for the file and then delete it automatically.
+In the figure Fig-6 you can seen that before using the command we have file2.txt but after using the command it will find for the file and then delete it   automatically.
 
 ![Untitled Diagram drawio (12)](https://user-images.githubusercontent.com/110509375/185384984-982a712f-bf3b-43c0-8e12-22bfe0f6160c.png)
 
-          ###Fig-6: Find_delete command usage
+          Fig-6: Find_delete command usage
 
 ![Untitled design (3)](https://user-images.githubusercontent.com/110509375/185393806-a69b14b7-3d3c-4363-ba05-56a30a71bafd.gif)
 
 
-          ###Gif-5: giffy for find_delete command
+          GIF-5: giphy for find_delete command
 
-## find_modified
+## find modified
 
 This command is used to find files which are created on specific date and time.
 
-In the below figure Fig-7 you can see that by using the command 'find -mtime -5' it will search for all the files which are created 5 days before on your system.
+In the below figure Fig-7 you can see that by using the command 'find -mtime -5' it will search for all the files which are created 5 days before on your   system.
 
 ![find modifi](https://user-images.githubusercontent.com/110447489/185388839-7ddd366f-461b-4013-9eba-7c30e5523eb6.jpg)
 
-            ###Fig-7: Find_modified command usage
+            Fig-7: Find_modified command usage
 
 ![Untitled design](https://user-images.githubusercontent.com/110447489/185394338-fabd5151-97bf-4d50-a29b-97db2d105229.gif)
 
 
-            ###Gif-6: giffy for find_modified command
-
-
-
-
-
-
-
-
-
-
-
+            GIF-6: giphy for find_modified command
