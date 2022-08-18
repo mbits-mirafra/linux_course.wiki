@@ -4,7 +4,7 @@ The below figure shows the path of working directory starting from the root .
 
 ![pwd 11 drawio](https://user-images.githubusercontent.com/110447788/185214061-b273b6e6-b847-4e8f-a271-2a60df4d204c.png)
 
-                                   Figure.1. Prints the working directory
+                                   Figure.1. Usage of pwd commnd
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
@@ -59,6 +59,9 @@ The below figure shows pwd -L command to check the logical path of the link and 
 
 ![Untitled Diagram-Page-2 drawio](https://user-images.githubusercontent.com/110447788/185303178-09e530a5-f3d0-418e-8116-61ec64c0f263.png)
 
+                                 Figure.2. Usage of pwd -L and pwd -P
+
+The below GIF shows the whole process from sourcing scripting file till the output.
 
  **gif of Both pwd -L and pwd -P command**
 
