@@ -2,6 +2,14 @@
 
 cat short for ‘concatenate’, is a very useful command.  Using the cat command, you can create a file, view file content, concatenate files, and file output redirection.
 
+# cat command and it's variations
+
+The below figure represents the cat command variations.
+
+![cat command variations](https://user-images.githubusercontent.com/110448056/185398017-1d6a605a-0ba3-44c6-90c1-e762c12f9cca.png)
+                           
+                                       Figure.1.Representation of cat command variation
+
 ## ****cat command cheat sheet****
 
 Sr No. | **cat command with different options**         | **description**                                                                   | 
