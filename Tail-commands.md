@@ -10,6 +10,10 @@
 
 ## **Cheat Sheet for all variations of "tail" commands:**
 
+**Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
+|:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
+
+
 
 
 
