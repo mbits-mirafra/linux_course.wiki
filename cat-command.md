@@ -7,7 +7,8 @@ cat short for ‘concatenate’, is a very useful command.  Using the cat comman
 Sr No. | **cat command with different options**         | **description**                                                                   | 
 |:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
 1|[cat filename](https://github.com/muneeb-mbytes/linux_course/wiki/cat-command#cat-filenametxt) | Displays the file contents   |       
-2|[cat -n filename](https://github.com/muneeb-mbytes/linux_course/wiki/cat-command#cat--n-filename)        |Display contents of a file with line numbers | 
+2|[cat -n filename](https://github.com/muneeb-mbytes/linux_course/wiki/cat-command#cat--n-filename)|Display contents of a file with line numbers | 
+3|[cat --help](https://github.com/muneeb-mbytes/linux_course/wiki/cat-command#cat---help)|List all cat command options |
 
               Tabular column.1. cat command cheat sheet
 
