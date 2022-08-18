@@ -1,5 +1,12 @@
 # GREP COMMAND 
 
+The below figure represents the different variation of grep command.
+
+
+![grep-Page-4 drawio](https://user-images.githubusercontent.com/110447788/185374769-287782c1-d9dd-4ba6-88c4-0ee98045b3d7.png)
+
+
+
 Grep is a commonly used command in Linux (or Unix) to search through 1 or more files for a pattern or word.
 
  'GREP' Stands for "global regular expression print".
