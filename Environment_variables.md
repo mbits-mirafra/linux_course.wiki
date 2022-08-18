@@ -14,3 +14,8 @@ This command is used to find the environmental variable which is already created
 
 ## setenv 
 This command is used to create an environmental variable which can store a value or a command"
+
+![setenvfile](https://user-images.githubusercontent.com/110509375/185295783-59023828-f368-4e77-aea2-b1c59a7db488.png)
+
+![gif-setenv](https://user-images.githubusercontent.com/110509375/185298197-20fa5c94-8e38-4a6c-8882-ed4f37c32e6d.gif)
+
