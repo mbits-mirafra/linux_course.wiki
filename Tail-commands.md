@@ -12,8 +12,16 @@
 
 **Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-
-1|[tail file_name] | Prints last n lines of a file (default 10 lines).
+1|[tail file_name](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail-file_name) | Prints last n lines of a file (default 10 lines).|
+2|[tail -n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--n-file_name) | Prints last n lines of a file.|
+3|[tail -c -n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--c--n-file_name) | Prints only n bytes from last, of a file.|
+4|[tail -c +n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--c-n-file_name) | Prints only n bytes from the top, of a file.|
+5|[tail -q](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--q-file_name1-file_name2-no-precedes) | Prints the data without the precedes of file_name.|
+6|[tail file1 file2](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail-file_name1-file_name2-precedes) | Prints the data with the precedes of file_names.|
+7|[tail -v](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--v-file_name) | Prints the data with including the file_name.|
+8|[tail --version](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail---version) | Gives the version of tail running on system.|
+9|[tail --help](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail---help) | Gives all possible variations available in tail.|
+10|[Pipe in tail](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#pipe-in-tail) | Application using tail.|
 
 
 
@@ -159,15 +167,8 @@ In the below Fig-9 you can see that by using this command we can see the tail ve
 
 ![version (1)](https://user-images.githubusercontent.com/110398433/185202258-948eb6d4-e0df-401f-b013-4d07f7bedeca.png)
 
-
                  ### Fig-9: Usage of tail --version command.
 
-![tail_version_gif](https://user-images.githubusercontent.com/110398433/185196604-1073e308-2871-4739-91bc-9418b778b169.gif)
-
-
-               GIF-8: giphy for tail --version command.
-
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_version.csh
 
 
 ## tail --help
@@ -180,21 +181,16 @@ In the below Fig-10 you can see that by using this command we can see all possib
 
                 ### Fig-10: Usage of tail --help command.
 
-![tail_help_gif](https://user-images.githubusercontent.com/110398433/185197656-154748c8-8cd6-4c60-8b8d-96e55b310808.gif)
 
-                GIF-9: giphy for tail --help command.
-
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_help.csh
-
-
-## Tail, Head and pipe
+## Pipe in tail
 
 This command is application based usage of tail command.
 
 In the below fig-11 you can see that first head -7 command is used so that it takes first seven lines from the file and piped to tail -3 i.e, the first seven lines are given as input to tail command and tail -3 command takes last three lines from those seven lines and is routed(saved in) to list.txt. Now if you give cat list.txt it will have only last 3 lines.
 
 
-![tail_pipe (1)](https://user-images.githubusercontent.com/110398433/185199226-6e06f745-708d-4178-8d1c-81865f343118.png)
+![hi](https://user-images.githubusercontent.com/110398433/185301373-41c5204e-d422-458c-b52e-d22af4af1089.png)
+
 
  
                ### Fig-11: Application usage using Head and pipe concept
