@@ -11,8 +11,8 @@ There are two types of symbolic link forms :
 ## Soft link
 Soft links are similar to shortcuts, and can point to another file or directory in any file system.
 
-Soft link will be removed if original file removed or delete.
-**Syntax**: ln -s /<path to file/folder to be linked> <path of the link to be created>
+Soft link will be removed if original file removed or delete.  
+**Syntax**: ln -s /<path to file/folder to be linked> <link_name>
 
 
 
@@ -26,7 +26,7 @@ Deleting , renaming or removing file will not effect the hard link .
 
 Hard links are useful  as a kind of backup for files.
 
-**Syntax**: ln /<path to file/folder to be linked> <path of the link to be created>
+**Syntax**: ln /<path to file/folder to be linked> <link_name>
 
 To check it write command "ls -ltr".
 
