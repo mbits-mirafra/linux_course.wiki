@@ -54,3 +54,6 @@ This command is use to learn more on mv command usage . By running this command 
 
 **Syntax**: mv --help
 
+***
+
+**To learn cp**: https://github.com/muneeb-mbytes/linux_course/wiki/cp_command
