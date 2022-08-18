@@ -12,10 +12,10 @@ The find command in UNIX is a command line utility for walking a file hierarchy.
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
 1|[find file](https://github.com/muneeb-mbytes/linux_course/wiki/find-command#find--name-file) | Used to find the file and directory.
 2|[find case](https://github.com/muneeb-mbytes/linux_course/wiki/find-command#find--iname-file) | Used to find the file and directory which will not bother about the text case.
-3|[find extension]() | Used to find the all the files and directories which has a pirticular extension.
-4|[find empty]() | Used to find the all empty files and directories.
-5|[find delete]() | Used to find and delete the pirticular file and directory.
-6|[find modified_date]() | Used to find all the files and directories with in the mentioned modified date.
+3|[find extension](https://github.com/muneeb-mbytes/linux_course/wiki/find-command#find--name-txt) | Used to find the all the files and directories which has a pirticular extension.
+4|[find empty](https://github.com/muneeb-mbytes/linux_course/wiki/find-command#find--empty) | Used to find the all empty files and directories.
+5|[find delete](https://github.com/muneeb-mbytes/linux_course/wiki/find-command#find--name-file--exec-rm--rf--) | Used to find and delete the pirticular file and directory.
+6|[find modified_date](https://github.com/muneeb-mbytes/linux_course/wiki/find-command#find--mtime-no_of_days) | Used to find all the files and directories with in the mentioned modified date.
 
 ## find -name file
 
