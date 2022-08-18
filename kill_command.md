@@ -28,7 +28,7 @@ After that use the kill command to kill the running process. Use the below synta
 ***
 ## kill -9
 
-Firstly, need to understand about ps command , refer to the page - 
+Firstly, need to understand about ps command , refer to the page - [ps](https://github.com/muneeb-mbytes/linux_course/wiki/ps-command#ps)
 
 _kill -9 is a useful command when you need to shut down an unresponsive service. Run it similarly as a regular kill command:_
 
