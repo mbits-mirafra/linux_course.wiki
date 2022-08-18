@@ -27,16 +27,6 @@ The below figure shows how to find strings in one or more than files.
 ![grep](https://user-images.githubusercontent.com/106074838/185327706-49166093-023e-4cf5-a8b5-a52e1d698a93.gif)  
 
 
-2.Search string in more than one file.
-
-**Syntax** : grep "<string>" <file_name> <file_name> <file_name>
-
-**lab and snap add** 
-***
-  
-
-
-
 There are different options of grep command and these are -
 ## grep -i 
 
@@ -88,7 +78,8 @@ This command is use to display the file name in which the string or pattern matc
             grep -l "<string>" <file_name> <file_name> <file_name> <file_name>  (list all the file name in which we want to check the string )
 
 
-**Lab and snap** : 
+**Lab and snap** :   
+![grep -l](https://user-images.githubusercontent.com/106074838/185364226-d3e23eef-6b96-48c0-829f-803bd9e54553.gif)  
 
 
 ***
@@ -143,33 +134,7 @@ This command is use to display the lines that are not matched with the specified
 ![grep -v](https://user-images.githubusercontent.com/106074838/185340435-8e152634-ea17-491c-aeda-46b1a7f167e4.gif)  
 
 **lab** :  
- 
-
-
-***
-
-## grep ^
-
-This command   use to matching the lines that start with a string . The ^ regular expression pattern specifies the start of a line. This can be used in grep to match the lines which start with the given string or pattern in that particular file .
-
-**Syntax** : 
-
-
-**Lab** : 
-
-
-
-***
- 
-## grep $
-
-This command is use to matching the lines that end with a string . The $ regular expression pattern specifies the end of a line. This can be used in grep to match the lines which end with the given string or pattern. 
-
-**Syntax** : grep <string/pattern>$ <file_name>
-
-**lab**
-
-
+  
 
 ***
 ## grep -r
@@ -179,7 +144,9 @@ This command is use when you want to search through multiple files or you are un
 The command will use grep, the -r flag, the pattern/string you want to search for, and the path of the directory to search in.
 This command will search the string/pattern in each file of the given directory .
 
-**Syntax **: grep -r path/directory
+**Syntax **: grep -r path/directory  
+
+![grep -r](https://user-images.githubusercontent.com/106074838/185364592-0199c7e4-83ad-48bb-96dd-3379c3cd1378.gif)  
 
 **Lab Add**
 
@@ -190,36 +157,12 @@ This command will search the string/pattern in each file of the given directory 
 
 This command is use to search for different pattern/string in more than one file  in one step . grep command specifies expression with -e option .
 
-**Syntax** : grep -e "string" -e "string" -e "string" <file_name> <file_name> <file_name>
+**Syntax** : grep -e "string" -e "string" -e "string" <file_name> <file_name> <file_name>  
+
+![grep -e](https://user-images.githubusercontent.com/106074838/185364708-b8a04991-3173-4fb3-92d1-b3f4a2bef426.gif)  
+
 
 **lab add**
-
-
-***
-
-## grep -[option](n) 
-
-This command is use to print particular number of lines after/before the search string . This command displays the specific number of lines in a file before/after a string match along with the matched string itself. 
-
-### grep -A
--A prints the searched line and n lines after the result.
-It will display N number of lines after the string is matched in the specified file including the matched string.
-
-**Syntax** : $grep -A[Number of Lines(n)] "string" [file]  
-
-**lab add** 
-
-
-***
-### grep -B 
-
- -B prints the searched line and n lines before the result.
- This command use to display N number of lines before the matched string in a specific file including the matched string .
-
-**Syntax** : grep -B[Number of lines(n)] "string" [file_name] 
-
-
- **lab add** 
 
 
 ***
