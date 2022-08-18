@@ -69,7 +69,7 @@ head -v [file _name]
 
 In the below fig-4 we can see the contents with the file _name.Here we have considered head -v file _name command it prints the first 10 lines of the file with the file name.
 
-![head-verbose](https://user-images.githubusercontent.com/110509375/185308189-1a4ed0f4-2110-4111-8715-6ac9da1a17e4.png)
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/110509375/185335114-00613427-0994-49c6-8f8a-8e58ce9739ce.png)
 
 
 
