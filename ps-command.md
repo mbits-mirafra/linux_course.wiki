@@ -19,8 +19,7 @@ While running this command . The output contain the information about -
 
 Below image show the execution of ps command -
 ![Untitled Diagram drawio (10)](https://user-images.githubusercontent.com/110443268/185339214-e05946c2-3925-42bf-9698-ca4163c80a5e.png)  
-
-![ps](https://user-images.githubusercontent.com/106074838/185368481-40ecee4f-1958-46c2-ab7e-eb3767e69254.gif)  
+  
 
 **github Lab link**  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_ps.csh  
 
