@@ -17,6 +17,13 @@ This command is use to find the string in one file or more than one files .
 **Syntax** : grep <string> <file_name>
 
 **lab and snap add** -
+
+The below figure shows how to find strings in one or more than files.
+
+![grep 3 1 drawio](https://user-images.githubusercontent.com/110447788/185337304-ae432861-e698-4343-8b08-1964c51e575d.png)
+
+                        Figure.2. Usage of grep command
+
 ![grep](https://user-images.githubusercontent.com/106074838/185327706-49166093-023e-4cf5-a8b5-a52e1d698a93.gif)  
 
 
@@ -38,7 +45,12 @@ This command is use for case sensitive search . The -i option enables to search 
 
 **Syntax** : grep -i "<string>" <File_name>
 
-**Lab and snap add**   
+**Lab and snap add** 
+ 
+The figure below shows we use grep -i teams 
+
+![grep 2 3 drawio](https://user-images.githubusercontent.com/110447788/185339588-efe2beb4-0cb6-446f-8533-eb2b4be3f4e4.png)
+ 
 ![grep -i1](https://user-images.githubusercontent.com/106074838/185328579-135fdc41-ff6b-428b-b94e-1ccc7f8b39bb.gif)  
 
 
