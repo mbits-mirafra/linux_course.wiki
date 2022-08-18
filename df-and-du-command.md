@@ -2,6 +2,14 @@
 
 df and du commands every system administrator runs frequently. while df command display how much disk space your file system is using and amount of available disk space for file system, du display files and directories disk usage on file system.
 
+# df & du and it's variations
+
+The below figure represents the df and du command variations.
+
+![df-du](https://user-images.githubusercontent.com/110448056/185401670-8d86109e-e170-49ff-a2fc-37107e442d6f.png)
+                           
+                                       Figure.1.Representation of df and du command variation
+
 ## ****df and du command cheat sheet****
 
 Sr No. | **df and du command with different options**         | **description**                                                                   | 
