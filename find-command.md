@@ -71,7 +71,8 @@ In the figure Fig-6 you can seen that before using the command we have file2.txt
 
           ###Fig-6: Find_delete command usage
 
-![Untitled design (2)](https://user-images.githubusercontent.com/110509375/185386557-0389715c-ac80-43de-9780-7fbbdf93d0cc.gif)  
+![Untitled design (3)](https://user-images.githubusercontent.com/110509375/185390861-80cb0362-d908-442a-9370-4d9ed88d7e72.gif)
+  
 
           ###Gif-5: giffy for find_delete command
 
