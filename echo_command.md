@@ -46,6 +46,8 @@ Hello
         World    
   
 ## **Display strings using echo and \t**  
+'\t
+' option uses to make horizontal tab spaces. Using 'echo' command combine with special character like '\t' gives horizontal alignment to output text.
  
 **syntax**:   
 echo [option] [string]   
