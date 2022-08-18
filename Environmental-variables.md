@@ -13,7 +13,8 @@ In the below figure Fig-1 you can see that by giving printenv we can print the v
 
           Fig-1: Usage of printenv command
 
-![Untitled design (4)](https://user-images.githubusercontent.com/110509375/185392955-7c303a2b-70a4-4f7f-97a9-3d5cc313c8a9.gif)
+![Untitled design (5)](https://user-images.githubusercontent.com/110509375/185447631-0cfc063b-73b3-47ec-8d26-29833a564312.gif)
+
 
           Gif-1: giffy for printenv command
 
