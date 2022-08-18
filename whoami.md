@@ -19,6 +19,11 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ****Link to GitHub lab****:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/whoami/whoami.csh
 
+---
+
+## ****whoami --help****
+
+To list all whoami command options, type whoami --help. The system lists all available options.  
 
 ---
  
