@@ -17,9 +17,9 @@ While running this command . The output contain the information about -
 
 4.CMD – name of the command that launched the process. 
 
-Below image show the execution of ps command -
+Figure.1 show the execution of ps command -
 ![Untitled Diagram drawio (10)](https://user-images.githubusercontent.com/110443268/185339214-e05946c2-3925-42bf-9698-ca4163c80a5e.png)  
-  
+ 
+                                               Figure.1.ps output GIF 
 
-**github Lab link**  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_ps.csh  
 
