@@ -12,6 +12,7 @@ There are two types of symbolic link forms :
 Soft links are similar to shortcuts, and can point to another file or directory in any file system.
 
 Soft link will be removed if original file removed or delete.  
+  
 **Syntax**: ln -s /<path to file/folder to be linked> <link_name>
 
 
@@ -34,7 +35,8 @@ To check it write command "ls -ltr".
 ***
 ## Unlink 
 
-We can also unlink the hardlink and softlink . This can be done by using the command "unlink" and is same for both softlink and hardlink .
+We can also unlink the hardlink and softlink . This can be done by using the command "unlink" and is same for both softlink and hardlink .  
+
 **Syntax** : unlink <link_name>
 
 
