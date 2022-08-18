@@ -20,7 +20,12 @@ If the prompt is returned with no information no jobs are present.
 
 After getting the status through jobs command , you can see the process id of the running process.
 
-After that use the kill command to kill the running process.
+After that use the kill command to kill the running process. 
+
+Below image show the kill % command working . 
+
+![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110443268/185373576-7d39a257-ca9c-44cf-8c3b-19a8ea38d0ab.png)
+                   Figure.1.  This image show the working of kill % command.
 
 ![kill](https://user-images.githubusercontent.com/106074838/185370870-683f5977-66e8-4999-9d98-23972b3868b4.gif)  
 
