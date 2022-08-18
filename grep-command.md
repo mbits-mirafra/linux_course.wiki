@@ -24,7 +24,8 @@ This command is use to find the string in one file or more than one files .
 
 **lab and snap add** 
 ***
- 
+![grep](https://user-images.githubusercontent.com/106074838/185322749-9c89111a-4385-4904-91d9-6dfe86d944f3.gif)  
+
 
 
 There are different options of grep command and these are -
@@ -44,7 +45,9 @@ This command is use for case sensitive search . The -i option enables to search 
 ## grep -c 
 This command is use  to displaying the count of number of matches of the given string or pattern .
 
-**Syntax** : grep -c "<string>" <file_name>
+**Syntax** : grep -c "<string>" <file_name>  
+
+![grep_c](https://user-images.githubusercontent.com/106074838/185316126-29a41c7b-faa7-4656-a9e5-f4b6be75034a.gif)  
 
 **lab and snap** 
 
