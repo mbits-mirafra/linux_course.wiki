@@ -92,4 +92,16 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ---
 
+## ****df --help****
+
+To list all df command options, type df --help. The system lists all available options.  
+
+---
+
+## ****du --help****
+
+To list all du command options, type du --help. The system lists all available options.  
+
+---
+
 ****To learn echo command****: https://github.com/muneeb-mbytes/linux_course/wiki/echo_command
