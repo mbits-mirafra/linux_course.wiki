@@ -21,6 +21,9 @@ The below gif will show how copy command works in linux and copied happens in de
 
                                            GIF.1. cp command gif
 
+****Link to GitHub lab****:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/cp_commands/copy.csh
+
+
 ---
 
 ## **cp -r**  
@@ -47,7 +50,11 @@ The below gif shows the how cp -r command copies the contents from source direct
 
                                              GIF.2. cp -r command gif 
 
+
+****Link to GitHub lab****:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/cp_commands/cp-r.csh
+
+
 ---
 
-****To learn cd command****: https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands
+****To learn whoami command****:https://github.com/muneeb-mbytes/linux_course/wiki/whoami
 
