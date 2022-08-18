@@ -16,15 +16,14 @@ cat file1.txt >> file2.txt
 
 The below figure shows the output of cat file1.txt, where the file1.txt content is displayed on the terminal.
 
-![cat display](https://user-images.githubusercontent.com/110412474/185057716-b3897a8e-ecba-47f8-aaea-4d7264e986ef.JPG)
+![1](https://user-images.githubusercontent.com/110448382/185370554-8a348986-8a99-4f7a-a5ca-43b0303b2b7d.png)
 
                  Fig.1 :Read the Content of file1.txt and give the output on the terminal
 
 The below figure shows the output of cat file1.txt >> file2.txt, where the output of cat file1.txt will be routed to file2.
 
-![cat display3](https://user-images.githubusercontent.com/110412474/185115425-d9203fff-b04f-4f24-b04d-57fed8b38b8b.png)
+![2](https://user-images.githubusercontent.com/110448382/185370655-1adc50c2-811f-4b71-afc6-bad848c1c70f.png)
 
-                     
                     Fig.2 Routing the content of file1.txt to file2.txt        
                      
 
@@ -50,7 +49,7 @@ cat -n filename command used to display contents of a file with line numbers.
 
 The below figure shows the output of cat -n file1.txt, where it will display the content of file1 with the line numbers.  
 
-![cat-line number](https://user-images.githubusercontent.com/110412474/185102835-7688e9fb-b637-4b7a-91fe-7d1934769988.JPG)
+![3](https://user-images.githubusercontent.com/110448382/185370787-5a340650-fa06-422a-bd96-2bcad6384a02.png)
 
                     Fig.4: Display the content in the file1.txt along with the line numbers in the terminal
 
