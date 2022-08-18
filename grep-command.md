@@ -56,7 +56,8 @@ This command is use for case insensitive search . The -i option enables to searc
  
 The figure below shows how to use grep -i command for case sensitive search. 
 
-![grep 2 3 drawio](https://user-images.githubusercontent.com/110447788/185339588-efe2beb4-0cb6-446f-8533-eb2b4be3f4e4.png)
+![Untitled Diagram-Page-15 drawio](https://user-images.githubusercontent.com/110447788/185381145-ae771e7f-609a-4247-9c84-6954db3b8a31.png)
+
  
                         Figure.3. Usage of grep -i command
 
@@ -75,7 +76,8 @@ This command is use  to displaying the count of number of matches of the given s
 
 The below figure displaying the count of number of matches .
 
-![grep2 2 drawio](https://user-images.githubusercontent.com/110447788/185353788-2adacadc-1df2-491c-ad83-036fc603857b.png)
+![Untitled Diagram-Page-13 drawio](https://user-images.githubusercontent.com/110447788/185382618-a0ef6af9-375f-43c2-b6e4-953557a98def.png)
+
 
 
                      Figure.4. Usage of grep -c command
@@ -100,7 +102,7 @@ The below figure display the file in which string is matches.
 
 ![grep -l drawio](https://user-images.githubusercontent.com/110447788/185366124-01909f78-3b87-46fa-a9db-735b0947bdf7.png)
 
-                      Figure.7. Usage of grep -l command
+                      Figure.5. Usage of grep -l command
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_l.csh
 
@@ -118,7 +120,7 @@ The below figure shows the matched string or pattern in a file.
 
 ![Untitled Diagram-Page-18 drawio](https://user-images.githubusercontent.com/110447788/185355104-c0b8b4d3-8c82-4242-a702-e286e5fc420f.png)
 
-                       Figure.5. Usage of grep -o command
+                       Figure.6. Usage of grep -o command
  
 ![grep -o](https://user-images.githubusercontent.com/106074838/185342978-06bfc764-3407-42ab-9c35-76846807004c.gif)  
 
@@ -139,7 +141,7 @@ The below figure shows the line number of file with the line matched string.
 
 ![grep 1 4 drawio](https://user-images.githubusercontent.com/110447788/185357651-ae3cf09e-2177-47b1-8555-dab662ba0be4.png)
 
-                          Figure.6. Usage of grep -n command
+                          Figure.7. Usage of grep -n command
 
 ![grep -n](https://user-images.githubusercontent.com/106074838/185332499-781276df-580a-42ee-b46e-9d848c3af15f.gif)  
 
@@ -155,8 +157,17 @@ The below figure shows the line number of file with the line matched string.
 
 This command is use to display the lines that are not matched with the specified search string/pattern in the file . This command use the -v flag along with grep to invert the search. The -v flag is shorthand for --invert-match. This means the search will return all non-matching lines in a file the pattern you are searching for.
 
-**Syntax** : grep -v string file_name  
-![grep -v](https://user-images.githubusercontent.com/106074838/185340435-8e152634-ea17-491c-aeda-46b1a7f167e4.gif)  
+**Syntax** : grep -v string file_name 
+ 
+The below figure shows the lines that are not matched with specified search string.
+
+![grep-Page-11 drawio (1)](https://user-images.githubusercontent.com/110447788/185382199-cd47561f-cf1f-4a
+
+
+                        Figure.8. Usage of grep -v command
+
+![grep-Page-11 drawio (1)](https://user-images.githubusercontent.com/110447788/185382708-ef7db56d-4319-4d49-b87a-7e924de694df.png)
+ 
 
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_v.csh
@@ -176,7 +187,7 @@ The below figure shows it will search recursively through the directory with com
 
 ![grep -r9 drawio](https://user-images.githubusercontent.com/110447788/185366721-096f6ec4-4a3f-4930-83ca-05540a30d300.png)
 
-                       Figure.2. Usage of grep -r command
+                       Figure.9. Usage of grep -r command
 
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_r.csh
@@ -194,7 +205,7 @@ The below figure display how to search for different pattern in more than one fi
 
 ![grep -e0 drawio](https://user-images.githubusercontent.com/110447788/185368129-7f98faa3-f515-4d73-9fd2-353b4a0f6a8b.png)
 
-                       Figure.2. Usage of grep -e command
+                       Figure.10. Usage of grep -e command
 
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_e.csh
