@@ -8,9 +8,13 @@ ps command is used to list the currently running processes and their PIDs along 
 **Syntax** : ps 
 
 While running this command . The output contain the information about -
+
 1.PID – the unique process ID 
+
 2.TTY – terminal type that the user is logged into 
+
 3.TIME – amount of CPU in minutes and seconds that the process has been running 
+
 4.CMD – name of the command that launched the process. 
 
 Below image show the execution of ps command -
