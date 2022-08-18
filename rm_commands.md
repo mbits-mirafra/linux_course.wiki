@@ -10,9 +10,9 @@ The below figure represents the remove command variation.
 S.No | Remove Commands | Description|
 :-----|:----------------|:-----------|
 1.| [rmdir dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/rm_commands#1-rmdir-dir_name) | Remove one  files or directory at a time|
-2.| [rm -rf  dir_name1 dir_name2 dir_name3]()| Remove multiple directories |
-3.| [rm -f file_name](https://github.com/muneeb-mbytes/linux_course/wiki/Remove_Commands/_edit#3-rm--f-file_nametxt--)|Remove the directory forcely|
-4.| [rm -d dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/Remove_Commands/_edit#4-rm--d-dir_name--) | Remove the empty directory|
+2.| [rm -rf  dir_name1 dir_name2 dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/rm_commands#2-rm--rf-dir_name1-dir_name2-dir_name3)| Remove multiple directories |
+3.| [rm -f file_name](https://github.com/muneeb-mbytes/linux_course/wiki/rm_commands/_edit#3-rm--f-file_name)|Remove the directory forcely|
+4.| [rm -d dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/rm_commands/_edit#4-rm--d-dir_name) | Remove the empty directory|
 
 ## 1. **rmdir dir_name**
 * "rm" stands for remove .
