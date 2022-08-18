@@ -8,6 +8,7 @@ kill command sends a signal to a process which terminates the process. If the us
 ## kill %
 
 This command is use to kill the running process with the help of job id .
+
 **Syntax** : kill %[ Job_ID]
 
 **Jobs** (intro)
