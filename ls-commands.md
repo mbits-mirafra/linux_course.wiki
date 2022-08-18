@@ -24,6 +24,7 @@ Sr No. | **ls commands with different options**         | **description**       
 12|[ls -ltr](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--ltr)     | Sort the list by displaying modified files at bottom|
 13|[ls /](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-) | Display the contents under root directory|
 14|[ls ~](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-2)    | List the contents under home directory|
+15|[ls --help](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls---help)   | Give more information about ls command|
 
                                             Tabular column.1.ls command cheat sheet
 
