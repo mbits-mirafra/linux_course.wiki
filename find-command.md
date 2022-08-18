@@ -40,7 +40,7 @@ In the below figure Fig-4 you can see that if there are more files with same ext
 
 ![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110509375/185370328-ea8f0d92-ccd5-48ac-9475-cf2822c40b6f.png)
 
-          ###Fig-4: Find_extension command usage
+          ###Fig-4: Find_extension command usage# 
 
 ![gif-find extension](https://user-images.githubusercontent.com/110509375/185310469-41a84b04-c19c-4dd9-96dd-d3228c418ff1.gif)
 
@@ -64,7 +64,11 @@ In the below figure Fig-5 you can see that the files and directories those are e
 ## find_delete
 ![Untitled Diagram drawio (12)](https://user-images.githubusercontent.com/110509375/185384984-982a712f-bf3b-43c0-8e12-22bfe0f6160c.png)
 
-![Untitled design (3)](https://user-images.githubusercontent.com/110509375/185388711-71f31321-4d32-485a-a5be-287741154519.gif)
+![Untitled design (2)](https://user-images.githubusercontent.com/110509375/185386557-0389715c-ac80-43de-9780-7fbbdf93d0cc.gif)  
+
+# **find_modified**
+
+![find modifi](https://user-images.githubusercontent.com/110447489/185388839-7ddd366f-461b-4013-9eba-7c30e5523eb6.jpg)
 
 
 
