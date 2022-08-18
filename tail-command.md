@@ -35,12 +35,14 @@ This command is used to print the last n lines that is by default 10 lines.
 
 In the below Fig-2 you can see that initially all the contents are displayed and while after using the command it is going to print only the last 10 lines  so that it started from Telangana and ended at Himachal Pradesh. 
 
-![tail](https://user-images.githubusercontent.com/110398433/185084545-65fdeb70-7b4f-45a7-bfe6-7036b33b0801.png)
+![tail](https://user-images.githubusercontent.com/110398433/185380077-145827c4-2cd9-4b7a-a878-f440c09fece0.png)
+
+
 
                ### Fig-2: Usage of tail file_name command.
 
 
-![tail_gif](https://user-images.githubusercontent.com/110398433/185194755-d0aa387c-3a17-467d-86ba-d730871f7e4e.gif)
+![tail_gif](https://user-images.githubusercontent.com/110398433/185379857-243f9b51-8964-42ad-9c9f-d2bb68cf4814.gif)
 
        
                GIF-1: giphy for tail file_name command.
@@ -58,7 +60,8 @@ In the below Fig-3 you can see that initially all the contents are displayed and
 
                ### Fig-3: Usage of tail -n file_name command.
 
-![tail_num_gif](https://user-images.githubusercontent.com/110398433/185194830-88b798f9-f778-4b7e-890f-cd2ade914da8.gif)
+![tail_num_gif](https://user-images.githubusercontent.com/110398433/185380191-1db15cc4-40ac-416b-ad50-27577bb99103.gif)
+
 
 
                GIF-2: giphy for tail -n file_name command.
@@ -77,7 +80,8 @@ In the below Fig-4 you can see that initially all the contents are displayed and
 
                ### Fig-4: Usage of tail -c -n file_name command.
 
-![tail_bytes_neg_gif](https://user-images.githubusercontent.com/110398433/185194954-ee7295fa-bed7-404c-898c-80ba47af5d07.gif)
+![tail_bytes_neg_gif](https://user-images.githubusercontent.com/110398433/185380261-0107704e-6290-453d-aa25-36573f04b013.gif)
+
 
 
                GIF-3: giphy for tail -c -n file_name command.
@@ -96,7 +100,8 @@ In the below Fig-5 you can see that initially all the contents are displayed and
 
                ### Fig-5: Usage of tail -c +n file_name command.
 
-![tail_bytes_pos_gif](https://user-images.githubusercontent.com/110398433/185195034-33db2a8d-363a-4d39-b198-6343c8f8cc77.gif)
+![tail_bytes_pos_gif](https://user-images.githubusercontent.com/110398433/185380328-32062bad-6721-49e5-a3d1-103b550812c1.gif)
+
 
 
                GIF-4: giphy for tail -c +n file_name command.
@@ -115,7 +120,8 @@ In the below Fig-6 you can see that by using tail -q command it does not print f
 
                ### Fig-6: Usage of tail -q file_name1 file_name2 command.
 
-![tail_quite_gif](https://user-images.githubusercontent.com/110398433/185195435-9a837393-8cb7-474f-ab68-c6f20c2c1001.gif)
+![tail_quite_gif](https://user-images.githubusercontent.com/110398433/185380379-4ea79af8-6a9e-49bb-9891-69088ee45c01.gif)
+
 
                GIF-5: giphy for tail -q file_name1 file_name2 command.
 
@@ -133,7 +139,8 @@ In the below Fig-7 you can see that by using this command it does print the file
 
                ### Fig-7: Usage of tail file_name1 file_name2 command.
 
-![tail_preceding_gif](https://user-images.githubusercontent.com/110398433/185195306-0c9a7e36-c947-4b75-a031-e1daaa65efc5.gif)
+![tail_preceding_gif](https://user-images.githubusercontent.com/110398433/185380429-785b0715-1caa-4876-bdf4-8c8c862d3323.gif)
+
 
                GIF-6: giphy for tail file_name1 file_name2 command.
 
@@ -151,7 +158,8 @@ In the below Fig-8 you can see that by using this command you can first display 
               ### Fig-8: Usage of tail -v file_name command.
 
 
-![tail_verbose_gif](https://user-images.githubusercontent.com/110398433/185196398-5d1e4fa5-2e04-4516-9254-573e1d8e89bc.gif)
+![tail_verbose_gif](https://user-images.githubusercontent.com/110398433/185380536-33a8eeea-62fa-4d09-854d-a6be2637ec55.gif)
+
 
 
                GIF-7: giphy for tail -v file_name command.
