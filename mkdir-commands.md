@@ -6,7 +6,7 @@ The below figure represents the mkdir command variation.
 ![Untitled Diagram-Page-9 drawio (2)](https://user-images.githubusercontent.com/110447788/185296070-0677eb8e-bf54-412a-a8b4-b587744ea9ce.png)
 
 
-                          Figure Representation of mkdir command variation
+                          Figure.1. Representation of mkdir command variation
 
 
 
@@ -52,7 +52,7 @@ This command is used simply to create a directory in Linux.
 
 ![mkdir1](https://user-images.githubusercontent.com/110443268/185130270-ed59def7-e4ae-4521-989f-a223273b1ae1.png)
      
-                               Figure.1 Usage of mkdir command
+                               Figure.2. Usage of mkdir command
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 
@@ -77,7 +77,7 @@ This command is used to create multiple directories with the use of a single com
 
 ![mkdir2 drawio](https://user-images.githubusercontent.com/110447788/185192308-75965918-e51f-4b2a-8737-59afa5c67e3e.png)
 
-                               Figure.2. Usage of mkdir command
+                               Figure.3. Usage of mkdir command
 
 
 The below GIF shows the whole process from sourcing scripting file till the output.
@@ -103,7 +103,7 @@ The below figure shows bangalore , mangalore are parent directories and manipal 
 
 ![mkdir3 drawio](https://user-images.githubusercontent.com/110447788/185193776-d4dc471b-be4e-4701-a178-1cdeda4c1bb6.png)
  
-                              Figure.3. Usage of mkdir -p command
+                              Figure.4. Usage of mkdir -p command
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
@@ -120,7 +120,7 @@ The below figure shows two parent and one child directory is created .
 
 ![mkdir 4 drawio](https://user-images.githubusercontent.com/110447788/185194975-d4ea9ce2-4539-4ba6-9bb1-2bf9bb284a34.png)
 
-                              Figure.4. Usage of mkdir -p command
+                              Figure.5. Usage of mkdir -p command
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
@@ -143,7 +143,7 @@ The below figure shows directory is created with read, write and execute permiss
 
 ![mkdir5 drawio](https://user-images.githubusercontent.com/110447788/185196387-307bb12a-dd31-404d-81c0-d1d322c3a3ba.png)
 
-                              Figure.5. Usage of mkdir -777 command
+                              Figure.6. Usage of mkdir -777 command
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
@@ -166,7 +166,7 @@ The below figure shows directory is created and receive feedback from CLI .
 
 ![Untitled Diagram-Page-12 drawio](https://user-images.githubusercontent.com/110447788/185200298-3dd00f49-129c-476e-bcff-94a57ae71435.png)
 
-                               Figure.6. Usage of mkdir -v command
+                               Figure.7. Usage of mkdir -v command
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
