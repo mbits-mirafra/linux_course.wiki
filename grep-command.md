@@ -38,7 +38,8 @@ This command is use for case sensitive search . The -i option enables to search 
 
 **Syntax** : grep -i "<string>" <File_name>
 
-**Lab and snap add** 
+**Lab and snap add**   
+![grep -i1](https://user-images.githubusercontent.com/106074838/185328579-135fdc41-ff6b-428b-b94e-1ccc7f8b39bb.gif)  
 
 
 ***
@@ -87,7 +88,9 @@ This command only display the matched string or pattern  in file . It gives outp
 ## grep -n 
 This command is use to show the line number of file with the line matched string or pattern.
 
-**Syntax** : grep -n "<string>" <file_name>
+**Syntax** : grep -n "<string>" <file_name>  
+
+![grep -n](https://user-images.githubusercontent.com/106074838/185332499-781276df-580a-42ee-b46e-9d848c3af15f.gif)  
 
 
 **lab** : 
