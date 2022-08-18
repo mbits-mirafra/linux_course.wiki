@@ -127,7 +127,7 @@ We can combine multiple echo outputs in one line using the above syntax. '-e ' o
 The output shows the combined outputs of echo command.   
 
 **Output**:   
-"hello world, this is so beautiful. Life is a gift.  
+hello world Good morning  
 
 ## **echo --help** 
 
