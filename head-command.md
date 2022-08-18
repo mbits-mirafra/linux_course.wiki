@@ -69,66 +69,60 @@ Here head -n <num> file _name (or) head -n<num> file _name same.
 
           GIF-3: giphy for Fig-4: head -n <num> [file_name]
 
-Github link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_lines.csh
-
+Github link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head_commands/head_lines.csh
 
 
 ## head -v
 To display the file name before output we use verbose (-v)
+
 ### syntax
 head -v [file _name]
 
-In the below fig-4 we can see the contents with the file _name.Here we have considered head -v file _name command it prints the first 10 lines of the file with the file name.
-
-
-
+In the below Fig-5 we can see the contents with the file _name.Here we have considered head -v file _name command it prints the first 10 lines of the file with the file name.
 
 ![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/110509375/185336786-654cffa1-248f-429c-8a1f-454e41037886.png)
 
-
-
-
-                                            *FIG-4* - head -v file_name
-
+          Fig-5: head -v file_name
 
 ![gif-verbose (3)](https://user-images.githubusercontent.com/110509375/185115853-c756521e-0dfb-443c-be07-df52130ce374.gif)
 
-Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_verbose.csh
+          GIF-4: giphy for head -v file_name
 
+Github link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head_commands/head_verbose.csh
 
 
 ## head -q
 Display the content without the filename.
+
 ### syntax
 head -q [file _name] [file2_name]
 
-In fig-5 we can see the contents without the file name .Here we have considered the 2  files and we used the head -q file1 file2 command it gives us the contents without file name regardlessly as one file.
+In Fig-6 we can see the contents without the file name .Here we have considered the 2  files and we used the head -q file1 file2 command it gives us the contents without file name regardlessly as one file.
 
 ![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/110509375/185356505-dfd22789-f83e-400c-8e7f-ca35fae72799.png)
 
+          Fig-6: head -q [file1] [file2]
 
-                                                *FIG-5* - head -q [file1] [file2]
 ![gif-quiet](https://user-images.githubusercontent.com/110509375/185098356-c58565aa-100f-4b27-bf84-ce18a64eaa79.gif)
 
-Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_quiet.csh 
+          GIF-5: giphy for head -q [file1] [file2]
+
+Github link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head_commands/head_quiet.csh
+
+
 ## head [file1] [file2]
 This command prints the first 10 lines of each file.
+
 ### syntax
-In fig-6 we can see that first 10 lines of each file wih file names.Here we have used the head [file1_name] [file2_name] command
+In Fig-7 we can see that first 10 lines of each file wih file names.Here we have used the head [file1_name] [file2_name] command
 so it prints only first 10 lines of the each file.
 
 ![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/110509375/185357881-4fe2a7f1-f4ac-4d2a-bf30-f093944b6bf8.png)
 
-
-                                         *FIG-6* - head [file1_name] [file2_name]
+          Fig-7: head [file1_name] [file2_name]
 
 ![gif-multiple](https://user-images.githubusercontent.com/110509375/185223581-d37ff0d1-4b96-43ca-b4dd-27eea1025e3b.gif)
-Github lab link :
 
+          GIF-6: giphy for head [file1_name] [file2_name]
 
-
-
-
-
-
-
+GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head_commands/head_mutliple.csh
