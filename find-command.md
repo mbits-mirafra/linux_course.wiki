@@ -89,7 +89,7 @@ In the below figure Fig-7 you can see that by using the command 'find -mtime -5'
 ![Untitled design](https://user-images.githubusercontent.com/110447489/185394338-fabd5151-97bf-4d50-a29b-97db2d105229.gif)
 
 
-            ###Gif-6: giffy for find_delete command
+            ###Gif-6: giffy for find_modified command
 
 
 
