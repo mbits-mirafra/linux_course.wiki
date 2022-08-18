@@ -185,6 +185,17 @@ Path-2: I have used **pwd** in source file to check the path after entering into
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd_dir_space.csh
 
 
+## cd --help
+
+This command is used to display all possible variations of cd command.
+
+In the below Fig-10 
+
+![cd -help (1)](https://user-images.githubusercontent.com/110398433/185304734-fe69438b-c312-4b85-87a4-69d579b3e97b.png)
+
+          Fig-10: cd --help
+
+
 
 
 
