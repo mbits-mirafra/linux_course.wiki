@@ -22,7 +22,7 @@ After getting the status through jobs command , you can see the process id of th
 
 After that use the kill command to kill the running process. Use the below syntax -
 
-**lab add** 
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_jobs.csh 
 
 
 ***
@@ -39,7 +39,7 @@ Steps are as follows-
 
 2.After getting the process ID .Use the 'kill -9' command to kill the particular process .
 
-**lab added**
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_ps.csh
 
 
 
