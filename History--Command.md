@@ -7,7 +7,7 @@
 
 ![diag history](https://user-images.githubusercontent.com/110447489/185112116-c47b809a-51ab-44bd-aaaf-06e56530dc7b.jpg)
 
-          Fig: These are all the variations that you have in "history" command.
+                          Fig: These are all the variations that you have in "history" command.
 
 ***
 
@@ -34,25 +34,25 @@ This command is used to show the previously executed commands.
   
 ![history snap (2)](https://user-images.githubusercontent.com/110447489/185218167-a85a9c2a-11fe-4fd7-8624-b60b11fba94a.jpg)
 
-           Fig-1: Usage of history command
+                                     Fig-1: Usage of history command
  
 ![history](https://user-images.githubusercontent.com/110447489/185115111-925e4bec-ea60-4f8a-84cb-cad0dd000f8b.gif)
 
-          GIF-1: giphy of history command
+                                     GIF-1: giphy of history command
 
 # **history -c**
 This command is used to remove the whole history  
 
-In this below Fig-2 you can see the we type some commands then we type history -c  
-which is remove the all previously executed commands
+In this below Fig-2 you can see we type some commands then we type history -c  
+which  remove the all previously executed commands
  
 ![history -c snap](https://user-images.githubusercontent.com/110447489/185208965-af582175-5fef-4bbe-bfcb-65dc0b623c97.jpg)  
 
-          Fig-2: Usage of history -c command  
+                                 Fig-2: Usage of history -c command  
 
 ![history -c](https://user-images.githubusercontent.com/110447489/185209587-4acb8591-3071-4a4f-908c-f59c607c8fba.gif)  
 
-          GIF-2: giphy of history -c command
+                                   GIF-2: giphy of history -c command
 
 
 
@@ -60,16 +60,16 @@ which is remove the all previously executed commands
 This command is used to show the previously 5 executed command  
 
  In this below Fig-3 you can see we use some commands then use the command history 5   
- which is list out the previously latest 5 executed commands 
+ which  list out the previously latest 5 executed commands 
 
 ![history 5 snap](https://user-images.githubusercontent.com/110447489/185211731-5af23af4-fde5-45e5-a21a-e3b77759e5bb.jpg)
 
-          Fig-3: Usage of history 5 command  
+                                         Fig-3: Usage of history 5 command  
 
 
 ![history 5](https://user-images.githubusercontent.com/110447489/185210250-1a075c66-75e7-4337-9990-986a1ab47827.gif)  
 
-          GIF-3: giphy of history 5 command
+                                         GIF-3: giphy of history 5 command
 
 # **!<event_number>**  
 
@@ -81,5 +81,5 @@ This command is used to access a particular command from history .
 ![! 100](https://user-images.githubusercontent.com/110447489/185229629-52e0fa9d-4ad5-471c-a565-ebee8c183d54.jpg)
 
 
-          Fig-4: Usage of the !<event_num> 
+                                         Fig-4: Usage of the !<event_num> 
 
