@@ -48,8 +48,16 @@ Here, the --P is the shorthand for the path.
 Prints the path to the current directory. All the components are directory names, and symbolic links are resolved.
 
 **Syntax** : pwd --P
+
  **lab add**  
+
+The below figure shows pwd -L command to check the logical path of the link and pwd -P command to check the physical path of the link.
+
+![Untitled Diagram-Page-2 drawio](https://user-images.githubusercontent.com/110447788/185303178-09e530a5-f3d0-418e-8116-61ec64c0f263.png)
+
+
  **gif of Both pwd -L and pwd -P command**
+
 ![pwd_-L ](https://user-images.githubusercontent.com/106074838/185111054-117db35f-07b0-42ca-9d3d-5d884637dfc5.gif)  
 
 
