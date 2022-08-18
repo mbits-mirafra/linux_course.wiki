@@ -21,7 +21,9 @@ head [file _name]
 
 In the below fig-1 its showing that printing the first 10 lines defaultly when we use head file _name.
 
-![headfile](https://user-images.githubusercontent.com/110509375/185112185-2905728b-f40c-4f4e-8be3-4c29432d1f33.png)
+![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/110509375/185342276-d8ba9009-50b6-4230-8fca-accc22efe403.png)
+
+
 
                                              *Fig-1* - head[file_name]
 
@@ -39,7 +41,8 @@ head -c [number] [file _name]
 
 In this fig-2 it shows the number of bytes or characters which we mentioned .Here each character is considered as one byte and it also considers the spaces and lines as the bytes. so here we used the head -c 60 file_name it considered only 60 characters including spaces and lines too.
 
-![bytesfile](https://user-images.githubusercontent.com/110509375/185122760-8b0f52d4-08cd-45e3-ad28-dcc44bc1daef.png)
+![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/110509375/185339695-5d726e63-4188-4340-aa59-2f45c0e97166.png)
+
 
                                            *FIG-2* - head -c <num> [file_name]
 ![gif-byte](https://user-images.githubusercontent.com/110509375/185137257-2ff29b6a-8e82-4573-8a66-bbc6613f0d70.gif)
@@ -53,7 +56,7 @@ head -n [number] [file _name]
 In the below fig-3 we are considering the numbers of lines to be printed as we mentioned. Here i considered head -n8 file_name its prints the only first 8 lines of the file.
 Here head -n <num> file _name (or) head -n<num> file _name same.
 
-![linesfile](https://user-images.githubusercontent.com/110509375/185115144-a784fce0-d031-4a11-b263-e23531c285a9.png)
+![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/110509375/185355957-da30ed3e-20df-4c01-99d6-c908b5b38c54.png)
 
                                          *FIG-3* - head -n <num> [file_name]
 ![gif-lines](https://user-images.githubusercontent.com/110509375/185119445-a3618dda-d373-4c3c-9c5e-3154647c84da.gif)
@@ -69,7 +72,11 @@ head -v [file _name]
 
 In the below fig-4 we can see the contents with the file _name.Here we have considered head -v file _name command it prints the first 10 lines of the file with the file name.
 
-![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/110509375/185335114-00613427-0994-49c6-8f8a-8e58ce9739ce.png)
+
+
+
+![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/110509375/185336786-654cffa1-248f-429c-8a1f-454e41037886.png)
+
 
 
 
@@ -89,7 +96,8 @@ head -q [file _name] [file2_name]
 
 In fig-5 we can see the contents without the file name .Here we have considered the 2  files and we used the head -q file1 file2 command it gives us the contents without file name regardlessly as one file.
 
-![quietfile](https://user-images.githubusercontent.com/110509375/185109055-bfd52634-0347-4d24-9898-d3d0d8b864ee.png)
+![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/110509375/185356505-dfd22789-f83e-400c-8e7f-ca35fae72799.png)
+
 
                                                 *FIG-5* - head -q [file1] [file2]
 ![gif-quiet](https://user-images.githubusercontent.com/110509375/185098356-c58565aa-100f-4b27-bf84-ce18a64eaa79.gif)
@@ -101,7 +109,8 @@ This command prints the first 10 lines of each file.
 In fig-6 we can see that first 10 lines of each file wih file names.Here we have used the head [file1_name] [file2_name] command
 so it prints only first 10 lines of the each file.
 
-![multiplefile](https://user-images.githubusercontent.com/110509375/185220558-767f7970-3583-4d6c-83db-5805b2d1974e.png)
+![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/110509375/185357881-4fe2a7f1-f4ac-4d2a-bf30-f093944b6bf8.png)
+
 
                                          *FIG-6* - head [file1_name] [file2_name]
 
