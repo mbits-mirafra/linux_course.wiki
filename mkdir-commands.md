@@ -25,12 +25,12 @@ You can go into your home directory anytime using the following command −
 |S.No.    |**mkdir different options**    |**description**   |
 |:-------|:--------------------------------|:-----------------|
 1|[mkdir dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-directory_name) |Use to created single directory|
-2|[mkdir dir_name1 dir_name2 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-dir_name1-dir_name2-dir_name3)|Use to create multiple directory|
-3|[mkdir -p dir_name1/dir_name2/dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir--p-dir_name1dir_name2dir_name3|Use to create the parent directory and sub directory|
+2|[mkdir dir_name1 dir_name2 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-dir_name1-dir_name2-dir_name3) |Use to create multiple directory|
+3|[mkdir -p dir_name1/dir_name2/dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir--p-dir_name1dir_name2dir_name3)|Use to create the parent directory and sub directory|
 4|[mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands#mkdir-v-dir_names) |Use to get the confirmation of directory created or not as output|
 5|[mkdir --version](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands#mkdir----version)|Give the license information|
-6|[mkdir --help]()| Give more information about mkdir command|
-
+6|[mkdir --help](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir---help)| Give more information about mkdir command|
+7|[mkdir -m 777 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-m-777-dirm) | To give the rwx permission to the directory|
 
 
 
