@@ -63,7 +63,8 @@ This command is use  to displaying the count of number of matches of the given s
 **Syntax** : grep -c "<string>" <file_name>  
 
 
-![grep2 2 drawio](https://user-images.githubusercontent.com/110447788/185353301-8e4e76af-b496-4d06-8bee-9b60acf97c06.png)
+![grep2 2 drawio](https://user-images.githubusercontent.com/110447788/185353788-2adacadc-1df2-491c-ad83-036fc603857b.png)
+
 
 
 ![grep_c](https://user-images.githubusercontent.com/106074838/185316126-29a41c7b-faa7-4656-a9e5-f4b6be75034a.gif)  
