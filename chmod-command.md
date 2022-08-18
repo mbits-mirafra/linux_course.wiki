@@ -62,7 +62,7 @@ _The permissions digit of a specific user class is the sum of the values of the 
 
 7 (4+2+1) – Read, write, and execute permission.
 
-The below figure shows how to make the directory readable, writable and executable with permission.
+The Figure.1. shows how to make the directory readable, writable and executable with permission.
 
 ![Untitled Diagram-Page-11 drawio (2)](https://user-images.githubusercontent.com/110447788/185385939-3c9298a4-806c-4b8a-a067-92f04e212257.png)
 
