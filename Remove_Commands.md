@@ -3,7 +3,7 @@ The below figure represents the remove command variation.
 
 ![Untitled Diagram drawio (18)](https://user-images.githubusercontent.com/110447788/185300186-a2a3428b-6eaf-4d92-91ab-15a7a722c8a7.png)
   
-                                Figure1.1 Representation of rm command variation
+                                Figure.1. Representation of rm command variation
 
 ***
 ## Cheat Sheet for remove command
@@ -69,7 +69,7 @@ The below figure shows how to remove multiple files .
 
 ![rm44 drawio](https://user-images.githubusercontent.com/110447788/185225884-8b847dc9-a439-4541-a577-880fbd38364c.png)
 
-                         Figure.3. Usage of rm -f command .
+                         Figure.4. Usage of rm -f command .
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
@@ -88,7 +88,7 @@ The below figure shows how to delete empty directories .
 
 ![Untitled Diagram-Page-6 drawio (1)](https://user-images.githubusercontent.com/110447788/185226415-3dc4ff48-ed0b-4249-ae84-c5d8ef508801.png)
 
-                             Figure.4. Usage of rm -d command .
+                             Figure.5. Usage of rm -d command .
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
