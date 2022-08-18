@@ -32,7 +32,8 @@ This command is used to show the previously executed commands.
 
    
   
-![history snap (2)](https://user-images.githubusercontent.com/110447489/185218167-a85a9c2a-11fe-4fd7-8624-b60b11fba94a.jpg)
+![history snap](https://user-images.githubusercontent.com/110447489/185331161-e6ebad2e-6a21-4cc3-9722-927efb4c1723.jpg)
+
 
                                      Fig-1: Usage of history command
  
@@ -48,7 +49,8 @@ This command is used to remove the whole history
 In this below Fig-2 you can see we type some commands then we type history -c  
 which  remove the all previously executed commands
  
-![history -c snap](https://user-images.githubusercontent.com/110447489/185208965-af582175-5fef-4bbe-bfcb-65dc0b623c97.jpg)  
+  
+![history -c snap](https://user-images.githubusercontent.com/110447489/185331405-e8b7a21a-b87c-4309-aeae-20f88ca05ff7.jpg)
 
                                  Fig-2: Usage of history -c command  
 
@@ -67,7 +69,7 @@ This command is used to show the previously 5 executed command
  In this below Fig-3 you can see we use some commands then use the command history 5   
  which  list out the previously latest 5 executed commands 
 
-![history 5 snap](https://user-images.githubusercontent.com/110447489/185211731-5af23af4-fde5-45e5-a21a-e3b77759e5bb.jpg)
+![history 5 snap](https://user-images.githubusercontent.com/110447489/185331673-001926d1-39a7-4990-ae5c-331018c66c9f.jpg)
 
                                          Fig-3: Usage of history 5 command  
 
