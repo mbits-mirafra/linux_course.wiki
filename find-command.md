@@ -2,6 +2,8 @@
 
 The find command in UNIX is a command line utility for walking a file hierarchy. It can be used to find files and directories and perform subsequent operations on them. It supports searching by file, folder, name, creation date, modification date.
 
+![find](https://user-images.githubusercontent.com/110411714/185396386-48dc3f6f-3af8-462d-b7c6-72f58bfc4ded.png)
+
 ## find 
 
 This command is used to find the specific file name.
