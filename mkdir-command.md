@@ -52,7 +52,7 @@ This command is used simply to create a directory in Linux.
 
 ![mkdir1](https://user-images.githubusercontent.com/110443268/185130270-ed59def7-e4ae-4521-989f-a223273b1ae1.png)
      
-                               Figure.2. Usage of mkdir command
+                               Figure.2. Usage of mkdir single dir creation command
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 
@@ -77,7 +77,7 @@ This command is used to create multiple directories with the use of a single com
 
 ![mkdir2 drawio](https://user-images.githubusercontent.com/110447788/185192308-75965918-e51f-4b2a-8737-59afa5c67e3e.png)
 
-                               Figure.3. Usage of mkdir command
+                               Figure.3. Usage of mkdir multiple dir creation command
 
 
 The below GIF shows the whole process from sourcing scripting file till the output.
@@ -93,39 +93,41 @@ The below GIF shows the whole process from sourcing scripting file till the outp
  ## **mkdir -p dir_name1/dir_name2/dir_name3**
  Flag "p" stands for parent . This flag which enables the command to create parent directories as necessary.(It means , command is use to create parent directories preferably .)
 
-This command is used to create subdirectories in a parent directory. Here, the dir_name1 is the parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name2.  
+This command is used to create sub-directories in a parent directory. Here, the dir_name1 is the parent directory inside it dir_name2 sub-directory is created and similarly dir_name3 is created inside the dir_name2.  
 This command is for creating multiple directories but with a hierarchy of parent and child and sub-child.
-_Either the director is already created , while executing this command it will not show any error. It will execute successfully. 
+If the directory is already created , while executing this command it will not show any error. It will execute successfully. 
  
-syntax : mkdir -p parent1 paren2/child
+syntax : mkdir -p parent_dir/child_dir/sub-child_dir
  
-The below figure shows bangalore , mangalore are parent directories and manipal is sub directory .
-
-![mkdir3 drawio](https://user-images.githubusercontent.com/110447788/185193776-d4dc471b-be4e-4701-a178-1cdeda4c1bb6.png)
- 
-                              Figure.4. Usage of mkdir -p command
-
-The below GIF shows the whole process from sourcing scripting file till the output.
-
-  
-![2gen mul](https://user-images.githubusercontent.com/106074838/185045126-4d523ca1-8a33-459b-8b23-e42376bde8d5.gif)  
-       
-**Github lab link:**   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_par_ch_subch.csh    
-
-In the next example - two parent directories are created and one child directory.    
-  
-syntax : mkdir -p parent/child/sub-child    
-
-The below figure shows two parent and one child directory is created .
+In figure.4 shows that mangalore is parent_dir, udupi is child-dir and manipal is sub-child dir .
 
 ![mkdir 4 drawio](https://user-images.githubusercontent.com/110447788/185194975-d4ea9ce2-4539-4ba6-9bb1-2bf9bb284a34.png)
-
-                              Figure.5. Usage of mkdir -p command
+ 
+                              Figure.4. Usage of mkdir -p parent_child_sub-child
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
+![3gen mul](https://user-images.githubusercontent.com/106074838/185049310-8b5ead8e-86ac-4c70-8459-d79018b3f75b.gif)
+ 
+       
+**Github lab link:**   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_par_ch_subch.csh    
+  
+  
+#### **mkdir -p dir1 dir2/dir3**  
+By using this command can create multiple directories with hierarchy of two parent directories are created and one child directory for second parent and so on.    
+  
+syntax : mkdir -p parent1 parent2/child1    
 
-![3gen mul](https://user-images.githubusercontent.com/106074838/185049310-8b5ead8e-86ac-4c70-8459-d79018b3f75b.gif)  
+The below figure shows two parent and one child directory is created .
+![mkdir3 drawio](https://user-images.githubusercontent.com/110447788/185193776-d4dc471b-be4e-4701-a178-1cdeda4c1bb6.png)
+
+
+                              Figure.5. Usage of mkdir -p parent1 parent2/child1 command
+
+The below GIF shows the whole process from sourcing scripting file till the output.
+  
+![2gen mul](https://user-images.githubusercontent.com/106074838/185045126-4d523ca1-8a33-459b-8b23-e42376bde8d5.gif) 
+  
      
 **Github lab link:** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_par_ch.csh  
 
