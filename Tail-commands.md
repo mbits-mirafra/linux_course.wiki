@@ -13,7 +13,7 @@
 **Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
 
-
+1|[tail file_name] | Prints last n lines of a file (default 10 lines).
 
 
 
