@@ -3,7 +3,8 @@
 
 The below figure represents the mkdir command variation.
  
-![Untitled Diagram-Page-9 drawio](https://user-images.githubusercontent.com/110447788/185283984-5c46de05-941c-4899-a100-85c49f7a558b.png)
+![Untitled Diagram-Page-9 drawio (2)](https://user-images.githubusercontent.com/110447788/185296070-0677eb8e-bf54-412a-a8b4-b587744ea9ce.png)
+
 
                           Figure Representation of mkdir command variation
 
