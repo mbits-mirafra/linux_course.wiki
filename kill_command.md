@@ -29,6 +29,8 @@ The Figure.1. show the kill % command working .
 
                               Figure.1. This image show the working of kill % command.
 
+GIF.1. shows the whole process from sourcing scripting file till the output.
+
 ![kill](https://user-images.githubusercontent.com/106074838/185370870-683f5977-66e8-4999-9d98-23972b3868b4.gif)  
 
                                                GIF.1. kill % output GIF 
@@ -55,6 +57,7 @@ The Figure.2. show the working of kill -9 command .
 
                                     Figure.2. Kill -9 command .
 
+GIF.2. shows the whole process from sourcing scripting file till the output.
 
 ![ps](https://user-images.githubusercontent.com/106074838/185368481-40ecee4f-1958-46c2-ab7e-eb3767e69254.gif)  
 
