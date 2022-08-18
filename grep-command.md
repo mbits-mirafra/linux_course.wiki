@@ -47,10 +47,12 @@ This command is use for case sensitive search . The -i option enables to search 
 
 **Lab and snap add** 
  
-The figure below shows we use grep -i teams 
+The figure below shows how to use grep -i command for case sensitive search. 
 
 ![grep 2 3 drawio](https://user-images.githubusercontent.com/110447788/185339588-efe2beb4-0cb6-446f-8533-eb2b4be3f4e4.png)
  
+                        Figure.3. Usage of grep -i command
+
 ![grep -i1](https://user-images.githubusercontent.com/106074838/185328579-135fdc41-ff6b-428b-b94e-1ccc7f8b39bb.gif)  
 
 
@@ -62,10 +64,12 @@ This command is use  to displaying the count of number of matches of the given s
 
 **Syntax** : grep -c "<string>" <file_name>  
 
+The below figure displaying the count of number of matches .
 
 ![grep2 2 drawio](https://user-images.githubusercontent.com/110447788/185353788-2adacadc-1df2-491c-ad83-036fc603857b.png)
 
 
+                     Figure.4. Usage of grep -c command
 
 ![grep_c](https://user-images.githubusercontent.com/106074838/185316126-29a41c7b-faa7-4656-a9e5-f4b6be75034a.gif)  
 
@@ -94,7 +98,13 @@ This command is use to display the file name in which the string or pattern matc
 
 This command only display the matched string or pattern  in file . It gives output  , the only matched string or pattern .
 
-**Syntax** : grep -o "<string>" <file_name>  
+**Syntax** : grep -o "<string>" <file_name> 
+
+The below figure shows the matched string or pattern in a file. 
+
+![Untitled Diagram-Page-18 drawio](https://user-images.githubusercontent.com/110447788/185355104-c0b8b4d3-8c82-4242-a702-e286e5fc420f.png)
+
+ 
 ![grep -o](https://user-images.githubusercontent.com/106074838/185342978-06bfc764-3407-42ab-9c35-76846807004c.gif)  
 
 
