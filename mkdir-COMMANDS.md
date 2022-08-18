@@ -61,7 +61,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 ![single](https://user-images.githubusercontent.com/106074838/184899880-95d47c87-1dbd-47af-8486-d3c5757d5c8c.gif)  
 
   
-**Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20singlefile.csh
+**Github lab link:** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_single_dir.csh
 
 ***
 
