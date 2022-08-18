@@ -3,7 +3,9 @@ head command is a command-line utility, which prints the first 10 lines of the s
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/110509375/185039692-0ce2764c-aa9a-424f-8beb-368791190072.png)
 
-## Cheat sheet of head command
+          Fig-1: All variations of head command
+
+### Cheat sheet of **head** command
 
 | **head commands**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
@@ -15,52 +17,59 @@ head command is a command-line utility, which prints the first 10 lines of the s
 |[head file1 file2](https://github.com/muneeb-mbytes/linux_course/wiki/head_command/_edit#head-file1-file2)| prints the first 10 lines of each file|
 
 
-
 ##  head [file _name]
 
-In the below fig-1 its showing that printing the first 10 lines defaultly when we use head file _name.
+In the below Fig-2 its showing that printing the first 10 lines defaultly when we use head file _name.
 
 ![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/110509375/185342276-d8ba9009-50b6-4230-8fca-accc22efe403.png)
 
-
-
-                                             *Fig-1* - head[file_name]
+          Fig-2: head[file_name]
 
 ![gif-head (2)](https://user-images.githubusercontent.com/110509375/185126304-551442c9-fa8d-4899-b9e4-943f7daa8fd4.gif)
 
-Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head.csh
- 
-## Options in head
-## syntax
-head [option] ..[file _name]
+         GIF-1: giphy for head[file_name]
+
+Github link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head_commands/head.csh
+
+
 ## head -c
 The 'head -c' command counts the number of bytes/characters of a file.
+
 ### syntax
 head -c [number] [file _name]
 
-In this fig-2 it shows the number of bytes or characters which we mentioned .Here each character is considered as one byte and it also considers the spaces and lines as the bytes. so here we used the head -c 60 file_name it considered only 60 characters including spaces and lines too.
+In this Fig-3 it shows the number of bytes or characters which we mentioned .Here each character is considered as one byte and it also considers the spaces and lines as the bytes. so here we used the head -c 60 file_name it considered only 60 characters including spaces and lines too.
 
 ![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/110509375/185339695-5d726e63-4188-4340-aa59-2f45c0e97166.png)
 
+          Fig-3: head -c <num> [file_name]
 
-                                           *FIG-2* - head -c <num> [file_name]
 ![gif-byte](https://user-images.githubusercontent.com/110509375/185137257-2ff29b6a-8e82-4573-8a66-bbc6613f0d70.gif)
-Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_bytes.csh
+
+          GIF-2: giphy for head -c <num> [file_name]
+
+Github link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head_commands/head_bytes.csh
 
 
 ## head
 The 'head -n' option displays specified number of lines.
+
 ### syntax 
 head -n [number] [file _name]
-In the below fig-3 we are considering the numbers of lines to be printed as we mentioned. Here i considered head -n8 file_name its prints the only first 8 lines of the file.
+
+In the below Fig-4 we are considering the numbers of lines to be printed as we mentioned. Here i considered head -n8 file_name its prints the only first 8 lines of the file.
+
 Here head -n <num> file _name (or) head -n<num> file _name same.
 
 ![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/110509375/185355957-da30ed3e-20df-4c01-99d6-c908b5b38c54.png)
 
-                                         *FIG-3* - head -n <num> [file_name]
+          Fig-4: head -n <num> [file_name]
+
 ![gif-lines](https://user-images.githubusercontent.com/110509375/185119445-a3618dda-d373-4c3c-9c5e-3154647c84da.gif)
 
-Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_lines.csh
+          GIF-3: giphy for Fig-4: head -n <num> [file_name]
+
+Github link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_lines.csh
 
 
 
