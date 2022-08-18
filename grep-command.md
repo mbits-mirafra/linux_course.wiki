@@ -32,7 +32,7 @@ This command is use to find the string or a particular pattern in one file.
 **Syntax** : grep string file_name
 
 
-The below figure shows how to find strings in one or more than files.
+The Figure.2. shows how to find strings in one or more than files.
 
 ![grep 3 1 drawio](https://user-images.githubusercontent.com/110447788/185337304-ae432861-e698-4343-8b08-1964c51e575d.png)
 
@@ -55,7 +55,7 @@ This command is use for case insensitive search . The -i option enables to searc
 
 **Syntax** : grep -i string File_name 
  
-The figure below shows how to use grep -i command for case sensitive search. 
+The Figure.3. shows how to use grep -i command for case sensitive search. 
 
 ![Untitled Diagram-Page-15 drawio](https://user-images.githubusercontent.com/110447788/185381145-ae771e7f-609a-4247-9c84-6954db3b8a31.png)
 
@@ -77,7 +77,7 @@ This command is use  to displaying the count of number of matches of the given s
 
 **Syntax** : grep -c string <file_name>  
 
-The below figure displaying the count of number of matches .
+The Figure.4. displaying the count of number of matches .
 
 ![Untitled Diagram-Page-13 drawio](https://user-images.githubusercontent.com/110447788/185382618-a0ef6af9-375f-43c2-b6e4-953557a98def.png)
 
@@ -103,7 +103,7 @@ This command is use to display the file name in which the string or pattern matc
 
             grep -l string file_name file_name file_name file_name  (list all the file name in which we want to check the string )
 
-The below figure display the file in which string is matches.
+The Figure.5. display the file in which string is matches.
 
 ![grep -l drawio](https://user-images.githubusercontent.com/110447788/185451027-74e32b3e-6c7f-41c9-a657-230fc8eb0f29.png)
 
@@ -127,7 +127,7 @@ This command only display the matched string or pattern  in file . It gives outp
 
 **Syntax** : grep -o string file_name 
 
-The below figure shows the matched string or pattern in a file. 
+The Figure.6. shows the matched string or pattern in a file. 
 
 ![Untitled Diagram-Page-18 drawio](https://user-images.githubusercontent.com/110447788/185355104-c0b8b4d3-8c82-4242-a702-e286e5fc420f.png)
 
@@ -149,7 +149,7 @@ This command is use to show the line number of file with the line matched string
 
 **Syntax** : grep -n string file_name  
 
-The below figure shows the line number of file with the line matched string.
+The Figure.7. shows the line number of file with the line matched string.
 
 ![grep 1 4 drawio](https://user-images.githubusercontent.com/110447788/185357651-ae3cf09e-2177-47b1-8555-dab662ba0be4.png)
 
@@ -173,7 +173,7 @@ This command is use to display the lines that are not matched with the specified
 
 **Syntax** : grep -v string file_name 
  
-The below figure shows the lines that are not matched with specified search string.  
+The Figure.8. shows the lines that are not matched with specified search string.  
 
 ![grep-Page-11 drawio (1)](https://user-images.githubusercontent.com/110447788/185382708-ef7db56d-4319-4d49-b87a-7e924de694df.png)  
  
@@ -197,7 +197,7 @@ This command will search the string/pattern in each file of the given directory 
 
 **Syntax **: grep -r path/directory
 
-The below figure shows it will search recursively through the directory with command.  
+The Figure.9. shows it will search recursively through the directory with command.  
 
 ![grep -r9 drawio](https://user-images.githubusercontent.com/110447788/185450673-1adfef72-6c4d-428b-b000-44026a1ca9ec.png)
 
@@ -220,7 +220,7 @@ This command is use to search for different pattern/string in more than one file
 
 **Syntax** : grep -e string -e string -e string file_name
 
-The below figure display how to search for different pattern in more than one file.  
+The Figure.10.  display how to search for different pattern in more than one file.  
 
 ![grep -e0 drawio](https://user-images.githubusercontent.com/110447788/185450817-d1f8c608-4a50-4bb5-90b5-498efc05f13b.png)
 
