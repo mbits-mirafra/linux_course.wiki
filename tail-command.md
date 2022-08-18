@@ -38,14 +38,13 @@ In the below Fig-2 you can see that initially all the contents are displayed and
 ![tail](https://user-images.githubusercontent.com/110398433/185380077-145827c4-2cd9-4b7a-a878-f440c09fece0.png)
 
 
-
-               ### Fig-2: Usage of tail file_name command.
+          Fig-2: Usage of tail file_name command.
 
 
 ![tail_gif](https://user-images.githubusercontent.com/110398433/185379857-243f9b51-8964-42ad-9c9f-d2bb68cf4814.gif)
 
        
-               GIF-1: giphy for tail file_name command.
+          GIF-1: giphy for tail file_name command.
 
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail.csh
 
@@ -58,13 +57,12 @@ In the below Fig-3 you can see that initially all the contents are displayed and
 
 ![tail_num](https://user-images.githubusercontent.com/110398433/185087673-7068dfe1-0dc8-48b4-9d88-e77694880ae9.png)
 
-               ### Fig-3: Usage of tail -n file_name command.
+          Fig-3: Usage of tail -n file_name command.
 
 ![tail_num_gif](https://user-images.githubusercontent.com/110398433/185380191-1db15cc4-40ac-416b-ad50-27577bb99103.gif)
 
 
-
-               GIF-2: giphy for tail -n file_name command.
+          GIF-2: giphy for tail -n file_name command.
 
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_num.csh
 
@@ -78,13 +76,12 @@ In the below Fig-4 you can see that initially all the contents are displayed and
 
 ![tail_bytes_neg (1)](https://user-images.githubusercontent.com/110398433/185089913-162d35fd-2ff4-4d10-b46f-24952ba304a9.png)
 
-               ### Fig-4: Usage of tail -c -n file_name command.
+          Fig-4: Usage of tail -c -n file_name command.
 
 ![tail_bytes_neg_gif](https://user-images.githubusercontent.com/110398433/185380261-0107704e-6290-453d-aa25-36573f04b013.gif)
 
 
-
-               GIF-3: giphy for tail -c -n file_name command.
+          GIF-3: giphy for tail -c -n file_name command.
 
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_bytes.csh
 
@@ -98,15 +95,15 @@ In the below Fig-5 you can see that initially all the contents are displayed and
 ![pos_bytes](https://user-images.githubusercontent.com/110398433/185149561-42e1c4f8-aec8-43a1-874d-d6dc9017f5f4.png)
 
 
-               ### Fig-5: Usage of tail -c +n file_name command.
+          Fig-5: Usage of tail -c +n file_name command.
 
 ![tail_bytes_pos_gif](https://user-images.githubusercontent.com/110398433/185380328-32062bad-6721-49e5-a3d1-103b550812c1.gif)
 
 
-
-               GIF-4: giphy for tail -c +n file_name command.
+          GIF-4: giphy for tail -c +n file_name command.
 
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_bytes_positive.csh
+
 
 ## tail -q file_name1 file_name2 (no precedes)
 
@@ -118,12 +115,12 @@ In the below Fig-6 you can see that by using tail -q command it does not print f
 ![tail_quite_no_preced (1)](https://user-images.githubusercontent.com/110398433/185195504-4d3091c3-6db5-448b-8bed-702b9318606b.png)
 
 
-               ### Fig-6: Usage of tail -q file_name1 file_name2 command.
+          Fig-6: Usage of tail -q file_name1 file_name2 command.
 
 ![tail_quite_gif](https://user-images.githubusercontent.com/110398433/185380379-4ea79af8-6a9e-49bb-9891-69088ee45c01.gif)
 
 
-               GIF-5: giphy for tail -q file_name1 file_name2 command.
+          GIF-5: giphy for tail -q file_name1 file_name2 command.
 
 gitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_no_preceding.csh
 
@@ -137,12 +134,12 @@ In the below Fig-7 you can see that by using this command it does print the file
 ![tail_quite_preced_modified (1)](https://user-images.githubusercontent.com/110398433/185153414-44ed5ede-4228-47bc-b125-766d93280efd.png)
 
 
-               ### Fig-7: Usage of tail file_name1 file_name2 command.
+          Fig-7: Usage of tail file_name1 file_name2 command.
 
 ![tail_preceding_gif](https://user-images.githubusercontent.com/110398433/185380429-785b0715-1caa-4876-bdf4-8c8c862d3323.gif)
 
 
-               GIF-6: giphy for tail file_name1 file_name2 command.
+          GIF-6: giphy for tail file_name1 file_name2 command.
 
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_preceding.csh
 
@@ -155,14 +152,14 @@ In the below Fig-8 you can see that by using this command you can first display 
 ![verbose (1)](https://user-images.githubusercontent.com/110398433/185202410-ff25df4d-b70c-402f-b6e7-8b8cfb594e12.png)
 
 
-              ### Fig-8: Usage of tail -v file_name command.
+          Fig-8: Usage of tail -v file_name command.
 
 
 ![tail_verbose_gif](https://user-images.githubusercontent.com/110398433/185380536-33a8eeea-62fa-4d09-854d-a6be2637ec55.gif)
 
 
 
-               GIF-7: giphy for tail -v file_name command.
+          GIF-7: giphy for tail -v file_name command.
 
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_verbose.csh
 
@@ -175,7 +172,7 @@ In the below Fig-9 you can see that by using this command we can see the tail ve
 
 ![version (1)](https://user-images.githubusercontent.com/110398433/185202258-948eb6d4-e0df-401f-b013-4d07f7bedeca.png)
 
-                 ### Fig-9: Usage of tail --version command.
+          Fig-9: Usage of tail --version command.
 
 
 
@@ -187,7 +184,7 @@ In the below Fig-10 you can see that by using this command we can see all possib
 
 ![tail_help](https://user-images.githubusercontent.com/110398433/185197457-1fcd6185-51da-4e31-b6ce-2e9485c52711.png)
 
-                ### Fig-10: Usage of tail --help command.
+          Fig-10: Usage of tail --help command.
 
 
 ## Pipe in tail
@@ -201,12 +198,12 @@ In the below fig-11 you can see that first head -7 command is used so that it ta
 
 
  
-               ### Fig-11: Application usage using Head and pipe concept
+          Fig-11: Application usage using Head and pipe concept
 
 ![tail_application_gif](https://user-images.githubusercontent.com/110398433/185380831-47c0b169-f505-4c01-aec6-dde8d218cad8.gif)
 
 
-               GIF-10: giphy for tail application.
+          GIF-10: giphy for tail application.
 
 GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_application.csh
 
@@ -219,7 +216,7 @@ Please check the syntax before pressing enter button. If the syntax is wrong it 
 
 ![tail_error](https://user-images.githubusercontent.com/110398433/185198019-79a50175-1b1d-41f5-893e-fbd89206dfe4.png)
 
-               ### Fig-12: Syntax error of tail command.
+          Fig-12: Syntax error of tail command.
 
 ## Solution
 Please look out for spellings and spaces between the words.
@@ -227,7 +224,7 @@ Please look out for spellings and spaces between the words.
 ![tail_error_gif](https://user-images.githubusercontent.com/110398433/185381472-60ba0a85-5f78-48f6-b387-80f6ee42248e.gif)
 
 
-               GIF-11: giphy for solution for syntax error of tail command.
+          GIF-11: giphy for solution for syntax error of tail command.
 
 
 
