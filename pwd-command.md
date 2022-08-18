@@ -1,4 +1,13 @@
-pwd stands for Print Working Directory. It prints the path of the working directory, starting from the root. $PWD is an [environment variable] which stores the path of the current directory.
+pwd stands for Present Working Directory. It prints the path of the working directory, starting from the root. $PWD is an [environment variable] which stores the path of the current directory.The pwd command writes to standard output the full path name of your current directory (from the root directory). All directories are separated by a / (slash). The root directory is represented by the first /, and the last directory named is your current directory.
+
+## Cheat Sheet for pwd command 
+S.No | pwd commands | Description|
+:------|:------------|:-----------|
+1.|[pwd](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd)| Give the present working path|
+2.|[pwd -P](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd--p)|Print the actual path|
+3.|[pwd -L](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd--l) |Print the symbolic path|
+
+## pwd 
 
 The below figure shows the path of working directory starting from the root .
 
@@ -11,6 +20,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 
 ![pwd_pre](https://user-images.githubusercontent.com/106074838/185098477-9e34055c-5764-4b28-9b10-1f8780c85168.gif)  
+
+**Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/pwd_commands/present_dir.csh
 There are two main flags in pwd command .  
 
   
@@ -21,13 +32,6 @@ pwd -P: Prints the actual path.
 
 ***
 
-
-## Cheat Sheet for pwd command 
-S.No | pwd commands | Description|
-:------|:------------|:-----------|
-1.|[pwd](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd)| Give the present working path|
-2.|[pwd -P](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd--p)|Print the actual path|
-3.|[pwd -L](https://github.com/muneeb-mbytes/linux_course/wiki/pwd-command/_edit#pwd--l) |Print the symbolic path|
 
 
 For more details regarding symbolic links , refer to [symbolic link](https://github.com/muneeb-mbytes/linux_course/wiki/symbolic-_links/_edit#symbolic-links) page.
@@ -40,7 +44,7 @@ For more details regarding symbolic links , refer to [symbolic link](https://git
 --L is the shorthand for the logic option .
 The -L option instructs pwd to print the working directory path, including any symbolic links. We used a symbolic link to navigate to a directory and ran pwd -L.
 
-**Syntax** : pwd --L
+**Syntax** : pwd -L
 
 
 
@@ -51,9 +55,9 @@ The -L option instructs pwd to print the working directory path, including any s
 Here, the --P is the shorthand for the path.
 Prints the path to the current directory. All the components are directory names, and symbolic links are resolved.
 
-**Syntax** : pwd --P
+**Syntax** : pwd -P
 
- **lab add**  
+  
 
 The below figure shows pwd -L command to check the logical path of the link and pwd -P command to check the physical path of the link.
 
@@ -67,7 +71,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![pwd_-L ](https://user-images.githubusercontent.com/106074838/185111054-117db35f-07b0-42ca-9d3d-5d884637dfc5.gif)  
 
-
+ **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/pwd_commands/pwd_options.csh
 ***********
 
 
@@ -75,8 +79,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 Check which pwd version is installed by running it . 
 
 **Syntax** : pwd --version
- 
-**lab add**
+
 
 
 ***
@@ -88,7 +91,6 @@ Use the --help option to see the pwd command help file and the available options
 **Syntax** : pwd --help
 
 
-**lab add**
 
 
 ***
