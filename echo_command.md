@@ -9,7 +9,16 @@ The below figure shows echo command and its options.
 ![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png) 
 
   
-                                          Figure 1: Echo command and its variations   
+                                          Figure 1: Echo command and its variations
+
+## echo command cheat sheet
+
+Sr No. | **ls commands with different options**         | **description**                                                                   | 
+|:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
+1|[ls](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls) | Display contents of working directory   |       
+2|[ls *](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-1)        | Display directories with sub-directories| 
+3|[ls -a](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--a) | Display hidden files/directories inside working directory|
+4|[ls -l](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--l)   | List the contains of directories in table format|       
  
 
 The below figure shows that output of echo command and its actual output. 
