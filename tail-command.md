@@ -5,7 +5,7 @@
 
 
 
-               **Fig-1:** These are the variations in "tail" command
+          Fig-1: These are the variations in "tail" command
 
 
 ## **Cheat Sheet:**
