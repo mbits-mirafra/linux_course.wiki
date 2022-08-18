@@ -89,7 +89,9 @@ This command is use to display the file name in which the string or pattern matc
 
 This command only display the matched string or pattern  in file . It gives output  , the only matched string or pattern .
 
-**Syntax** : grep -o "<string>" <file_name>
+**Syntax** : grep -o "<string>" <file_name>  
+![grep -o](https://user-images.githubusercontent.com/106074838/185342978-06bfc764-3407-42ab-9c35-76846807004c.gif)  
+
 
 **Lab**
 
