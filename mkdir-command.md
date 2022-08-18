@@ -37,7 +37,7 @@ You can go into your home directory anytime using the following command −
 
 
 
- ## **mkdir variations**-   
+ ## **mkdir variations**:   
  MKDIR commands are the basic commands to create the directory.
 Syntax - mkdir [option] directory_name
 **"mkdir"** stands for make directory.
