@@ -94,7 +94,7 @@ In the below Fig-5 you can see that initially all the contents are displayed and
 
 This command is used if more than 1 file is given. Because of this command, data from each file is not precedes by its file name.
 
-In the below Fig-6 you can see that by using tail -q command it does not print file names even though it displays as together two different file contents. It continues to print the file2 after the contents of file one (by default last 10).
+In the below Fig-6 you can see that by using tail -q command it does not print file names but it displays as together two different file contents. File.txt consists of state names and file1.txt consists its's capitals. It continues to print the file2 after the contents of file1 (by default last 10).
 
 
 ![tail_quite_no_preced (1)](https://user-images.githubusercontent.com/110398433/185195504-4d3091c3-6db5-448b-8bed-702b9318606b.png)
