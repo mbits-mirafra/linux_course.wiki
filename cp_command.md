@@ -1,4 +1,10 @@
-# cp_command  
+# cp_command and it's variations
+
+The below figure represents the cp command variations.
+
+![cp command variations](https://user-images.githubusercontent.com/110448056/185395944-461676e3-fa9d-4ca1-b631-a7a9747c095b.png)
+                           
+                                       Figure.1.Representation of cp command variation
 
 ## ****copy command cheat sheet****
 
