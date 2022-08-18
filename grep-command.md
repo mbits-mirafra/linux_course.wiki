@@ -91,7 +91,7 @@ The below figure display the file in which string is matches.
 
 ![grep -l drawio](https://user-images.githubusercontent.com/110447788/185366124-01909f78-3b87-46fa-a9db-735b0947bdf7.png)
 
-                      Figure.7. Usage of grep -l command
+                      Figure.5. Usage of grep -l command
 
 **Lab and snap** : 
 
@@ -109,7 +109,7 @@ The below figure shows the matched string or pattern in a file.
 
 ![Untitled Diagram-Page-18 drawio](https://user-images.githubusercontent.com/110447788/185355104-c0b8b4d3-8c82-4242-a702-e286e5fc420f.png)
 
-                       Figure.5. Usage of grep -o command
+                       Figure.6. Usage of grep -o command
  
 ![grep -o](https://user-images.githubusercontent.com/106074838/185342978-06bfc764-3407-42ab-9c35-76846807004c.gif)  
 
@@ -129,7 +129,7 @@ The below figure shows the line number of file with the line matched string.
 
 ![grep 1 4 drawio](https://user-images.githubusercontent.com/110447788/185357651-ae3cf09e-2177-47b1-8555-dab662ba0be4.png)
 
-                          Figure.6. Usage of grep -n command
+                          Figure.7. Usage of grep -n command
 
 ![grep -n](https://user-images.githubusercontent.com/106074838/185332499-781276df-580a-42ee-b46e-9d848c3af15f.gif)  
 
@@ -191,7 +191,7 @@ The below figure shows it will search recursively through the directory with com
 
 ![grep -r9 drawio](https://user-images.githubusercontent.com/110447788/185366721-096f6ec4-4a3f-4930-83ca-05540a30d300.png)
 
-                       Figure.2. Usage of grep -r command
+                       Figure.9. Usage of grep -r command
 
 **Lab Add**
 
@@ -208,7 +208,7 @@ The below figure display how to search for different pattern in more than one fi
 
 ![grep -e0 drawio](https://user-images.githubusercontent.com/110447788/185368129-7f98faa3-f515-4d73-9fd2-353b4a0f6a8b.png)
 
-                       Figure.2. Usage of grep -e command
+                       Figure.10. Usage of grep -e command
 
 **lab add**
 
