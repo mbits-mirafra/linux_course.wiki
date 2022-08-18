@@ -50,7 +50,7 @@ There are different options of grep command and these are -
 ## grep -i 
 
 The -i flag is shorthand for --ignore-case.
-This command is use for case sensitive search . The -i option enables to search for a string case insensitively in the given file. 
+This command is use for case insensitive search . The -i option enables to search for a string case insensitively in the given file. 
 
 **Syntax** : grep -i string File_name 
  
