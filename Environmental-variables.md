@@ -11,8 +11,8 @@ or subshells.
 
 **Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-1|[printenv](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name) | Get into the particular directory.
-2|[setenv](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-) | Go back to previous directory.
+1|[printenv](https://github.com/muneeb-mbytes/linux_course/wiki/Environmental-variables#printenv-command) | Used to displays all pre-defined and user created environmental variables.
+2|[setenv](https://github.com/muneeb-mbytes/linux_course/wiki/Environmental-variables#setenv-command) | Used to set a value or command to a variable.
 
 ## printenv command
 
