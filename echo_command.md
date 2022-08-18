@@ -24,7 +24,7 @@ Sr No. | **echo commands with different options**         | **description**     
 
 The below figure shows that output of echo command and its actual output. 
 
-![echo outline](https://user-images.githubusercontent.com/110484152/185201623-6a5d785a-5a47-405e-8a01-9f1140e0f46f.png)
+![echo pic](https://user-images.githubusercontent.com/110484152/185396650-e5fa2059-bd38-437b-9f13-290cd816a993.png)
 
                                            Figure 2: Echo command actual output  
  
