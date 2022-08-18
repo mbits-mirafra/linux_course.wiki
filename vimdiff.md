@@ -20,7 +20,11 @@ In Figure we comparing the two files using Vimdiff command.
         
 ![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/106074838/185373711-9d62a697-9e80-4419-8ae0-309081bf874c.png)  
 
-1.$diffsplit file_name
+There are 2 types of split window  
+1. Horizonal split window  
+2. Verifical split window   
+
+1.$ diffsplit file_name
                                                                               
 #This command is use to compare the file by split the screen (horizontally).  
 #syntax : diffsplit filename  
@@ -32,7 +36,7 @@ Getting the comparing of two files via split the screen horizontal .
 
    
 
-2. $vert diffsplit filename 
+2.$ vimdiff filename filename 
 
 #This command is use compare the two file via split the screen vertically .  
 #syntax : :vimdiff <filename>   
