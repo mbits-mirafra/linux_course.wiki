@@ -15,11 +15,11 @@ The below figure shows echo command and its options.
 
 Sr No. | **echo commands with different options**         | **description**                                                                   | 
 |:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
-1|    | Display contents of working directory   |       
-2|[ls *](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls-1)        | Display directories with sub-directories| 
-3|[ls -a](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--a) | Display hidden files/directories inside working directory|
-4|[ls -l](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--l)   | List the contains of directories in table format|   
-5|[ls -la](https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands#ls--la)        | List the contains of directories including hidden file |      
+1|[echo -e  \v]   | Display string with vertical tab spaces |       
+2|[echo -e  \t]   | Display string with horizontal tab spaces| 
+3|[echo -e   >>  cat] |Using >> command to hold string and write to a file using cat command|
+4|[echo $[env _name]] |Printing the value of a variable|   
+5|[echo "[string]([command])] | Displaying command outputs with string |      
  
 
 The below figure shows that output of echo command and its actual output. 
