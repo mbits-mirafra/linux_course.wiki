@@ -8,7 +8,7 @@
                **Fig-1:** These are the variations in "tail" command
 
 
-## **Cheat Sheet for all variations of "tail" commands:**
+## **Cheat Sheet:**
 
 **Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
@@ -27,7 +27,7 @@
 
 
 
-## Different Variations of Tail Command:
+##Variations of Tail Command:
 
 ## tail file_name
 
