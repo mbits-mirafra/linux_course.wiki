@@ -1,4 +1,8 @@
-                
+# **rm command**
+
+
+rm stands for remove here. rm command is used to remove objects such as files, directories, symbolic links and so on from the file system like UNIX. 
+         
 The below figure represents the remove command variation.
 
 ![Untitled Diagram drawio (18)](https://user-images.githubusercontent.com/110447788/185300186-a2a3428b-6eaf-4d92-91ab-15a7a722c8a7.png)
