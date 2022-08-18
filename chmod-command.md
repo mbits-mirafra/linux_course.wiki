@@ -28,7 +28,7 @@ Command to check the file permission -
 _ls -l filename.txt _
 
 
-**Permission number **-
+**Permission number**-
 
  File permission can be represented either in numeric form or in symbolic form .
 
