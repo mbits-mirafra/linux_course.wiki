@@ -32,6 +32,8 @@ In the below figure Fig-2, you can see that we are finding a file 'state'. It di
 
           GIF-1: giphy for find command
 
+GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/find_commands/find.csh
+
 ## find -iname file
 
 This command is used to find the file irrespective of it's case sensitive. 
@@ -46,6 +48,7 @@ In the below figure Fig-3 you can see that the file 'STATE' is upper case but by
 
           GIF-2: giphy for find_case command
 
+GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/find_commands/find_casein.csh
 
 ## find -name "*.txt"
 
@@ -61,8 +64,10 @@ In the below figure Fig-4 you can see that if there are more files with same ext
 
           GIF-3: giphy for find_extension command
 
+GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/find_commands/find_extension.csh
 
 ## find -empty
+
 This command is used to find all the empty files and directories.
 
 In the below figure Fig-5 you can see that the files and directories those are empty will be found and displayed along with it's path where it is located   on your system.
@@ -74,6 +79,8 @@ In the below figure Fig-5 you can see that the files and directories those are e
 ![gif-find empty](https://user-images.githubusercontent.com/110509375/185310998-3cfa142e-1c71-44b7-aa19-9a1fb887f615.gif)
 
           GIF-4: giphy for find_empty command
+
+GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/find_commands/find_empty.csh
 
 ## find -name "file" -exec rm -rf {} \;
 
@@ -87,8 +94,9 @@ In the figure Fig-6 you can seen that before using the command we have file2.txt
 
 ![Untitled design (3)](https://user-images.githubusercontent.com/110509375/185393806-a69b14b7-3d3c-4363-ba05-56a30a71bafd.gif)
 
-
           GIF-5: giphy for find_delete command
+
+GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/find_commands/find_delete.csh
 
 ## find -mtime no_of_days
 
@@ -102,5 +110,6 @@ In the below figure Fig-7 you can see that by using the command 'find -mtime -5'
 
 ![Untitled design](https://user-images.githubusercontent.com/110447489/185394338-fabd5151-97bf-4d50-a29b-97db2d105229.gif)
 
-
             GIF-6: giphy for find_modified command
+
+GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/find_commands/find_modified.csh
