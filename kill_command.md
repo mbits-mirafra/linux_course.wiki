@@ -20,7 +20,10 @@ If the prompt is returned with no information no jobs are present.
 
 After getting the status through jobs command , you can see the process id of the running process.
 
-After that use the kill command to kill the running process. Use the below syntax -
+After that use the kill command to kill the running process.
+
+![kill](https://user-images.githubusercontent.com/106074838/185370870-683f5977-66e8-4999-9d98-23972b3868b4.gif)  
+
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_jobs.csh 
 
@@ -37,7 +40,9 @@ _kill -9 is a useful command when you need to shut down an unresponsive service.
 Steps are as follows-
 1.ps command is used to list the currently running processes and their PIDs along with some other information depends on different options. 
 
-2.After getting the process ID .Use the 'kill -9' command to kill the particular process .
+2.After getting the process ID .Use the 'kill -9' command to kill the particular process .  
+
+![ps](https://user-images.githubusercontent.com/106074838/185368481-40ecee4f-1958-46c2-ab7e-eb3767e69254.gif)  
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_ps.csh
 
