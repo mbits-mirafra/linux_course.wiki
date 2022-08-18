@@ -13,8 +13,21 @@ Grep is a commonly used command in Linux (or Unix) to search through 1 or more f
 The grep filter searches a file for a particular pattern of characters, and displays all lines that contain that pattern. The pattern that is searched in the file is referred to as the regular expression.
 
 **Syntax**:   grep [options] pattern [files]
+S.no |grep commads|Description|
+:-----|:-------------|:--------|
+1.|[grep](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep-command-with-no-argument--)|searches for a string in one file|
+2.|[grep -i](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep--i)|searches for string with case-insensitive|
+3.|[grep -c](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep--c)|Gives the count of string in that file|
+4.|[grep -l](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep--l)|Gives list of files names only|
+5.|[grep -o](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep--o)|print only matched part of string|
+6.|[grep -n](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep--n)|prints string along with line number|
+7.|[grep -v](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep--v)|prints the lines except the string is present|
+8.|[grep -r](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep--r)|checks the string in entire directory|
+9.|[grep -e](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command#grep--e)|searches for multiple strings in one file|
+
 ## grep command with no argument - 
 This command is use to find the string or a particular pattern in one file.
+
 
 **Syntax** : grep string file_name
 
