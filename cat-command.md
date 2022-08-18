@@ -2,6 +2,16 @@
 
 cat short for ‘concatenate’, is a very useful command.  Using the cat command, you can create a file, view file content, concatenate files, and file output redirection.
 
+## ****cat command cheat sheet****
+
+Sr No. | **cat command with different options**         | **description**                                                                   | 
+|:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
+1|[cat filename](https://github.com/muneeb-mbytes/linux_course/wiki/cat-command#cat-filenametxt) | Displays the file contents   |       
+2|[cat -n filename](https://github.com/muneeb-mbytes/linux_course/wiki/cat-command#cat--n-filename)        |Display contents of a file with line numbers | 
+
+              Tabular column.1. cat command cheat sheet
+
+
 ## ****cat filename.txt****
 
 cat filename.txt command displays the file contents. The most basic and common usage of the cat command is to read the contents of files.Instead of displaying the output on the terminal, you can redirect it to a file.  
