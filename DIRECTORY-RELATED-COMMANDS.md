@@ -1,6 +1,11 @@
 ## 
-# DIRECTORY RELATED COMMANDS 
-![mkdir commands drawio](https://user-images.githubusercontent.com/110447788/184322165-f633b0f0-3136-40af-9678-b9e0ec93a7d3.png)
+# DIRECTORY RELATED COMMANDS
+
+The below figure represents the mkdir command variation.
+ 
+![Untitled Diagram-Page-9 drawio](https://user-images.githubusercontent.com/110447788/185283984-5c46de05-941c-4899-a100-85c49f7a558b.png)
+
+                          Figure Representation of mkdir command variation
 
 
 
