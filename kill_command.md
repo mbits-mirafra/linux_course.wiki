@@ -1,0 +1,53 @@
+**Kill Command**
+
+kill command in Linux (located in /bin/kill), is a built-in command which is used to terminate processes manually.
+
+kill command sends a signal to a process which terminates the process. If the user doesn’t specify any signal which is to be sent along with kill command then default TERM signal is sent that terminates the process.
+
+***
+## kill %
+
+**Syntax** : kill %[ID]
+
+**Jobs**
+
+Jobs command is used to list the jobs that you are running in the background and in the foreground.
+
+If the prompt is returned with no information no jobs are present. 
+
+**Syntax **: jobs  [JOB]  (To display the status of jobs in the current shell)
+
+After getting the status through jobs command , you can see the process id of the running process.
+
+After that use the kill command to kill the running process. Use the below syntax -
+
+**lab add** 
+
+
+***
+## kill -9
+
+Firstly, need to understand about ps command , refer to the page - 
+
+_kill -9 is a useful command when you need to shut down an unresponsive service. Run it similarly as a regular kill command:_
+
+**Syntax** : kill -9 [process ID]
+
+Steps are as follows-
+1.ps command is used to list the currently running processes and their PIDs along with some other information depends on different options. 
+
+2.After getting the process ID .Use the 'kill -9' command to kill the particular process .
+
+**lab added**
+
+
+
+
+
+
+
+
+
+            
+
+
