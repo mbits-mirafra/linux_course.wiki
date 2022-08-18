@@ -16,14 +16,16 @@ Here the alias command to create a temporary alias that lasts until the end of t
 
 The below figure shows the output of alias DK "Dilip Krishnappa".
 
-![aliasnewphoto](https://user-images.githubusercontent.com/110412474/185180108-09fc3c3f-7930-4e48-8dce-7c0f33d137f8.jpg)
+![ls-laalias](https://user-images.githubusercontent.com/110412474/185379378-6faf8a43-5ee0-426c-b8d6-b01bb48bda96.JPG)
+
 
                                   Figure.1. Output of alias command
 
 
 The below GIF shows the whole process from sourcing scripting file to till the output.  
 
-![newalias](https://user-images.githubusercontent.com/110412474/185180290-0780888b-ed30-4534-aea0-5c73535a3403.gif)
+![ls-laalias](https://user-images.githubusercontent.com/110412474/185379491-90344fda-f77f-4bb7-9db2-68cc3cc67b97.gif)
+
 
 
                                         GIF.1. alias output GIF  
@@ -48,18 +50,20 @@ Here unalias command removes the created alias.
 
 The below figure displays the Output of unalias command, where the created alias DK "Dilip Krishnappa" will be removed. The removal of alias can be verified by using which DK command and it will display command not found.
 
-![nowunaliasedited](https://user-images.githubusercontent.com/110412474/185183093-925298a8-c3c6-4923-aa32-4b622c9adaa5.jpg)
+![unaliasls-la](https://user-images.githubusercontent.com/110412474/185379616-fd21b181-bf12-4f23-b608-3cc6a7bea9ee.JPG)
+
 
                                        Figure.2. Output of unalias command
 
 The below GIF shows the whole process of sourcing the scripting file till the output, here initially alias is created for Dilip Krishnappa as DK and the creation of alias is checked by giving which DK and to remove alias, the command - unalias DK, is used. Then to verify the removal of alias, again we can use which DK.
 
-![newunalias1](https://user-images.githubusercontent.com/110412474/185180735-1eeb9acf-c0e5-4ad3-b4f5-0280b43771ae.gif)
+![ls-launalias](https://user-images.githubusercontent.com/110412474/185379709-65749c0f-b86a-4d07-9661-9d9f5eec6b65.gif)
 
                                               GIF.2. unalias gif output
 
 
-****Link to GitHub lab****:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/alias_command/unalias.csh
+
+
 
 
 ---
