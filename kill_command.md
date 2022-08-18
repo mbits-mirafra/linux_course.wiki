@@ -29,7 +29,7 @@ Below image show the kill % command working .
 
 ![kill](https://user-images.githubusercontent.com/106074838/185370870-683f5977-66e8-4999-9d98-23972b3868b4.gif)  
 
-
+                                               GIF.1. kill % output GIF 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_jobs.csh 
 
 
@@ -55,6 +55,7 @@ Below image show the working of kill -9 command .
 
 ![ps](https://user-images.githubusercontent.com/106074838/185368481-40ecee4f-1958-46c2-ab7e-eb3767e69254.gif)  
 
+                                               GIF.2. kill -9 output GIF 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_ps.csh
 
 
