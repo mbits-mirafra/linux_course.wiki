@@ -12,16 +12,16 @@
 
 **Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-1|[tail file_name](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/tail-file_name) | Prints last n lines of a file (default 10 lines).|
-2|[tail -n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/tail--n-file_name) | Prints last n lines of a file.|
-3|[tail -c -n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--c--n-file_name) | Prints only n bytes from last, of a file.|
-4|[tail -c +n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--c-n-file_name) | Prints only n bytes from the top, of a file.|
-5|[tail -q](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--q-file_name1-file_name2-no-precedes) | Prints the data without the precedes of file_name.|
-6|[tail file1 file2](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail-file_name1-file_name2-precedes) | Prints the data with the precedes of file_names.|
-7|[tail -v](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail--v-file_name) | Prints the data with including the file_name.|
-8|[tail --version](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail---version) | Gives the version of tail running on system.|
-9|[tail --help](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#tail---help) | Gives all possible variations available in tail.|
-10|[Pipe in tail](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands/_edit#pipe-in-tail) | Application using tail.|
+1|[tail file_name](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail-file_name) | Prints last n lines of a file (default 10 lines).|
+2|[tail -n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail--n-file_name) | Prints last n lines of a file.|
+3|[tail -c -n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail--c--n-file_name) | Prints only n bytes from last, of a file.|
+4|[tail -c +n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail--c-n-file_name) | Prints only n bytes from the top, of a file.|
+5|[tail -q](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail--q-file_name1-file_name2-no-precedes) | Prints the data without the precedes of file_name.|
+6|[tail file1 file2](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail-file_name1-file_name2-precedes) | Prints the data with the precedes of file_names.|
+7|[tail -v](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail--v-file_name) | Prints the data with including the file_name.|
+8|[tail --version](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail---version) | Gives the version of tail running on system.|
+9|[tail --help](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail---help) | Gives all possible variations available in tail.|
+10|[Pipe in tail](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#pipe-in-tail) | Application using tail.|
 
 
 
