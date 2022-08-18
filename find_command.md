@@ -17,22 +17,49 @@ In the below figure Fig-2, you can see that we are finding a file 'state'. It di
           ###Gif-1: giffy for find command
 ## find_case
 
+This command is used to find the file irrespective of it's case sensitive. 
+
+In the below figure Fig-3 you can see that the file 'STATE' is upper case but by using find case command even if you give lower case characters for file 'STATE' it will match and find the file where it is.
+
 ![findcase](https://user-images.githubusercontent.com/110509375/185310646-05af4b64-7ee4-4349-bd48-6daf7b4c5431.png)
 
+          ###Fig-3: Find_case command usage
+
 ![gif-findcase](https://user-images.githubusercontent.com/110509375/185310698-a256928e-ceda-4fc8-bdd4-6e4412331beb.gif)
+
+          ###Gif-2: giffy for find_case command
 
 
 ## find_extension
 
+This command is used to find multiple files of same extension.
+
+In the below figure Fig-4 you can see that if there are more files with same extension in fig it is '.txt' you can use the command so that it will show all possible files with '.txt' extension on your sysytem.
+
+
 ![find-extension](https://user-images.githubusercontent.com/110509375/185310441-82442d1b-b733-4d28-9faa-ff4a43b5e5c3.png)
+
+          ###Fig-4: Find_extension command usage
 
 ![gif-find extension](https://user-images.githubusercontent.com/110509375/185310469-41a84b04-c19c-4dd9-96dd-d3228c418ff1.gif)
 
+           ###Gif-3: giffy for find_extension command
+
+
 ## find _empty
+
+This command is used to find all the empty files and directories.
+
+In the below figure Fig-5 you can see that the files and directories those are empty will be found and displayed along with it's path where it is located on your system.
 
 ![findempty](https://user-images.githubusercontent.com/110509375/185310839-8d64de71-9b71-4e08-9761-747097e49323.png)
 
+          ###Fig-5: Find_empty command usage
+
 ![gif-find empty](https://user-images.githubusercontent.com/110509375/185310998-3cfa142e-1c71-44b7-aa19-9a1fb887f615.gif)
+
+          ###Gif-4: giffy for find_empty command
+
 
 
 
