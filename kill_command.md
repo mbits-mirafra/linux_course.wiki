@@ -23,10 +23,11 @@ After getting the status through jobs command , you can see the process id of th
 
 After that use the kill command to kill the running process. 
 
-Below image show the kill % command working . 
+The Figure.1. show the kill % command working . 
 
 ![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110443268/185373576-7d39a257-ca9c-44cf-8c3b-19a8ea38d0ab.png)
-                   **Figure.1.**  This image show the working of kill % command.
+
+                              Figure.1. This image show the working of kill % command.
 
 ![kill](https://user-images.githubusercontent.com/106074838/185370870-683f5977-66e8-4999-9d98-23972b3868b4.gif)  
 
@@ -48,15 +49,17 @@ Steps are as follows-
 
 2.After getting the process ID .Use the 'kill -9' command to kill the particular process .  
  
-Below image show the working of kill -9 command .
+The Figure.2. show the working of kill -9 command .
 
 ![Untitled Diagram drawio (12)](https://user-images.githubusercontent.com/110443268/185376052-f98178c3-dc89-4fbc-95e9-2c7b000957ce.png)
-         **Figure.2.** Kill -9 command .
+
+                                    Figure.2. Kill -9 command .
 
 
 ![ps](https://user-images.githubusercontent.com/106074838/185368481-40ecee4f-1958-46c2-ab7e-eb3767e69254.gif)  
 
                                                GIF.2. kill -9 output GIF 
+
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/kill_commands/kill_ps.csh
 
 
