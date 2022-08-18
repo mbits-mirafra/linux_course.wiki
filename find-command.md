@@ -61,6 +61,10 @@ In the below figure Fig-5 you can see that the files and directories those are e
 
           ###Gif-4: giffy for find_empty command
 
+## find_delete
+![Untitled Diagram drawio (12)](https://user-images.githubusercontent.com/110509375/185384984-982a712f-bf3b-43c0-8e12-22bfe0f6160c.png)
+
+
 
 
 
