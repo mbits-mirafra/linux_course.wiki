@@ -137,7 +137,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
  This command is used to create a directory DirM with [rwx permissions]
 The mkdir command by default gives rwx permissions for the current user only.
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
-To get the more information about permission modes ,refer to [chmod commands]
+To get the more information about permission modes ,refer to [chmod commands](https://github.com/muneeb-mbytes/linux_course/wiki/chmod-commands/_edit#purpose-of-chmod-command).
 
 The below figure shows directory is created with read, write and execute permission .
 
