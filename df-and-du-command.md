@@ -24,6 +24,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
                                               GIF.1. df output GIF
 
+****Link to GitHub lab****: https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/df_and_du_command/df.csh
+
 ---
 
 ## df -h
@@ -41,6 +43,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 ![df-h](https://user-images.githubusercontent.com/110448382/185116664-36b1fda6-9bc7-4635-a427-fb6c5e3ccc26.gif)
 
                                      GIF.2. df -h output GIF
+
+****Link to GitHub lab****: https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/df_and_du_command/df-h.csh
 
 ---
 
@@ -64,6 +68,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
                                         GIF.3. du output GIF
 
+****Link to GitHub lab****: https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/df_and_du_command/du.csh
+
 ---
 
 ## du -h
@@ -81,6 +87,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 ![du-h](https://user-images.githubusercontent.com/110448382/185116781-5da36761-2f2a-431e-857d-2f57cda50228.gif)
 
                                         GIF.4. du -h output GIF
+
+****Link to GitHub lab****: https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/df_and_du_command/du-h.csh
 
 ---
 
