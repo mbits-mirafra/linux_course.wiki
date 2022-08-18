@@ -96,4 +96,6 @@ Use the --help option to see the pwd command help file and the available options
 
 
 ***
+
+**To learn cd command**:https://github.com/muneeb-mbytes/linux_course/wiki/cd-commands
 ### 
