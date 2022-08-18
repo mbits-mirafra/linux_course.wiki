@@ -62,9 +62,18 @@ In the below figure Fig-5 you can see that the files and directories those are e
           ###Gif-4: giffy for find_empty command
 
 ## find_delete
+
+This command will first find the file and then delete it automatically.
+
+In the figure Fig-6 you can seen that before using the command we have file2.txt but after using the command it will find for the file and then delete it automatically.
+
 ![Untitled Diagram drawio (12)](https://user-images.githubusercontent.com/110509375/185384984-982a712f-bf3b-43c0-8e12-22bfe0f6160c.png)
 
+          ###Fig-6: Find_delete command usage
+
 ![Untitled design (2)](https://user-images.githubusercontent.com/110509375/185386557-0389715c-ac80-43de-9780-7fbbdf93d0cc.gif)  
+
+          ###Gif-5: giffy for find_delete command
 
 # **find_modified**
 
