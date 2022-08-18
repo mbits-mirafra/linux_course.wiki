@@ -1,5 +1,9 @@
                 
-![remove_commands (1)](https://user-images.githubusercontent.com/110412468/183836706-ebb73c46-1f4b-4a13-9bc0-4ef42d407e09.jpg)  
+The below figure represents the remove command variation.
+
+![Untitled Diagram drawio (18)](https://user-images.githubusercontent.com/110447788/185300186-a2a3428b-6eaf-4d92-91ab-15a7a722c8a7.png)
+  
+                                Figure1.1 Representation of rm command variation
 
 ***
 ## Cheat Sheet for remove command
@@ -20,7 +24,7 @@ The below figure shows removing a directory or a file .
 
 ![Untitled Diagram-Page-3 drawio](https://user-images.githubusercontent.com/110447788/185224359-42e2c486-f760-4081-ab09-cf16d9ecbb7f.png)
 
-                          Figure.1. Usage of rmdir command .
+                          Figure.2. Usage of rmdir command .
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
@@ -41,7 +45,7 @@ The below figure shows how to remove multiple directories .
 
 ![rm2drawio](https://user-images.githubusercontent.com/110447788/185225536-b7f96dfc-ecbc-41ee-85db-f14e05323dea.png)
 
-                         Figure.2. Usage of rm -rf command 
+                         Figure.3. Usage of rm -rf command 
 
 The below GIF shows the whole process from sourcing scripting file till the output.
 
