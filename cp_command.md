@@ -1,5 +1,16 @@
 # cp_command  
 
+## ****copy command cheat sheet****
+
+Sr No. | **copy command with different options**         | **description**                                                                   | 
+|:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
+1|[cp [source file] [destination file]](https://github.com/muneeb-mbytes/linux_course/wiki/cp_command#cp) | Copy the source file contents to destination file  |       
+2|[cp -r [source file] [destination file]](https://github.com/muneeb-mbytes/linux_course/wiki/cp_command#cp--r)| Copies all files of the source files to the destination files | 
+3|[cp --help](https://github.com/muneeb-mbytes/linux_course/wiki/cp_command#cp---help)|List all copy command options |
+
+                   Tabular column.1. copy command cheat sheet
+
+
  
 ## **cp**  
 
