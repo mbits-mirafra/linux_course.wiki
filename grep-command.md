@@ -16,7 +16,7 @@ The grep filter searches a file for a particular pattern of characters, and disp
 ## grep command with no argument - 
 This command is use to find the string or a particular pattern in one file.
 
-**Syntax** : grep <string> <file_name>
+**Syntax** : grep string file_name
 
 
 The below figure shows how to find strings in one or more than files.
@@ -39,7 +39,7 @@ There are different options of grep command and these are -
 The -i flag is shorthand for --ignore-case.
 This command is use for case sensitive search . The -i option enables to search for a string case insensitively in the given file. 
 
-**Syntax** : grep -i "<string>" <File_name> 
+**Syntax** : grep -i string File_name 
  
 The figure below shows how to use grep -i command for case sensitive search. 
 
@@ -58,7 +58,7 @@ The figure below shows how to use grep -i command for case sensitive search.
 ## grep -c 
 This command is use  to displaying the count of number of matches of the given string or pattern .
 
-**Syntax** : grep -c "<string>" <file_name>  
+**Syntax** : grep -c string <file_name>  
 
 The below figure displaying the count of number of matches .
 
@@ -77,11 +77,11 @@ The below figure displaying the count of number of matches .
 ## grep -l
 This command is use to display the file name in which the string or pattern matches . It just display the file name .
 
-**Syntax** : grep -l <string>*
+**Syntax** : grep -l string *
 
                  OR 
 
-            grep -l "<string>" <file_name> <file_name> <file_name> <file_name>  (list all the file name in which we want to check the string )
+            grep -l string file_name file_name file_name file_name  (list all the file name in which we want to check the string )
 
 The below figure display the file in which string is matches.
 
@@ -99,7 +99,7 @@ The below figure display the file in which string is matches.
 
 This command only display the matched string or pattern  in file . It gives output  , the only matched string or pattern .
 
-**Syntax** : grep -o "<string>" <file_name> 
+**Syntax** : grep -o string file_name 
 
 The below figure shows the matched string or pattern in a file. 
 
@@ -120,7 +120,7 @@ The below figure shows the matched string or pattern in a file.
 ## grep -n 
 This command is use to show the line number of file with the line matched string or pattern.
 
-**Syntax** : grep -n "<string>" <file_name>  
+**Syntax** : grep -n string file_name  
 
 The below figure shows the line number of file with the line matched string.
 
@@ -142,7 +142,7 @@ The below figure shows the line number of file with the line matched string.
 
 This command is use to display the lines that are not matched with the specified search string/pattern in the file . This command use the -v flag along with grep to invert the search. The -v flag is shorthand for --invert-match. This means the search will return all non-matching lines in a file the pattern you are searching for.
 
-**Syntax** : grep -v "<string>" <file_name>  
+**Syntax** : grep -v string file_name  
 ![grep -v](https://user-images.githubusercontent.com/106074838/185340435-8e152634-ea17-491c-aeda-46b1a7f167e4.gif)  
 
 
@@ -175,7 +175,7 @@ The below figure shows it will search recursively through the directory with com
 
 This command is use to search for different pattern/string in more than one file  in one step . grep command specifies expression with -e option .
 
-**Syntax** : grep -e "string" -e "string" -e "string" <file_name> <file_name> <file_name>
+**Syntax** : grep -e string -e string -e string file_name
 
 The below figure display how to search for different pattern in more than one file.
 
