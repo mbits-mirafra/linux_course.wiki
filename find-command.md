@@ -10,8 +10,8 @@ The find command in UNIX is a command line utility for walking a file hierarchy.
 
 **Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-1|[find file]() | Used to find the file and directory.
-2|[find case]() | Used to find the file and directory which will not bother about the text case.
+1|[find file](https://github.com/muneeb-mbytes/linux_course/wiki/find-command#find--name-file) | Used to find the file and directory.
+2|[find case](https://github.com/muneeb-mbytes/linux_course/wiki/find-command#find--iname-file) | Used to find the file and directory which will not bother about the text case.
 3|[find extension]() | Used to find the all the files and directories which has a pirticular extension.
 4|[find empty]() | Used to find the all empty files and directories.
 5|[find delete]() | Used to find and delete the pirticular file and directory.
@@ -47,7 +47,7 @@ In the below figure Fig-3 you can see that the file 'STATE' is upper case but by
           GIF-2: giphy for find_case command
 
 
-## find extension
+## find -name "*.txt"
 
 This command is used to find multiple files of same extension.
 
@@ -62,8 +62,7 @@ In the below figure Fig-4 you can see that if there are more files with same ext
           GIF-3: giphy for find_extension command
 
 
-## find empty
-
+## find -empty
 This command is used to find all the empty files and directories.
 
 In the below figure Fig-5 you can see that the files and directories those are empty will be found and displayed along with it's path where it is located   on your system.
@@ -76,7 +75,7 @@ In the below figure Fig-5 you can see that the files and directories those are e
 
           GIF-4: giphy for find_empty command
 
-## find delete
+## find -name "file" -exec rm -rf {} \;
 
 This command will first find the file and then delete it automatically.
 
@@ -91,7 +90,7 @@ In the figure Fig-6 you can seen that before using the command we have file2.txt
 
           GIF-5: giphy for find_delete command
 
-## find modified
+## find -mtime no_of_days
 
 This command is used to find files which are created on specific date and time.
 
