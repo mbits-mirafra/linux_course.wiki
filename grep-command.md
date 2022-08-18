@@ -7,16 +7,10 @@ The grep filter searches a file for a particular pattern of characters, and disp
 
 **Syntax**:   grep [options] pattern [files]
 ## grep command with no argument - 
-This command is use to find the string in one file or more than one files .
-
-
-**Syntax** : grep <string> <file_name> <file_name>
-
-1. Search string in one file .
+This command is use to find the string or a particular pattern in one file.
 
 **Syntax** : grep <string> <file_name>
 
-**lab and snap add** -
 
 The below figure shows how to find strings in one or more than files.
 
@@ -26,12 +20,7 @@ The below figure shows how to find strings in one or more than files.
 
 ![grep](https://user-images.githubusercontent.com/106074838/185327706-49166093-023e-4cf5-a8b5-a52e1d698a93.gif)  
 
-
-2.Search string in more than one file.
-
-**Syntax** : grep "<string>" <file_name> <file_name> <file_name>
-
-**lab and snap add** 
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep.csh
 ***
   
 
@@ -43,9 +32,7 @@ There are different options of grep command and these are -
 The -i flag is shorthand for --ignore-case.
 This command is use for case sensitive search . The -i option enables to search for a string case insensitively in the given file. 
 
-**Syntax** : grep -i "<string>" <File_name>
-
-**Lab and snap add** 
+**Syntax** : grep -i "<string>" <File_name> 
  
 The figure below shows how to use grep -i command for case sensitive search. 
 
@@ -54,6 +41,8 @@ The figure below shows how to use grep -i command for case sensitive search.
                         Figure.3. Usage of grep -i command
 
 ![grep -i1](https://user-images.githubusercontent.com/106074838/185328579-135fdc41-ff6b-428b-b94e-1ccc7f8b39bb.gif)  
+
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_i.csh
 
 
 ***
@@ -73,7 +62,7 @@ The below figure displaying the count of number of matches .
 
 ![grep_c](https://user-images.githubusercontent.com/106074838/185316126-29a41c7b-faa7-4656-a9e5-f4b6be75034a.gif)  
 
-**lab and snap** 
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_c.csh
 
 
 ***
@@ -91,9 +80,9 @@ The below figure display the file in which string is matches.
 
 ![grep -l drawio](https://user-images.githubusercontent.com/110447788/185366124-01909f78-3b87-46fa-a9db-735b0947bdf7.png)
 
-                      Figure.5. Usage of grep -l command
+                      Figure.7. Usage of grep -l command
 
-**Lab and snap** : 
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_l.csh
 
 
 ***
@@ -109,12 +98,13 @@ The below figure shows the matched string or pattern in a file.
 
 ![Untitled Diagram-Page-18 drawio](https://user-images.githubusercontent.com/110447788/185355104-c0b8b4d3-8c82-4242-a702-e286e5fc420f.png)
 
-                       Figure.6. Usage of grep -o command
+                       Figure.5. Usage of grep -o command
  
 ![grep -o](https://user-images.githubusercontent.com/106074838/185342978-06bfc764-3407-42ab-9c35-76846807004c.gif)  
 
 
-**Lab**
+
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_o.csh
 
 
 ***
@@ -129,12 +119,13 @@ The below figure shows the line number of file with the line matched string.
 
 ![grep 1 4 drawio](https://user-images.githubusercontent.com/110447788/185357651-ae3cf09e-2177-47b1-8555-dab662ba0be4.png)
 
-                          Figure.7. Usage of grep -n command
+                          Figure.6. Usage of grep -n command
 
 ![grep -n](https://user-images.githubusercontent.com/106074838/185332499-781276df-580a-42ee-b46e-9d848c3af15f.gif)  
 
 
-**lab** : 
+
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_n.csh
 
 
 ***
@@ -147,34 +138,8 @@ This command is use to display the lines that are not matched with the specified
 **Syntax** : grep -v "<string>" <file_name>  
 ![grep -v](https://user-images.githubusercontent.com/106074838/185340435-8e152634-ea17-491c-aeda-46b1a7f167e4.gif)  
 
-**lab** :  
- 
 
-
-***
-
-## grep ^
-
-This command   use to matching the lines that start with a string . The ^ regular expression pattern specifies the start of a line. This can be used in grep to match the lines which start with the given string or pattern in that particular file .
-
-**Syntax** : 
-
-
-**Lab** : 
-
-
-
-***
- 
-## grep $
-
-This command is use to matching the lines that end with a string . The $ regular expression pattern specifies the end of a line. This can be used in grep to match the lines which end with the given string or pattern. 
-
-**Syntax** : grep <string/pattern>$ <file_name>
-
-**lab**
-
-
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_v.csh
 
 ***
 ## grep -r
@@ -191,9 +156,10 @@ The below figure shows it will search recursively through the directory with com
 
 ![grep -r9 drawio](https://user-images.githubusercontent.com/110447788/185366721-096f6ec4-4a3f-4930-83ca-05540a30d300.png)
 
-                       Figure.9. Usage of grep -r command
+                       Figure.2. Usage of grep -r command
 
-**Lab Add**
+
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_r.csh
 
 
 ***
@@ -208,47 +174,20 @@ The below figure display how to search for different pattern in more than one fi
 
 ![grep -e0 drawio](https://user-images.githubusercontent.com/110447788/185368129-7f98faa3-f515-4d73-9fd2-353b4a0f6a8b.png)
 
-                       Figure.10. Usage of grep -e command
-
-**lab add**
+                       Figure.2. Usage of grep -e command
 
 
-***
-
-## grep -[option](n) 
-
-This command is use to print particular number of lines after/before the search string . This command displays the specific number of lines in a file before/after a string match along with the matched string itself. 
-
-### grep -A
--A prints the searched line and n lines after the result.
-It will display N number of lines after the string is matched in the specified file including the matched string.
-
-**Syntax** : $grep -A[Number of Lines(n)] "string" [file]  
-
-**lab add** 
+**Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_e.csh
 
 
 ***
-### grep -B 
 
- -B prints the searched line and n lines before the result.
- This command use to display N number of lines before the matched string in a specific file including the matched string .
-
-**Syntax** : grep -B[Number of lines(n)] "string" [file_name] 
-
-
- **lab add** 
-
-
-***
 
 ## grep --help
  
 This command is use  to learn more on Grep command usage . By running this command , it will show all the flag options with their uses.
 
 **Syntax** : grep --help
-
-**lab add** : 
 
 
 ***
