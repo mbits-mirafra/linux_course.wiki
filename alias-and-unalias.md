@@ -43,7 +43,7 @@ To remove an alias, use the unalias command as shown below,
 
 ****Example****: unalias la
 
-unalias: Invoke unalias command
+unalias: Invoke unalias command  
 [alias_name]: shortcut given while doing alias
 
 Here unalias command removes the created alias.
