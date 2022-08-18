@@ -9,8 +9,7 @@ This command is used to find the environmental variable which is already created
 
 ![printenv file](https://user-images.githubusercontent.com/110509375/185201464-56fa9abc-138d-45db-85cb-66d4c5862084.png)
 
-![gif-printenv](https://user-images.githubusercontent.com/110509375/185204467-de15eef1-3e43-4da6-b5f5-ee9b6b9a78fa.gif)
-
+![Untitled design (4)](https://user-images.githubusercontent.com/110509375/185392955-7c303a2b-70a4-4f7f-97a9-3d5cc313c8a9.gif)
 
 ## setenv 
 This command is used to create an environmental variable which can store a value or a command"
