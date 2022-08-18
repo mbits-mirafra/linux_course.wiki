@@ -61,6 +61,13 @@ _The permissions digit of a specific user class is the sum of the values of the 
 6 (4+2+0) – Read and write permissions.
 
 7 (4+2+1) – Read, write, and execute permission.
+
+The below figure shows how to make the directory readable, writable and executable with permission.
+
+![Untitled Diagram-Page-11 drawio](https://user-images.githubusercontent.com/110447788/185297649-21b4a615-bb22-4e1f-97a4-0c8f80deae22.png)
+
+                                    Figure.1. Usage of chmod 777 command
+
 ![ch](https://user-images.githubusercontent.com/106074838/185075752-cd58bdbd-ae89-4e37-8fc5-3298d1cca610.gif)  
 **Github lab link: **
 
