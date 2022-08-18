@@ -129,10 +129,6 @@ The output shows the combined outputs of echo command.
 **Output**:   
 hello world Good morning  
 
-## **echo --help** 
-
-To list all echo command options, type  echo --help. The system lists all available options.
-
 ---
 
 ****To learn clear command****: https://github.com/muneeb-mbytes/linux_course/wiki/clear_command
