@@ -1,7 +1,7 @@
 ## 
-# DIRECTORY RELATED COMMANDS
+# mkdir command
 
-The below figure represents the mkdir command variation.
+The below figure represents the mkdir command variations.
  
 ![Untitled Diagram-Page-9 drawio (2)](https://user-images.githubusercontent.com/110447788/185296070-0677eb8e-bf54-412a-a8b4-b587744ea9ce.png)
 
@@ -27,17 +27,17 @@ You can go into your home directory anytime using the following command −
 1|[mkdir dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-directory_name) |Use to created single directory|
 2|[mkdir dir_name1 dir_name2 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-dir_name1-dir_name2-dir_name3) |Use to create multiple directory|
 3|[mkdir -p dir_name1/dir_name2/dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir--p-dir_name1dir_name2dir_name3)|Use to create the parent directory and sub directory|
-4|[mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands#mkdir-v-dir_names) |Use to get the confirmation of directory created or not as output|
-5|[mkdir --version](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands#mkdir----version)|Give the license information|
-6|[mkdir --help](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir---help)| Give more information about mkdir command|
-7|[mkdir -m 777 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-m-777-dirm) | To give the rwx permission to the directory|
+4|[mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-v-dir_names) |Use to get the confirmation of directory created or not as output|
+5|[mkdir -m 777 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-m-777-dirm) | To give the rwx permission to the directory|
+6|[mkdir --version](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands#mkdir----version)|Give the license information|
+7|[mkdir --help](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir---help)| Give more information about mkdir command|
 
 
 
 
 
 
- ## **MKDIR COMMANDS**-   
+ ## **mkdir variations**-   
  MKDIR commands are the basic commands to create the directory.
 Syntax - mkdir [option] directory_name
 **"mkdir"** stands for make directory.
@@ -86,7 +86,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
   
 ![mul](https://user-images.githubusercontent.com/106074838/185051565-fb302db9-853b-4a88-9d70-aa22519dc64b.gif)  
   
-**Github lab link:**  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20multipledir.csh
+**Github lab link:**  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_multiple_dir.csh
 ***
 
 
@@ -110,7 +110,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
   
 ![2gen mul](https://user-images.githubusercontent.com/106074838/185045126-4d523ca1-8a33-459b-8b23-e42376bde8d5.gif)  
        
-**Github lab link:**   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%203generations.csh    
+**Github lab link:**   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_par_ch_subch.csh    
 
 In the next example - two parent directories are created and one child directory.    
   
@@ -127,7 +127,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![3gen mul](https://user-images.githubusercontent.com/106074838/185049310-8b5ead8e-86ac-4c70-8459-d79018b3f75b.gif)  
      
-**Github lab link:** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%202generations.csh  
+**Github lab link:** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_par_ch.csh  
 
 ***
 
@@ -153,7 +153,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
  
     
-**Github lab link:**  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20NOpermissions.csh  
+**Github lab link:**  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_777.csh  
 
 
 ***
@@ -175,7 +175,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
   
 
-**Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20verbose.csh
+**Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mkdir_commands/mkdir_verbose.csh
 
 ***
 
@@ -187,7 +187,7 @@ This command is use to display the version number  with some information regardi
 
 ***
 ## **mkdir --help**
- This command display the help related information and exits.
+ This command display the help related information of the mkdir command.
 
 
 ***
