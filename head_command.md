@@ -9,10 +9,10 @@ head command is a command-line utility, which prints the first 10 lines of the s
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
 |head | prints only the first 10 lines of the file |
 |[head -c <num> [file_name]](https://github.com/muneeb-mbytes/linux_course/wiki/head_command#head--c) | it prints the number of characters or bytes as mentined |
-|head -n <num> [file_name] | show the specified number of lines
-|head -q [file_name] | don't separate the content of multiple files with a file name tag |
-|head -v [file_name] |show the file name tag |
-|head file1 file2 | prints the first 10 lines of each file|
+|[head -n <num> [file_name]](https://github.com/muneeb-mbytes/linux_course/wiki/head_command/_edit#head) | show the specified number of lines
+|[head -q [file_name]](https://github.com/muneeb-mbytes/linux_course/wiki/head_command/_edit#head--q) | don't separate the content of multiple files with a file name tag |
+|[head -v [file_name]](https://github.com/muneeb-mbytes/linux_course/wiki/head_command/_edit#head--v) |show the file name tag |
+|[head file1 file2](https://github.com/muneeb-mbytes/linux_course/wiki/head_command/_edit#head-file1-file2)| prints the first 10 lines of each file|
 
 
 
@@ -61,7 +61,7 @@ Here head -n <num> file _name (or) head -n<num> file _name same.
                                          *FIG-3* - head -n <num> [file_name]
 ![gif-lines](https://user-images.githubusercontent.com/110509375/185119445-a3618dda-d373-4c3c-9c5e-3154647c84da.gif)
 
-## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_lines.csh
+Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_lines.csh
 
 
 
@@ -85,7 +85,7 @@ In the below fig-4 we can see the contents with the file _name.Here we have cons
 
 ![gif-verbose (3)](https://user-images.githubusercontent.com/110509375/185115853-c756521e-0dfb-443c-be07-df52130ce374.gif)
 
-## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_verbose.csh
+Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_verbose.csh
 
 
 
@@ -102,7 +102,7 @@ In fig-5 we can see the contents without the file name .Here we have considered 
                                                 *FIG-5* - head -q [file1] [file2]
 ![gif-quiet](https://user-images.githubusercontent.com/110509375/185098356-c58565aa-100f-4b27-bf84-ce18a64eaa79.gif)
 
-## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_quiet.csh 
+Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_quiet.csh 
 ## head [file1] [file2]
 This command prints the first 10 lines of each file.
 ### syntax
@@ -115,7 +115,7 @@ so it prints only first 10 lines of the each file.
                                          *FIG-6* - head [file1_name] [file2_name]
 
 ![gif-multiple](https://user-images.githubusercontent.com/110509375/185223581-d37ff0d1-4b96-43ca-b4dd-27eea1025e3b.gif)
-
+Github lab link :
 
 
 
