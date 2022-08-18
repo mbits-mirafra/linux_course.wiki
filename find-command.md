@@ -75,11 +75,19 @@ In the figure Fig-6 you can seen that before using the command we have file2.txt
 
           ###Gif-5: giffy for find_delete command
 
-# **find_modified**
+## find_modified
+
+This command is used to find files which are created on specific date and time.
+
+In the below figure Fig-7 you can see that by using the command 'find -mtime -5' it will search for all the files which are created 5 days before on your system.
 
 ![find modifi](https://user-images.githubusercontent.com/110447489/185388839-7ddd366f-461b-4013-9eba-7c30e5523eb6.jpg)
 
+            ###Fig-7: Find_modified command usage
+
 ![Untitled design](https://user-images.githubusercontent.com/110447489/185392071-49471000-7a76-461b-a08f-a388b3a160d6.gif)
+
+            ###Gif-6: giffy for find_delete command
 
 
 
