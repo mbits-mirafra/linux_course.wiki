@@ -8,7 +8,8 @@ This command is used to find the specific file name.
 
 In the below figure Fig-2, you can see that we are finding a file 'state'. It displays the path where actually the file is located on our system. 
 
-![findimage](https://user-images.githubusercontent.com/110509375/185310129-f978d39d-7244-4dfc-9ad6-58c96d77119a.png)
+![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110509375/185367835-98c95611-3ad7-4025-b426-0ca4b8a2cfab.png)
+
 
           ###Fig-2: Find command usage
 
@@ -21,7 +22,7 @@ This command is used to find the file irrespective of it's case sensitive.
 
 In the below figure Fig-3 you can see that the file 'STATE' is upper case but by using find case command even if you give lower case characters for file 'STATE' it will match and find the file where it is.
 
-![findcase](https://user-images.githubusercontent.com/110509375/185310646-05af4b64-7ee4-4349-bd48-6daf7b4c5431.png)
+![Untitled Diagram drawio (10)](https://user-images.githubusercontent.com/110509375/185368734-e99a58b5-4b45-47c6-b789-8cb62eea29b6.png)
 
           ###Fig-3: Find_case command usage
 
@@ -37,7 +38,7 @@ This command is used to find multiple files of same extension.
 In the below figure Fig-4 you can see that if there are more files with same extension in fig it is '.txt' you can use the command so that it will show all possible files with '.txt' extension on your sysytem.
 
 
-![find-extension](https://user-images.githubusercontent.com/110509375/185310441-82442d1b-b733-4d28-9faa-ff4a43b5e5c3.png)
+![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110509375/185370328-ea8f0d92-ccd5-48ac-9475-cf2822c40b6f.png)
 
           ###Fig-4: Find_extension command usage
 
