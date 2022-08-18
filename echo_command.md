@@ -9,19 +9,25 @@ The below figure shows echo command and its options.
 ![image](https://user-images.githubusercontent.com/110484152/185191066-257cc8ac-4419-4a96-943d-a71db5865129.png) 
 
   
-                                                Fig 1: Echo command and its variations   
+                                          Figure 1: Echo command and its variations   
  
 
 The below figure shows that output of echo command and its actual output. 
+
 ![echo outline](https://user-images.githubusercontent.com/110484152/185201623-6a5d785a-5a47-405e-8a01-9f1140e0f46f.png)
 
-                                                Fig 2: Echo command actual output  
+                                           Figure 2: Echo command actual output  
  
 The below figure shows that output of echo command and its actual output. 
+
 ![echo1 gif](https://user-images.githubusercontent.com/110484152/185114169-99936646-079b-4557-8cd3-6e43181b68b5.gif)   
 
-                                                 Fig 3 : Echo GIF   
+                                             GIF.1 : Echo GIF   
  
+****Link to GitHub**** lab : https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/echo_commands/echo.csh
+
+---
+
 
 ## **Display strings using echo and \v**  
 '\v' option uses to make vertical tab spaces. Using 'echo' command combine with special character like '\v' gives vertical alignment to output text.  
