@@ -12,13 +12,13 @@ S.No | mv commands | Description|
 
  **Syntax**: mv source destination
 
-The below figure shows how to move a file into directory.
+The Figure.1. shows how to move a file into directory.
 
 ![Untitled Diagram-Page-7 drawio (1)](https://user-images.githubusercontent.com/110447788/185234416-5f54f922-d8f7-499a-be0b-3ff8e4deccbb.png)
 
                            Figure.1. Usage of mv command
 
-The below GIF shows the whole process from sourcing scripting file till the output.
+The  GIF-1 shows the whole process from sourcing scripting file till the output.
 
 ![mv](https://user-images.githubusercontent.com/106074838/185203579-636aa8e8-5b47-4d2b-9781-f208c691d9fd.gif)  
 
@@ -32,7 +32,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 To use mv to rename a file type . after moving the contains old file will be deleted.  
 **Syntax**: mv old_name new_name  
 
-The below figure shows how to rename the files name.
+The Figure.2. shows how to rename the files name.
 
  
 ![Untitled Diagram-Page-8 drawio (2)](https://user-images.githubusercontent.com/110447788/185307913-9c442098-e75b-47c9-ad93-5f23cc58aa2f.png)
@@ -41,7 +41,7 @@ The below figure shows how to rename the files name.
 
                               Figure.2. Usage of rename command 
 
-The below GIF shows the whole process from sourcing scripting file till the output.
+The  GIF-2 shows the whole process from sourcing scripting file till the output.
 
 ![rn_mv](https://user-images.githubusercontent.com/106074838/185204387-06b02c6a-16d6-465b-b9d2-e5eb2256062d.gif)  
                               
