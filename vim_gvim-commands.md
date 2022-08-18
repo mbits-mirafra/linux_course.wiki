@@ -30,7 +30,8 @@
 
 **Note:-** in esc mode by typing :q! command file closed without saving the contents.
 
-![vim4](https://user-images.githubusercontent.com/110448056/185192167-a9df6172-1b75-490d-b0ea-67c63d85827a.png)
+![vim4](https://user-images.githubusercontent.com/110448056/185370643-d479068e-bf26-434c-8172-0ca5a252e346.png)
+
 
                                                 Figure.4. Content in file and save  
 
