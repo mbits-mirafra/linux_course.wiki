@@ -9,10 +9,10 @@ There are two types of symbolic link forms :
 
 ## Soft link
 Soft links are similar to shortcuts, and can point to another file or directory in any file system.
-For example - guiding the user to go to some certain page- 
-              1. [mkdir_commands](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-command#mkdir-command)
 
-              2. [rm_command](https://github.com/muneeb-mbytes/linux_course/wiki/rm_command#rm-command)
+Soft link will be removed if original file removed or delete.
+**Syntax**: ln -s /<path to file/folder to be linked> <path of the link to be created>
+
 
 
 ***
@@ -20,6 +20,15 @@ For example - guiding the user to go to some certain page-
 
 ## Hard link
 Hard links are also shortcuts for files and folders, but a hard link cannot be created for a folder or file in a different file system. These can be created in the following way on Linux and Mac operating systems.
+
+Deleting , renaming or removing file will not effect the hard link .
+
+Hard links are useful  as a kind of backup for files.
+
+**Syntax**: ln /<path to file/folder to be linked> <path of the link to be created>
+
+To check it write command "ls -ltr".
+
 
 ***
 
