@@ -1,5 +1,7 @@
 # Symbolic Links
 
+**Link**
+ The connection between the file and the actual data on the disk .
 
 A symlink is a symbolic Linux/ UNIX link that points to another file or folder on your computer, or a connected file system. This is similar to a Windows shortcut.
 
@@ -7,6 +9,8 @@ There are two types of symbolic link forms :
 
 ## Soft link
 Soft links are similar to shortcuts, and can point to another file or directory in any file system.
+For example - guiding the user to go to some certain page- 
+              1. [mkdir_commands] 
 
 
 ***
