@@ -14,7 +14,7 @@ S.No | Remove Commands | Description|
 3.| [rm -f file_name](https://github.com/muneeb-mbytes/linux_course/wiki/rm_commands/_edit#3-rm--f-file_name)|Remove the directory forcely|
 4.| [rm -d dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/rm_commands/_edit#4-rm--d-dir_name) | Remove the empty directory|
 
-## 1. **rmdir dir_name**
+## **rmdir dir_name**
 * "rm" stands for remove .
 * rm command is used to remove objects such as files, directories, symbolic links and so on from the file system like UNIX.
  
@@ -30,13 +30,13 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![rm_single](https://user-images.githubusercontent.com/106074838/185116245-ff0628c4-5766-4324-92e3-c638e490e322.gif)  
 
-**lab add** -
+**Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/single_dir_rm.csh
 
 
 ***
 
 
-## 2. **rm -rf dir_name1 dir_name2 dir_name3**
+## **rm -rf dir_name1 dir_name2 dir_name3**
 * This command is use to delete the multiple directories .   
 _ Example: _rm -rf manipal_b5_dummy manipal_b6_dummy_   _
  _Here, manipal_b5_dummy and manipal_b6_dummy directories are deleted.  _
@@ -51,12 +51,12 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![rm_mul](https://user-images.githubusercontent.com/106074838/185121271-6b475f82-f391-4e72-952a-2d3856172b97.gif)  
 
-**lab add **
+**Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/multiple_dir_rm.csh
 
 
 ***
 
-## 3. **rm -f file_name**
+## **rm -f file_name**
 * Flag "f" stands for force deletion 
 * If a file is write protected. The -f option overrides this minor protection and removes the file forcefully.
 
@@ -76,11 +76,11 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 ![rm_file](https://user-images.githubusercontent.com/106074838/185128986-29937eed-899d-4480-b842-f3faf0c730e3.gif)  
 
 
-**lab add**
+**Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/file_rm.csh
 
 ***
 
-## 4. **rm -d dir_name**
+## **rm -d dir_name**
 This command is used to delete the empty directories only.  
 _Example: _rm -d linux_basics_   _
 
@@ -93,7 +93,6 @@ The below figure shows how to delete empty directories .
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![rm_empty](https://user-images.githubusercontent.com/106074838/185127387-adab4804-d1c8-452c-b408-fa00d4f2cc5e.gif)  
-
-  **lab add**
+**Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/empty_dir_rm.csh
 
 ***
