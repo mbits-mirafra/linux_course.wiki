@@ -38,5 +38,6 @@ To check it write command "ls -ltr".
 We can also unlink the hardlink and softlink . This can be done by using the command "unlink" and is same for both softlink and hardlink .  
 
 **Syntax** : unlink <link_name>
-
+***
+**To learn ps command**: https://github.com/muneeb-mbytes/linux_course/wiki/ps-command
 
