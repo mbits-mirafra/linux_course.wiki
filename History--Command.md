@@ -56,7 +56,9 @@ which  remove the all previously executed commands
 
                                    GIF-2: giphy of history -c command  
 
-    GitHub Link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/history_command/history_clear.csh
+
+    GitHub Link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/history_command/history_clear.csh 
+
 
 
 
