@@ -44,7 +44,7 @@ Syntax - mkdir [option] directory_name
 **Key point**- In Linux, the commands and options are case-sensitive.
 
 <u>**Commands for creating the directory**
-1. ### **mkdir directory_name**
+ ### **mkdir directory_name**
 
 This command is used simply to create a directory in Linux.
 
