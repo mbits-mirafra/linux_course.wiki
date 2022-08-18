@@ -22,6 +22,10 @@ The below GIF shows the whole process of sourcing scripting file till the output
 
                                              Gif.1. clear command
 
+
+****Link to GitHub lab****:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/clear_command/clear.csh
+
+
 ---
 
 ****To learn alias and unalias command****: https://github.com/muneeb-mbytes/linux_course/wiki/alias-and-unalias
