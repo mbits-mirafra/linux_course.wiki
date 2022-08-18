@@ -133,4 +133,6 @@ hello world Good morning
 
 To list all echo command options, type  echo --help. The system lists all available options.
 
+---
+
 ****To learn clear command****: https://github.com/muneeb-mbytes/linux_course/wiki/clear_command
