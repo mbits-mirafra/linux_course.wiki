@@ -20,6 +20,7 @@
 6|[cd -](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--) | Jump back to the previous state (i.e, where you came from).
 7|[cd -p directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd--p-directory_name) | Get into the directory and Displays the path of the directory where you go.
 8|[cd directory\ name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory-name) | Get into the directory which has a space in its name.
+9|cd --help | Gives all the possible variations available in cd.
 
 ## Different Variations of CD Command:
 
