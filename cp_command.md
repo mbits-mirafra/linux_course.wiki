@@ -56,5 +56,11 @@ The below gif shows the how cp -r command copies the contents from source direct
 
 ---
 
+## ****cp --help****
+
+To list all cp command options, type cp --help. The system lists all available options.  
+
+---
+
 ****To learn whoami command****:https://github.com/muneeb-mbytes/linux_course/wiki/whoami
 
