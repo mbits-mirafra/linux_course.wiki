@@ -71,7 +71,7 @@ The below figure shows how to make the directory readable, writable and executab
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![ch](https://user-images.githubusercontent.com/106074838/185075752-cd58bdbd-ae89-4e37-8fc5-3298d1cca610.gif)  
-**Github lab link: **
+**Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/chmod_command/chmod.csh
 
 ***
 
@@ -84,5 +84,4 @@ Setting 777 permissions to a file or directory means that it will be readable, w
 
 chmod 777 dir_name -
 chmod 777 is the command , you’ll use within the Terminal to make a file or folder accessible to everyone.
-
-**lab add**
+ 
