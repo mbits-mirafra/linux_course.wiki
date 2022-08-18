@@ -2,6 +2,19 @@
 
 df and du commands every system administrator runs frequently. while df command display how much disk space your file system is using and amount of available disk space for file system, du display files and directories disk usage on file system.
 
+## ****df and du command cheat sheet****
+
+Sr No. | **df and du command with different options**         | **description**                                                                   | 
+|:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
+1|[df](https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command#df) |  display how much disk space your file system is using and amount of available disk space for file system   |       
+2|[df -h](https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command#df--h)        | display size in its human readable (K, M, G) format| 
+3|[du](https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command#du) | display files and directories disk usage on file system|
+4|[du -h](https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command#du--h)   | display size in its human readable (K, M, G) format|
+5|[df --help](https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command#df---help)   | Give more information about df command|                                              
+6|[du --help](https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command#du---help)   | Give more information about du command|    
+
+                                            Tabular column.1. df and du command cheat sheet
+
 ---
 
 ## df
