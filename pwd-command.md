@@ -9,18 +9,18 @@ S.No | pwd commands | Description|
 
 ## pwd 
 
-The below figure shows the path of working directory starting from the root .
+ Figure.1 shows the path of working directory starting from the root .
 
 ![pwd 11 drawio](https://user-images.githubusercontent.com/110447788/185214061-b273b6e6-b847-4e8f-a271-2a60df4d204c.png)
 
                                    Figure.1. Usage of pwd commnd
 
-The below GIF shows the whole process from sourcing scripting file till the output.
-
+GIF.1 shows the whole process from sourcing scripting file till the output.
 
 
 ![pwd_pre](https://user-images.githubusercontent.com/106074838/185098477-9e34055c-5764-4b28-9b10-1f8780c85168.gif)  
 
+                                               GIF.1. pwd command output GIF 
 **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/pwd_commands/present_dir.csh
 There are two main flags in pwd command .  
 
@@ -59,17 +59,19 @@ Prints the path to the current directory. All the components are directory names
 
   
 
-The below figure shows pwd -L command to check the logical path of the link and pwd -P command to check the physical path of the link.
+Figure.2 shows pwd -L command to check the logical path of the link and pwd -P command to check the physical path of the link.
 
 ![Untitled Diagram-Page-2 drawio](https://user-images.githubusercontent.com/110447788/185303178-09e530a5-f3d0-418e-8116-61ec64c0f263.png)
 
                                  Figure.2. Usage of pwd -L and pwd -P
 
-The below GIF shows the whole process from sourcing scripting file till the output.
+GIF.2 shows the whole process from sourcing scripting file till the output.
 
  **gif of Both pwd -L and pwd -P command**
 
 ![pwd_-L ](https://user-images.githubusercontent.com/106074838/185111054-117db35f-07b0-42ca-9d3d-5d884637dfc5.gif)  
+
+                                               GIF.2. pwd [options] output GIF 
 
  **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/pwd_commands/pwd_options.csh
 ***********
