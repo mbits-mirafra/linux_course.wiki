@@ -10,8 +10,8 @@
 
 ## **Cheat Sheet for all variations of "cd" commands:**
 
-**Sr.no**|| **cd commands with different variations**     | **description**                                                                      | 
-|:---||:-----------------------------------------------|:-------------------------------------------------------------------------------------|
+**Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
+|:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
 1|[cd directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name) | Get into the particular directory.
 2|[cd ..](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-) | Go back to previous directory.
 3|[cd dir_1/dir_2](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-dir_1dir_2) | Get into the directory which is inside other directory using path.
