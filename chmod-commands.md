@@ -1,4 +1,4 @@
-**Purpose of chmod command** -
+## **Purpose of chmod command** 
 
  In Linux, access to the files is controlled by the operating system using file permissions, attributes, and ownership. Understanding the Linux file system permissions model allows you to restrict access to files and directories only to authorized users and processes and make your system more secure. 
 
