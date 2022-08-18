@@ -12,4 +12,6 @@ version to another version of the same file. and same as the gvim window also.
 
 in each window the 'diff' option will be set, which causes the differences to be highlighted.
 
-image of all windows
+image of all windows  
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/106074838/185306026-5309c5fb-1fdb-4de2-bd82-9687ae92558a.png)  
+
