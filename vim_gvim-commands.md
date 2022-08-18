@@ -110,8 +110,14 @@ Sr No. | Vim commands | Description
 5|K | open man page for word under the cursor
 
                              Tabular column.4. Global command cheat sheet
+---
+vim --help
+---
+
+Using the vim --help command user came to know vim command available options with it's description.
 
 ---
+
 
 ****To learn cat command :**** https://github.com/muneeb-mbytes/linux_course/wiki/cat-command
 
