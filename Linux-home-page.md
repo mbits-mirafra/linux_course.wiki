@@ -23,8 +23,8 @@ all linux
 19|[environmental variables](https://github.com/muneeb-mbytes/linux_course/wiki/Environmental-variables) | Get into the directory which is inside other directory using path.
 20|[df and du](https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command) | Directly goes to the home directory.
 21|[symbolic links](https://github.com/muneeb-mbytes/linux_course/wiki/symbolic-_links) | Directly goes to the root directory.
-22|[kill](https://github.com/muneeb-mbytes/linux_course/wiki/kill_command) | Get into the directory and Displays the path of the directory where you go.
-23|[ps](https://github.com/muneeb-mbytes/linux_course/wiki/ps-command) | Get into the directory which has a space in its name.
+22|[ps](https://github.com/muneeb-mbytes/linux_course/wiki/ps-command) | Get into the directory which has a space in its name.
+23|[kill](https://github.com/muneeb-mbytes/linux_course/wiki/kill_command) | Get into the directory and Displays the path of the directory where you go.
 24|[whoami](https://github.com/muneeb-mbytes/linux_course/wiki/whoami) | Get into the directory and Displays the path of the directory where you go.
 25|[passwd](https://github.com/muneeb-mbytes/linux_course/wiki/passwd-command) | Get into the directory which has a space in its name.
 26|[chmod](https://github.com/muneeb-mbytes/linux_course/wiki/chmod-command) | Jump back to the previous state (i.e, where you came from).
