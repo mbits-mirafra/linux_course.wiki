@@ -6,8 +6,8 @@ It has two distinct functions:
 
 S.No | mv commands | Description|
 :------|:------------|:-----------|
-1.|[mv source destination](https://github.com/muneeb-mbytes/linux_course/wiki/mv-command/_edit#mv-command)| Moves a file to different path|
-2.|[mv old_name new_name](https://github.com/muneeb-mbytes/linux_course/wiki/mv-command/_edit#rename-command)|Renames the file|
+1.|[mv source destination](https://github.com/muneeb-mbytes/linux_course/wiki/mv-command#mv-command)| Moves a file to different path|
+2.|[mv old_name new_name](https://github.com/muneeb-mbytes/linux_course/wiki/mv-command#rename-command)|Renames the file|
 
 
  **Syntax**: mv source destination
