@@ -89,7 +89,7 @@ GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail
 
 This command prints the last 'n' bytes from the file specified. Any newline encounter counts as a single character, so if tail prints out a newline, it will count it as a byte. In this option it is mandatory to write -c followed by positive or negative num depends upon the requirement. By +n, it displays all the data after skipping num bytes from starting of the specified file and by -n, it displays the last num bytes from the file specified.
 
-In the below Fig-5 you can see that initially all the contents are displayed and after using the command and as we used tail -c +20 it is gonna count all the first 20 bytes of the file and print only them.
+In the below Fig-5 you can see that initially all the contents are displayed and after using the command and as we used tail -c +20 it is gonna count all the first 20 bytes of the file and starts printing after the count.
 
 ![pos_bytes](https://user-images.githubusercontent.com/110398433/185149561-42e1c4f8-aec8-43a1-874d-d6dc9017f5f4.png)
 
