@@ -64,7 +64,8 @@ In the below figure Fig-5 you can see that the files and directories those are e
 ## find_delete
 ![Untitled Diagram drawio (12)](https://user-images.githubusercontent.com/110509375/185384984-982a712f-bf3b-43c0-8e12-22bfe0f6160c.png)
 
-![Untitled design (2)](https://user-images.githubusercontent.com/110509375/185386557-0389715c-ac80-43de-9780-7fbbdf93d0cc.gif)
+![Untitled design (3)](https://user-images.githubusercontent.com/110509375/185388711-71f31321-4d32-485a-a5be-287741154519.gif)
+
 
 
 
