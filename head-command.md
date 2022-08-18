@@ -16,8 +16,7 @@ head command is a command-line utility, which prints the first 10 lines of the s
 
 
 
-##  syntax
-head [file _name]
+##  head [file _name]
 
 In the below fig-1 its showing that printing the first 10 lines defaultly when we use head file _name.
 
