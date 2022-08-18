@@ -20,7 +20,7 @@ all linux
 16|[grep](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command) | Get into the directory which has a space in its name.
 17|[vimdiff](https://github.com/muneeb-mbytes/linux_course/wiki/vimdiff) | Get into the particular directory.
 18|[alias and unalias](https://github.com/muneeb-mbytes/linux_course/wiki/alias-and-unalias) | Go back to previous directory.
-19|[environment variables](https://github.com/muneeb-mbytes/linux_course/wiki/Environmental-variables) | Get into the directory which is inside other directory using path.
+19|[environmental variables](https://github.com/muneeb-mbytes/linux_course/wiki/Environmental-variables) | Get into the directory which is inside other directory using path.
 20|[df and du](https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command) | Directly goes to the home directory.
 21|[symbolic links](https://github.com/muneeb-mbytes/linux_course/wiki/symbolic-_links) | Directly goes to the root directory.
 22|[kill](https://github.com/muneeb-mbytes/linux_course/wiki/kill_command) | Get into the directory and Displays the path of the directory where you go.
