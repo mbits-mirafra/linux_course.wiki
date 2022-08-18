@@ -19,7 +19,7 @@ Sr No. | **echo commands with different options**         | **description**     
 2|[echo -e  \t]   | Display string with horizontal tab spaces| 
 3|[echo -e   >>  cat] |Using >> command to hold string and write to a file using cat command|
 4|[echo $[env _name]] |Printing the value of a variable|   
-5|[echo "[string]([command])] | Displaying command outputs with string |      
+5|[echo "[string] $([command])] | Displaying command outputs with string |      
  
 
 The below figure shows that output of echo command and its actual output. 
