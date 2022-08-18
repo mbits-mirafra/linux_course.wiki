@@ -16,7 +16,7 @@ all linux
 12|[history](https://github.com/muneeb-mbytes/linux_course/wiki/history-command) | Directly goes to the home directory.
 13|[mv](https://github.com/muneeb-mbytes/linux_course/wiki/mv-command) | Directly goes to the root directory.
 14|[cp](https://github.com/muneeb-mbytes/linux_course/wiki/cp_command) | Jump back to the previous state (i.e, where you came from).
-15|[find](https://github.com/muneeb-mbytes/linux_course/wiki/find command) | Get into the directory and Displays the path of the directory where you go.
+15|[find](https://github.com/muneeb-mbytes/linux_course/wiki/find-command) | Get into the directory and Displays the path of the directory where you go.
 16|[grep](https://github.com/muneeb-mbytes/linux_course/wiki/grep-command) | Get into the directory which has a space in its name.
 17|[vimdiff](https://github.com/muneeb-mbytes/linux_course/wiki/vimdiff) | Get into the particular directory.
 18|[alias and unalias](https://github.com/muneeb-mbytes/linux_course/wiki/alias-and-unalias) | Go back to previous directory.
