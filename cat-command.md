@@ -34,6 +34,12 @@ The below GIF shows the process of sourcing scripting file and running cat comma
 
                    gif.1: Process of sourcing cat file1.txt file and routing the output to file2
 
+
+****Link to GitHub lab****: https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/cat_command/cat.csh
+
+---
+
+
 ## ****cat -n filename****
 
 cat -n filename command used to display contents of a file with line numbers.  
@@ -53,6 +59,10 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 ![cat-n](https://user-images.githubusercontent.com/110412474/185062936-a97f8ad0-2b39-4107-9896-b1fca364b18e.gif)
 
                               gif.2: Process of sourcing cat -n file1.txt
+
+
+****Link to GitHub lab****: https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/cat_command/cat-n.csh
+
 
 ---
 
