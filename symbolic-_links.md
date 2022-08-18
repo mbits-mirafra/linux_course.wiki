@@ -1,6 +1,7 @@
 # Symbolic Links
 
 **Link**
+
  The connection between the file and the actual data on the disk .
 
 A symlink is a symbolic Linux/ UNIX link that points to another file or folder on your computer, or a connected file system. This is similar to a Windows shortcut.
