@@ -22,4 +22,5 @@ Figure.1 show the execution of ps command -
  
                                                Figure.1.ps output GIF 
 
-
+***
+**To learn kill command**:https://github.com/muneeb-mbytes/linux_course/wiki/kill_command
