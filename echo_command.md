@@ -118,9 +118,10 @@ dir2
 echo [option] [string] \    
  
 **Example**:   
-echo -e  "hello world \  
-this is so beautiful \
-Life is a gift"
+echo -e  "hello \  
+world \  
+Good morning"
+
  
 We can combine multiple echo outputs in one line using the above syntax. '-e ' option asks the echo command to interpret the escape characters.  
 The output shows the combined outputs of echo command.   
