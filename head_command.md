@@ -29,7 +29,7 @@ In the below fig-1 its showing that printing the first 10 lines defaultly when w
 
 ![gif-head (2)](https://user-images.githubusercontent.com/110509375/185126304-551442c9-fa8d-4899-b9e4-943f7daa8fd4.gif)
 
-## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head.csh
+Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head.csh
  
 ## Options in head
 ## syntax
@@ -46,7 +46,7 @@ In this fig-2 it shows the number of bytes or characters which we mentioned .Her
 
                                            *FIG-2* - head -c <num> [file_name]
 ![gif-byte](https://user-images.githubusercontent.com/110509375/185137257-2ff29b6a-8e82-4573-8a66-bbc6613f0d70.gif)
-## Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_bytes.csh
+Github lab link:https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head/head_bytes.csh
 
 
 ## head
