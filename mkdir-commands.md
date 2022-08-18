@@ -44,7 +44,7 @@ Syntax - mkdir [option] directory_name
 **Key point**- In Linux, the commands and options are case-sensitive.
 
 <u>**Commands for creating the directory**
-1. ### **mkdir directory_name** - 
+1. ### **mkdir directory_name**
 
 This command is used simply to create a directory in Linux. Refer to [fig.]
 
@@ -67,7 +67,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 
 
-## **mkdir dir_name1 dir_name2 dir_name3** -
+## **mkdir dir_name1 dir_name2 dir_name3**
 
 This command is used to create multiple directories with the use of a single command.
 
@@ -90,7 +90,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 ***
 
 
- ## **mkdir -p dir_name1/dir_name2/dir_name3** - 
+ ## **mkdir -p dir_name1/dir_name2/dir_name3**
  Flag "p" stands for parent . This flag which enables the command to create parent directories as necessary.(It means , command is use to create parent directories preferably .)
 
 This command is used to create subdirectories in a parent directory. Here, the dir_name1 is the parent directory inside it dir_name2 subdirectory is created and similarly dir_name3 is created inside the dir_name2.  
@@ -110,7 +110,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
   
 ![2gen mul](https://user-images.githubusercontent.com/106074838/185045126-4d523ca1-8a33-459b-8b23-e42376bde8d5.gif)  
        
-**Github lab link: **   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%203generations.csh    
+**Github lab link:**   https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%203generations.csh    
 
 In the next example - two parent directories are created and one child directory.    
   
@@ -127,16 +127,17 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![3gen mul](https://user-images.githubusercontent.com/106074838/185049310-8b5ead8e-86ac-4c70-8459-d79018b3f75b.gif)  
      
-**Github lab link: ** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%202generations.csh  
+**Github lab link:** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%202generations.csh  
 
 ***
 
 
-##   **mkdir –m 777 DirM** -
+##   **mkdir –m 777 DirM**
 
  This command is used to create a directory DirM with [rwx permissions]
 The mkdir command by default gives rwx permissions for the current user only.
 To add read, write, and execute permission for all users, add the -m option with the user 777 when creating a directory.
+To get the more information about permission modes ,refer to [chmod commands]
 
 The below figure shows directory is created with read, write and execute permission .
 
