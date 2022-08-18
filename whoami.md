@@ -2,9 +2,7 @@
 
 It is basically the concatenation of the strings "who","am","i" as whoami. It displays the username of the current user when this command is invoked.
 
-### Syntax:
-
-whoami [OPTION]
+**** Syntax****:whoami  
 
 The below figure shows output of whoami command, which display name of the currently logged user.
 
@@ -17,6 +15,10 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 ![whoami](https://user-images.githubusercontent.com/110448382/185225387-bdb9b65c-cdac-4bb8-baad-a5f8f7693bbd.gif)
 
                                                 GIF.1. whoami output GIF
+
+
+****Link to GitHub lab****:https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/whoami/whoami.csh
+
 
 ---
  
