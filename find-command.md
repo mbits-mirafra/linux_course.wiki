@@ -86,7 +86,8 @@ In the below figure Fig-7 you can see that by using the command 'find -mtime -5'
 
             ###Fig-7: Find_modified command usage
 
-![Untitled design](https://user-images.githubusercontent.com/110447489/185392071-49471000-7a76-461b-a08f-a388b3a160d6.gif)
+![Untitled design](https://user-images.githubusercontent.com/110447489/185394338-fabd5151-97bf-4d50-a29b-97db2d105229.gif)
+
 
             ###Gif-6: giffy for find_delete command
 
