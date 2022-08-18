@@ -203,7 +203,8 @@ In the below fig-11 you can see that first head -7 command is used so that it ta
  
                ### Fig-11: Application usage using Head and pipe concept
 
-![tail_pipe_gif](https://user-images.githubusercontent.com/110398433/185199600-78c4aafa-70f2-4f57-89ca-84bf3cbbeb6c.gif)
+![tail_application_gif](https://user-images.githubusercontent.com/110398433/185380831-47c0b169-f505-4c01-aec6-dde8d218cad8.gif)
+
 
                GIF-10: giphy for tail application.
 
