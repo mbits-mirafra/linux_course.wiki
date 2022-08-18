@@ -54,4 +54,6 @@ Getting the comparing of two file by split the screen vertically.
 #Clearing the screen.   
 clear  
  
+***
 
+**To learn alias and unalias **: https://github.com/muneeb-mbytes/linux_course/wiki/alias-and-unalias
