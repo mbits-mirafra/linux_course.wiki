@@ -42,6 +42,10 @@ The -L option instructs pwd to print the working directory path, including any s
 
 **Syntax** : pwd --L
 
+
+
+***
+
 ## pwd -P 
 
 Here, the --P is the shorthand for the path.
