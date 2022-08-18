@@ -22,3 +22,5 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ---
  
+****To learn cd command****:https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands
+
