@@ -62,7 +62,9 @@ Below image show the working of kill -9 command .
 
 
 
+***
 
+**To learn whoami**:https://github.com/muneeb-mbytes/linux_course/wiki/whoami
 
 
 
