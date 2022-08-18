@@ -69,9 +69,11 @@ The below figure shows how to make the directory readable, writable and executab
 
                                     Figure.1. Usage of chmod 777 command
 
-The below GIF shows the whole process from sourcing scripting file till the output.
+ GIF.1 shows the whole process from sourcing scripting file till the output.
 
 ![ch](https://user-images.githubusercontent.com/106074838/185075752-cd58bdbd-ae89-4e37-8fc5-3298d1cca610.gif)  
+
+                                               GIF.1. chmod 777 output GIF 
 **Github lab link:** https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/chmod_command/chmod.csh
 
 ***
