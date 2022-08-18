@@ -7,9 +7,10 @@ kill command sends a signal to a process which terminates the process. If the us
 ***
 ## kill %
 
-**Syntax** : kill %[ID]
+This command is use to kill the running process with the help of job id .
+**Syntax** : kill %[ Job_ID]
 
-**Jobs**
+**Jobs** (intro)
 
 Jobs command is used to list the jobs that you are running in the background and in the foreground.
 
