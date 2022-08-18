@@ -108,6 +108,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/empty_dir_rm.csh
 
 ***
+
+**To learn vim/gvim**: https://github.com/muneeb-mbytes/linux_course/wiki/vim_gvim-commands
 ## rm --help
 
 This command gives the details of rm commands .It shows all options and use of each option .
