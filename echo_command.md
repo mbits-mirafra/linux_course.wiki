@@ -25,7 +25,8 @@ The below figure shows that output of echo command and its actual output.
                                              GIF.1 : Echo GIF   
  
 
-****Link to GitHub**** lab : https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/echo_commands/echo.csh
+****Link to GitHub lab**** :https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/echo_commands/echo.csh
+
 
 ---
 
