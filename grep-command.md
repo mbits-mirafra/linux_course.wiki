@@ -115,7 +115,8 @@ This command is use to show the line number of file with the line matched string
 
 This command is use to display the lines that are not matched with the specified search string/pattern in the file . This command use the -v flag along with grep to invert the search. The -v flag is shorthand for --invert-match. This means the search will return all non-matching lines in a file the pattern you are searching for.
 
-**Syntax** : grep -v "<string>" <file_name>
+**Syntax** : grep -v "<string>" <file_name>  
+![grep -v](https://user-images.githubusercontent.com/106074838/185340435-8e152634-ea17-491c-aeda-46b1a7f167e4.gif)  
 
 **lab** :  
  
