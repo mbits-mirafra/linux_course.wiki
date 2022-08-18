@@ -187,18 +187,13 @@ GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_c
 
 ## cd --help
 
-This command is used to display all possible variations of cd command.
+This command is used to display all possible options of cd command.
 
-In the below Fig-10 
+In the below Fig-10 you can see that [-plvn] are different options in cd which can be used individually.
 
 ![cd -help (1)](https://user-images.githubusercontent.com/110398433/185304734-fe69438b-c312-4b85-87a4-69d579b3e97b.png)
 
           Fig-10: cd --help
-
-
-
-
-
 
 
 ## Errors and Solutions
@@ -207,12 +202,6 @@ In the below Fig-10
 syntax error because command must have space.
 
 ![newerror (1)](https://user-images.githubusercontent.com/110398433/184862380-5dc492c9-6ee3-4f0c-ac9b-32455502483b.png)
-
-
-
-
-
-
 
 ## Solution:
 Refer **cd** Command - [cd directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands#cd-directory_name)
