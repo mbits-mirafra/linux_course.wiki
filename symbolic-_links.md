@@ -8,7 +8,7 @@ A symlink is a symbolic Linux/ UNIX link that points to another file or folder o
 
 There are two types of symbolic link forms :
 
-## Soft link
+## Softlink
 Soft links are similar to shortcuts, and can point to another file or directory in any file system.
 
 Soft link will be removed if original file removed or delete.  
@@ -19,7 +19,7 @@ Soft link will be removed if original file removed or delete.
 ***
 
 
-## Hard link
+## Hardlink
 Hard links are also shortcuts for files and folders, but a hard link cannot be created for a folder or file in a different file system. These can be created in the following way on Linux and Mac operating systems.
 
 Deleting , renaming or removing file will not effect the hard link .
@@ -32,6 +32,9 @@ To check it write command "ls -ltr".
 
 
 ***
+## Unlink 
 
+We can also unlink the hardlink and softlink . This can be done by using the command "unlink" and is same for both softlink and hardlink .
+**Syntax** : unlink <link_name>
 
 
