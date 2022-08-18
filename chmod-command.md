@@ -89,7 +89,7 @@ chmod 777 is the command , you’ll use within the Terminal to make a file or fo
 ***
 ## chmod --help
 
-This command display some help message and exit .
+This command display some help message.
 
 
 ***
