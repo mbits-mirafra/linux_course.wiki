@@ -1,6 +1,6 @@
 # GREP COMMAND 
 
-The below figure represents the different variation of grep command.
+The figure.1. represents the different variation of grep command.
 
 
 ![grep-Page-4 drawio](https://user-images.githubusercontent.com/110447788/185374769-287782c1-d9dd-4ba6-88c4-0ee98045b3d7.png)
@@ -40,6 +40,7 @@ The below figure shows how to find strings in one or more than files.
 
 ![grep](https://user-images.githubusercontent.com/106074838/185327706-49166093-023e-4cf5-a8b5-a52e1d698a93.gif)  
 
+                                               GIF.1. grep output GIF
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep.csh
 ***
   
@@ -63,6 +64,8 @@ The figure below shows how to use grep -i command for case sensitive search.
 
 ![grep -i1](https://user-images.githubusercontent.com/106074838/185328579-135fdc41-ff6b-428b-b94e-1ccc7f8b39bb.gif)  
 
+
+                                               GIF.2. grep -i output GIF
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_i.csh
 
 
@@ -84,6 +87,8 @@ The below figure displaying the count of number of matches .
 
 ![grep_c](https://user-images.githubusercontent.com/106074838/185316126-29a41c7b-faa7-4656-a9e5-f4b6be75034a.gif)  
 
+
+                                               GIF.3. grep -c output GIF
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_c.csh
 
 
@@ -100,10 +105,14 @@ This command is use to display the file name in which the string or pattern matc
 
 The below figure display the file in which string is matches.
 
-![grep -l](https://user-images.githubusercontent.com/106074838/185386052-e22f29d7-0554-4126-93ec-70bd13cb952c.gif)  
-  
+
 
                       Figure.5. Usage of grep -l command
+
+![grep -l](https://user-images.githubusercontent.com/106074838/185386052-e22f29d7-0554-4126-93ec-70bd13cb952c.gif)  
+  
+                                               GIF.4. grep -l output GIF
+
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_l.csh
 
@@ -125,6 +134,7 @@ The below figure shows the matched string or pattern in a file.
  
 ![grep -o](https://user-images.githubusercontent.com/106074838/185342978-06bfc764-3407-42ab-9c35-76846807004c.gif)  
 
+                                               GIF.5. grep -o output GIF
 
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_o.csh
@@ -145,8 +155,9 @@ The below figure shows the line number of file with the line matched string.
                           Figure.7. Usage of grep -n command
 
 
-![grep -n](https://user-images.githubusercontent.com/106074838/185332499-781276df-580a-42ee-b46e-9d848c3af15f.gif)    
-
+![grep -n](https://user-images.githubusercontent.com/106074838/185332499-781276df-580a-42ee-b46e-9d848c3af15f.gif)  
+ 
+                                               GIF.6. grep -n output GIF   
 
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_n.csh
@@ -163,14 +174,14 @@ This command is use to display the lines that are not matched with the specified
  
 The below figure shows the lines that are not matched with specified search string.  
 
-![grep -v](https://user-images.githubusercontent.com/106074838/185387506-e22675de-64b9-41e7-827a-6c8ac52410a4.gif)  
-
-
+![grep-Page-11 drawio (1)](https://user-images.githubusercontent.com/110447788/185382708-ef7db56d-4319-4d49-b87a-7e924de694df.png)  
+ 
 
                         Figure.8. Usage of grep -v command
 
-![grep-Page-11 drawio (1)](https://user-images.githubusercontent.com/110447788/185382708-ef7db56d-4319-4d49-b87a-7e924de694df.png)  
+![grep -v](https://user-images.githubusercontent.com/106074838/185387506-e22675de-64b9-41e7-827a-6c8ac52410a4.gif)   
  
+                                               GIF.7. grep -v output GIF
 
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_v.csh
@@ -188,10 +199,11 @@ This command will search the string/pattern in each file of the given directory 
 The below figure shows it will search recursively through the directory with command.  
 
 
-![grep -r](https://user-images.githubusercontent.com/106074838/185387439-655610c6-4509-4ed0-a4d8-1cb87b9fd191.gif)  
-    
-
                        Figure.9. Usage of grep -r command
+
+![grep -r](https://user-images.githubusercontent.com/106074838/185387439-655610c6-4509-4ed0-a4d8-1cb87b9fd191.gif)  
+
+                                               GIF.8. grep -r output GIF 
 
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_r.csh
@@ -208,9 +220,11 @@ This command is use to search for different pattern/string in more than one file
 The below figure display how to search for different pattern in more than one file.  
 
 
+                       Figure.10. Usage of grep -e command
+
 ![grep -e](https://user-images.githubusercontent.com/106074838/185387734-8aa1616c-88af-4a14-9057-e9a45cf46d43.gif)  
 
-                       Figure.10. Usage of grep -e command
+                                               GIF.9. grep -e output GIF 
 
 
 **Github lab link** : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/grep_commands/grep_e.csh
