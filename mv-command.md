@@ -30,7 +30,7 @@ To use mv to rename a file type . after moving the contains old file will be del
 The below figure shows how to rename the files name.
 
  
-![Untitled Diagram-Page-8 drawio (1)](https://user-images.githubusercontent.com/110447788/185305078-fe63b481-8de0-48d7-94d2-88aa66969bf3.png)
+![Untitled Diagram-Page-8 drawio (1)](https://user-images.githubusercontent.com/110447788/185307784-074aac37-712f-4d6c-859c-293d8ed8e9eb.png)
 
 
                               Figure.2. Usage of rename command 
