@@ -28,6 +28,10 @@ The below GIF shows the whole process from sourcing scripting file to till the o
 
                                         GIF.1. alias output GIF  
 
+****Link to GitHub lab****: https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/alias_command/alias.csh
+
+---
+
 
 ## ****unalias****
 
@@ -53,6 +57,8 @@ The below GIF shows the whole process of sourcing the scripting file till the ou
 ![newunalias1](https://user-images.githubusercontent.com/110412474/185180735-1eeb9acf-c0e5-4ad3-b4f5-0280b43771ae.gif)
 
                                               GIF.2. unalias gif output
+
+****Link to GitHub lab****: https://github.com/muneeb-mbytes/linux_course/blob/b7_team_kachori/alias_command/unalias.csh
 
 ---
 
