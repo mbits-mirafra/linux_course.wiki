@@ -25,9 +25,9 @@ You can go into your home directory anytime using the following command −
 |S.No.    |**mkdir different options**    |**description**   |
 |:-------|:--------------------------------|:-----------------|
 1|[mkdir dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-directory_name) |Use to created single directory|
-2|[mkdir dir_name1 dir_name2 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-dir_name1-dir_name2-dir_name3--)|Use to create multiple directory|
-3|[mkdir -p dir_name1/dir_name2/dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir--p-dir_name1dir_name2dir_name3--)| use to create the parent directory and subdirectory .|
-4|[mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-v-dir_names--) |Use to get the confirmation of directory created or not as output|
+2|[mkdir dir_name1 dir_name2 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-dir_name1-dir_name2-dir_name3)|Use to create multiple directory|
+3|[mkdir -p dir_name1/dir_name2/dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir--p-dir_name1dir_name2dir_name3|Use to create the parent directory and sub directory|
+4|[mkdir -v dir_name]() |Use to get the confirmation of directory created or not as output|
 5|[mkdir --version](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir----version--)|Give the license information|
 6|[mkdir --help](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir---help--)| Give more information about mkdir command|
 
@@ -86,7 +86,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
   
 ![mul](https://user-images.githubusercontent.com/106074838/185051565-fb302db9-853b-4a88-9d70-aa22519dc64b.gif)  
   
-**Github lab link: **  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20multipledir.csh
+**Github lab link:**  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20multipledir.csh
 ***
 
 
@@ -153,13 +153,13 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
  
     
-**Github lab link: **  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20NOpermissions.csh  
+**Github lab link:**  https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/directory_commands/mkdir%20NOpermissions.csh  
 
 
 ***
 
 
-##  **mkdir –v dir_name(s)** -
+##  **mkdir –v dir_name(s)**
 This command gives the feedback of the command. To verify whether the directory is created or not, no need to use the "ls" command after using this command. It will give the output after processing the command.
 
 The below figure shows directory is created and receive feedback from CLI .
@@ -179,14 +179,14 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ***
 
-## **mkdir  --version** -
+## **mkdir  --version**
 This command is use to display the version number  with some information regarding the license and exits . 
 
 
 
 
 ***
-## **mkdir --help** - 
+## **mkdir --help**
  This command display the help related information and exits.
 
 
