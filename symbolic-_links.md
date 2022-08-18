@@ -10,7 +10,7 @@ There are two types of symbolic link forms :
 ## Soft link
 Soft links are similar to shortcuts, and can point to another file or directory in any file system.
 For example - guiding the user to go to some certain page- 
-              1. [mkdir_commands] 
+              1. [mkdir_commands](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-command#mkdir-command)
 
 
 ***
