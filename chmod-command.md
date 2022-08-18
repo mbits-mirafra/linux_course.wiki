@@ -85,3 +85,11 @@ Setting 777 permissions to a file or directory means that it will be readable, w
 chmod 777 dir_name -
 chmod 777 is the command , you’ll use within the Terminal to make a file or folder accessible to everyone.
  
+
+***
+## chmod --help
+
+This command display some help message and exit .
+
+
+***
