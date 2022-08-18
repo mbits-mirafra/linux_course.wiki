@@ -34,6 +34,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![rm_single](https://user-images.githubusercontent.com/106074838/185116245-ff0628c4-5766-4324-92e3-c638e490e322.gif)  
 
+                         GIF-1: rmdir directory_name gif.
+
 **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/single_dir_rm.csh
 
 
@@ -54,6 +56,8 @@ The below figure shows how to remove multiple directories .
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![rm_mul](https://user-images.githubusercontent.com/106074838/185121271-6b475f82-f391-4e72-952a-2d3856172b97.gif)  
+
+                         GIF-2:  rm -rf directory_names command gif
 
 **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/multiple_dir_rm.csh
 
@@ -79,6 +83,7 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ![rm_file](https://user-images.githubusercontent.com/106074838/185128986-29937eed-899d-4480-b842-f3faf0c730e3.gif)  
 
+                          GIF-3:  rm -f file_names command gif
 
 **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/file_rm.csh
 
@@ -97,6 +102,9 @@ The below figure shows how to delete empty directories .
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![rm_empty](https://user-images.githubusercontent.com/106074838/185127387-adab4804-d1c8-452c-b408-fa00d4f2cc5e.gif)  
+
+                        GIF-4:  rm -d directory_names command gif  
+  
 **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/rm_commands/empty_dir_rm.csh
 
 ***
