@@ -1,6 +1,6 @@
 # **echo command**
-Echo is a simple command that simply prints its arguments on the display.  
-It is mostly used in files to output status text to the screen.
+Echo is a simple command that simply prints its arguments on the terminal.  
+It is mostly used in files to output status text to the terminal screen.
 
 ## **echo  command and its variations**  
 The below figure shows echo command and its options.
