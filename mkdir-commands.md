@@ -24,7 +24,7 @@ You can go into your home directory anytime using the following command −
 ## ****mkdir command cheat sheet****
 |S.No.    |**mkdir different options**    |**description**   |
 |:-------|:--------------------------------|:-----------------|
-1|[mkdir dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-directory_name--) |Use to created single directory|
+1|[mkdir dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-commands/_edit#mkdir-directory_name) |Use to created single directory|
 2|[mkdir dir_name1 dir_name2 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-dir_name1-dir_name2-dir_name3--)|Use to create multiple directory|
 3|[mkdir -p dir_name1/dir_name2/dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir--p-dir_name1dir_name2dir_name3--)| use to create the parent directory and subdirectory .|
 4|[mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/DIRECTORY-RELATED-COMMANDS/_edit#mkdir-v-dir_names--) |Use to get the confirmation of directory created or not as output|
@@ -46,7 +46,7 @@ Syntax - mkdir [option] directory_name
 <u>**Commands for creating the directory**
 1. ### **mkdir directory_name**
 
-This command is used simply to create a directory in Linux. Refer to [fig.]
+This command is used simply to create a directory in Linux.
 
   The below figure shows directory is created .
 
