@@ -21,6 +21,9 @@ The below figure shows how to move a file into directory.
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![mv](https://user-images.githubusercontent.com/106074838/185203579-636aa8e8-5b47-4d2b-9781-f208c691d9fd.gif)  
+
+                            GIF-1:  mv command gif  
+
 **Github lab link**: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mv_commands/mv_command.csh
 ***
 
@@ -41,6 +44,8 @@ The below figure shows how to rename the files name.
 The below GIF shows the whole process from sourcing scripting file till the output.
 
 ![rn_mv](https://user-images.githubusercontent.com/106074838/185204387-06b02c6a-16d6-465b-b9d2-e5eb2256062d.gif)  
+                              
+                               GIF-2:  rename command gif
 
 **Github lab link** :https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_SiliconCrew/mv_commands/rename_command.csh
 ## mv --help
