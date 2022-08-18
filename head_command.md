@@ -8,7 +8,7 @@ head command is a command-line utility, which prints the first 10 lines of the s
 | **head commands**     | **description**                                                                      | 
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------|
 |head | prints only the first 10 lines of the file |
-|head -c <num> [file_name] | it prints the number of characters or bytes as mentined |
+|[head -c <num> [file_name]](https://github.com/muneeb-mbytes/linux_course/wiki/head_command#head--c) | it prints the number of characters or bytes as mentined |
 |head -n <num> [file_name] | show the specified number of lines
 |head -q [file_name] | don't separate the content of multiple files with a file name tag |
 |head -v [file_name] |show the file name tag |
