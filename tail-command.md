@@ -46,7 +46,7 @@ In the below Fig-2 you can see that initially all the contents are displayed and
        
           GIF-1: giphy for tail file_name command.
 
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_commands/tail.csh
 
 
 ## tail -n file_name
@@ -64,7 +64,7 @@ In the below Fig-3 you can see that initially all the contents are displayed and
 
           GIF-2: giphy for tail -n file_name command.
 
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_num.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_commands/tail_num.csh
 
 
 
@@ -83,7 +83,7 @@ In the below Fig-4 you can see that initially all the contents are displayed and
 
           GIF-3: giphy for tail -c -n file_name command.
 
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_bytes.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_commands/tail_bytes.csh
 
 
 ## tail -c +n file_name
@@ -102,7 +102,7 @@ In the below Fig-5 you can see that initially all the contents are displayed and
 
           GIF-4: giphy for tail -c +n file_name command.
 
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_bytes_positive.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_commands/tail_bytes_positive.csh
 
 
 ## tail -q file_name1 file_name2 (no precedes)
@@ -122,7 +122,7 @@ In the below Fig-6 you can see that by using tail -q command it does not print f
 
           GIF-5: giphy for tail -q file_name1 file_name2 command.
 
-gitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_no_preceding.csh
+gitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_commands/tail_no_preceding.csh
 
 
 ## tail file_name1 file_name2 (precedes)
@@ -141,7 +141,7 @@ In the below Fig-7 you can see that by using this command it does print the file
 
           GIF-6: giphy for tail file_name1 file_name2 command.
 
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_preceding.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_commands/tail_preceding.csh
 
 ## tail -v file_name
 
@@ -161,7 +161,7 @@ In the below Fig-8 you can see that by using this command you can first display 
 
           GIF-7: giphy for tail -v file_name command.
 
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_verbose.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_commands/tail_verbose.csh
 
 
 ## tail --version
@@ -205,7 +205,7 @@ In the below fig-11 you can see that first head -7 command is used so that it ta
 
           GIF-10: giphy for tail application.
 
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_command/tail_application.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/tail_commands/tail_application.csh
 
 
 
