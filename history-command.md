@@ -41,7 +41,7 @@ This command is used to show the previously executed commands.
 
                                      GIF-1: giphy of history command  
    
-  GitHub Link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/history_command/history.csh
+  GitHub Link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/history_commands/history.csh
 
 # **history -c**
 This command is used to remove the whole history  
@@ -58,7 +58,7 @@ which  remove the all previously executed commands
 
                                    GIF-2: giphy of history -c command  
 
-  GitHub Link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/history_command/history_clear.csh 
+  GitHub Link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/history_commands/history_clear.csh 
 
 
 
@@ -78,7 +78,7 @@ This command is used to show the previously 5 executed command
 
                                          GIF-3: giphy of history 5 command  
 
-   GitHub Link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/history_command/history_number.csh
+   GitHub Link : https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/history_commands/history_number.csh
 
 # **!<event_number>**  
 
