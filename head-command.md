@@ -40,7 +40,8 @@ head -c [number] [file _name]
 
 In this Fig-3 it shows the number of bytes or characters which we mentioned .Here each character is considered as one byte and it also considers the spaces and lines as the bytes. so here we used the head -c 60 file_name it considered only 60 characters including spaces and lines too.
 
-![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/110509375/185339695-5d726e63-4188-4340-aa59-2f45c0e97166.png)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/110509375/185542701-1618af68-8f94-4034-b5d4-606caeb18621.png)
+
 
           Fig-3: head -c <num> [file_name]
 
