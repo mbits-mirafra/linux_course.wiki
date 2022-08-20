@@ -92,7 +92,7 @@ To list all cat command options, type cat --help. The system lists all available
 
 ---
 
-****To learn df command****:https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command 
+****To learn echo command****: https://github.com/muneeb-mbytes/linux_course/wiki/echo_command
 
 
                             
