@@ -114,5 +114,6 @@ The GIF-4 shows the whole process from sourcing scripting file till the output.
 
 This command gives the details of rm commands .It shows all options and use of each option .
 
-***
+---
 
+****To learn vim and gvim command :**** https://github.com/muneeb-mbytes/linux_course/wiki/vim_gvim-commands
