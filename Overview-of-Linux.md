@@ -25,6 +25,9 @@ Then type the ls to the see the linux course directory
 
 ![Untitled Diagram-Page-4 (1)](https://user-images.githubusercontent.com/110447489/185741431-79c0e978-6037-4739-bd92-38e2e7926bfd.jpg)
 
+![Untitled Diagram-Page-4 (2)](https://user-images.githubusercontent.com/110447489/185741711-1f7e3d99-1f4b-483f-922e-d5d1128222f7.jpg)
+
+
 
 
 
