@@ -364,7 +364,7 @@ To list all ls command options, type ls --help. The system lists all available o
 
 ---
 
-****To learn vim/gvim command****: https://github.com/muneeb-mbytes/linux_course/wiki/vim_gvim-commands
+****To learn mkdir command****: https://github.com/muneeb-mbytes/linux_course/wiki/mkdir-command
  
 
  
