@@ -6,3 +6,7 @@ Linux is around us since the mid-90s. It can be used from wristwatches to superc
 1.Open the Github account -> go to muneebmbytes organization 
 
 ![github muneeb](https://user-images.githubusercontent.com/110447489/185740033-b78611c1-e57b-460a-9bd1-b8a28b469c5a.jpg)
+
+Click on repositories -> Go to Linux course
+
+
