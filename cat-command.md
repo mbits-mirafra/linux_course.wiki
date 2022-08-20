@@ -31,7 +31,7 @@ cat filename.txt command displays the file contents. The most basic and common u
 
 The below command will copy the contents of file1.txt to file2.txt using the (>) operator, this is called as Routing.
 
-cat file1.txt >> file2.txt  
+cat file1.txt > file2.txt  
 
 The below figure shows the output of cat file1.txt, where the file1.txt content is displayed on the terminal.
 
