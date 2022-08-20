@@ -1,6 +1,6 @@
 
 
-# CD COMMAND:
+# cd COMMAND:
 
 "cd" command in Linux known as change directory command. It is used to change current working directory.
 
