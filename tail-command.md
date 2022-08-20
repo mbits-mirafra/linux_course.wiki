@@ -227,7 +227,9 @@ Please look out for spellings and spaces between the words.
           GIF-11: giphy for solution for syntax error of tail command.
 
 
+---
 
+****To learn history command :**** https://github.com/muneeb-mbytes/linux_course/wiki/history-command
 
 
 
