@@ -14,6 +14,10 @@ Linux is around us since the mid-90s. It can be used from wristwatches to superc
  
 ![Untitled Diagram-Page-3](https://user-images.githubusercontent.com/110447489/185740601-9da3a122-6c81-42a1-a720-60d0f55a33e3.jpg)
 
+### 4.Open the terminal -> git clone (paste the ssh key) -> Enter
+Then type the ls to the see the linux course directory
+
+
 
 
 
