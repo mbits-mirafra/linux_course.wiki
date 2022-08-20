@@ -16,9 +16,9 @@
 S.No | History commands |Description |
 :-----|:-----------------|:-----------|
 1|[history](https://github.com/muneeb-mbytes/linux_course/wiki/history-command#history)|Show the previously executed commands|
-2|[history -c](https://github.com/muneeb-mbytes/linux_course/wiki/History--Command/_edit#history--c)|Remove all the history of executed commands|
-3|[history 5](https://github.com/muneeb-mbytes/linux_course/wiki/History--Command/_edit#history-5)| Show of history of previously 5 executed commands|
-4|[!<event_num>](https://github.com/muneeb-mbytes/linux_course/wiki/History--Command#event_number)| Access the particular command from history with help of event number|
+2|[history -c](https://github.com/muneeb-mbytes/linux_course/wiki/history-command#history--c)|Remove all the history of executed commands|
+3|[history 5](https://github.com/muneeb-mbytes/linux_course/wiki/history-command#history-5)| Show of history of previously 5 executed commands|
+4|[!<event_num>](https://github.com/muneeb-mbytes/linux_course/wiki/history-command#event_number)| Access the particular command from history with help of event number|
 
 
 ***
