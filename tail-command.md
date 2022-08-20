@@ -21,7 +21,7 @@
 7|[tail -v](https://github.com/muneeb-mbytes/linux_course/wiki/tail-command#tail--v-file_name) | Prints the data with including the file_name.|
 8|[tail --version](https://github.com/muneeb-mbytes/linux_course/wiki/tail-command#tail---version) | Gives the version of tail running on system.|
 9|[tail --help](https://github.com/muneeb-mbytes/linux_course/wiki/tail-command#tail---help) | Gives all possible variations available in tail.|
-10|[Pipe in tail](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#pipe-in-tail) | Application using tail.|
+10|[Pipe in tail](https://github.com/muneeb-mbytes/linux_course/wiki/tail-command#pipe-in-tail) | Application using tail.|
 
 
 
