@@ -12,7 +12,7 @@
 
 **Sr.no**| **cd commands with different variations**     | **description**                                                                      | 
 |:---|:-----------------------------------------------|:-------------------------------------------------------------------------------------|
-1|[tail file_name](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail-file_name) | Prints last n lines of a file (default 10 lines).|
+1|[tail file_name](https://github.com/muneeb-mbytes/linux_course/wiki/tail-command#tail-file_name) | Prints last n lines of a file (default 10 lines).|
 2|[tail -n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail--n-file_name) | Prints last n lines of a file.|
 3|[tail -c -n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail--c--n-file_name) | Prints only n bytes from last, of a file.|
 4|[tail -c +n](https://github.com/muneeb-mbytes/linux_course/wiki/Tail-commands#tail--c-n-file_name) | Prints content after removing n bytes from the top, of a file.|
