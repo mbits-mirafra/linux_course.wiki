@@ -3,7 +3,7 @@
 
 **Step-1:-** Run the following command from terminal.
 
- **command:-** vim example.txt    (genral format:- vim filename.extension)
+ **command:-** vim example.txt    (general format:- vim filename.extension)
 
 ![vim1](https://user-images.githubusercontent.com/110448056/184855090-8e847ca4-156f-4093-b499-0de49843786a.png)
 
