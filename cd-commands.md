@@ -81,7 +81,7 @@ Path-2: I have used **pwd** in source file to check the path after using **cd di
 
           GIF-3: giphy for cd dir_1/dir_2/dir_3 command.
 
-GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_commands/cd_sub_dir.csh
+GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/cd_commands/cd_sub_dir.csh
 
 
 ## cd ~
