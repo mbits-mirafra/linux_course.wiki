@@ -2,7 +2,7 @@
 
 git   command | Description
 -- | --
-git init repository_name   | Create a new repository 
+git init directory_name   | Create a new repository 
 git clone paste_the_repository_link | To copy   the Repository to the server/local
 git add   file_name | Used to   add the files to staged area
 git add . | Add the   all files in the project/repository to staged area (.) is a wildcard
