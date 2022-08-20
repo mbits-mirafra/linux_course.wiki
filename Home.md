@@ -7,6 +7,16 @@ Then click 3 dots, and select **copy permalink** and use it as below  >
 ![ALT](https://github.com/muneeb-mbytes/linux_course/blob/840d15137685bd3cf9f4d9a30515aaf415977daf/documents/images/PNG/first.drawio.png)
 
 ![awards](https://user-images.githubusercontent.com/15922511/168864492-1d5a5a2c-88bd-4f70-a194-a6bc82b60c90.png)
+# Linux
+Linux is an open-source operating system like other operating systems such as Microsoft Windows, Apple Mac OS, iOS, Google android, etc. An operating system is a software that enables the communication between computer hardware and software. It conveys input to get processed by the processor and brings output to the hardware to display it.
+
+## Linux OS
+The Linux OS was developed by Linus Torvalds in 1991, which sprouted as an idea to improve the UNIX OS. He suggested improvements but was rejected by UNIX designers. Therefore, he thought of launching an OS, designed in a way that could be modified by its users.
+We can use Linux through an interactive user interface as well as from the terminal (Command Line Interface)
+## why we use Linux
+Linux may be a perfect operating system if you want to get rid of viruses, malware, slowdowns, crashes, costly repairs, and many more. Further, it provides various advantages over other operating systems, and we don't have to pay for it
+
+<img width="536" alt="linux" src="https://user-images.githubusercontent.com/110509375/185731662-bd01dcb1-051b-430e-a6b1-6b1a76bda0fb.png">
 
 ## Linux command cheat sheet
 
