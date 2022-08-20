@@ -8,7 +8,7 @@ Then click 3 dots, and select **copy permalink** and use it as below  >
 
 ![awards](https://user-images.githubusercontent.com/15922511/168864492-1d5a5a2c-88bd-4f70-a194-a6bc82b60c90.png)
 
-##Linux command cheat sheet
+## Linux command cheat sheet
 
 |**Sr.no**| **Linux commands**                             | **description**                                                               | 
 |:--------|:-----------------------------------------------|:------------------------------------------------------------------------------|
