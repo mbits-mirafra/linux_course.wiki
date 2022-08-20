@@ -28,8 +28,4 @@ The below GIF shows the whole process of sourcing scripting file till the output
 
 ---
 
-****To learn alias and unalias command****: https://github.com/muneeb-mbytes/linux_course/wiki/alias-and-unalias
-
-
-
-
+****To learn rm command****: https://github.com/muneeb-mbytes/linux_course/wiki/rm_command
