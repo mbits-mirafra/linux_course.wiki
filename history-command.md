@@ -92,3 +92,6 @@ This command is used to access a particular command from history .
 
                                          Fig-4: Usage of the !<event_num> 
 
+---
+
+****To learn mv command :**** https://github.com/muneeb-mbytes/linux_course/wiki/mv-command
