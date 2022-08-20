@@ -143,4 +143,4 @@ hello world Good morning
 
 ---
 
-****To learn clear command****: https://github.com/muneeb-mbytes/linux_course/wiki/clear_command
+****To learn head command****: https://github.com/muneeb-mbytes/linux_course/wiki/head-command
