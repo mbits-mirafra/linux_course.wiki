@@ -71,7 +71,7 @@ GIF.2. shows the whole process from sourcing scripting file till the output.
 
 ***
 
-**To learn whoami**:https://github.com/muneeb-mbytes/linux_course/wiki/whoami
+**To learn whoami command**:https://github.com/muneeb-mbytes/linux_course/wiki/whoami
 
 
 
