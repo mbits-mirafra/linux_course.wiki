@@ -121,4 +121,6 @@ In the below Fig-11 the user account had an inactive_days limit of 5 days after 
 
           Fig-11: Usage of passwd -i command
 
+---
 
+****To learn chmod command :**** https://github.com/muneeb-mbytes/linux_course/wiki/chmod-command
