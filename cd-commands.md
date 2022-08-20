@@ -208,8 +208,9 @@ Refer **cd** Command - [cd directory_name](https://github.com/muneeb-mbytes/linu
 
 ![cd-error-solution (1)](https://user-images.githubusercontent.com/110398433/184861535-ad1035bf-79ba-4b16-a5a9-e364a50c4aa0.png)
 
+---
 
-###To learn ls command : https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands
+### To learn ls command : https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands
 
 
 
