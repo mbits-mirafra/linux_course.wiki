@@ -27,7 +27,7 @@
 
 
 
-##Variations of Tail Command:
+## **Variations of Tail Command:**
 
 ## tail file_name
 
