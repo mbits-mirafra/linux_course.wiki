@@ -48,3 +48,7 @@ value which is 10 on the terminal.
           GIF-2: giphy for setenv command
 
 GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/environment_variables/setenv.csh
+
+---
+
+****To learn df and du command :**** https://github.com/muneeb-mbytes/linux_course/wiki/df-and-du-command
