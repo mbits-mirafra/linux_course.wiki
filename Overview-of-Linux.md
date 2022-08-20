@@ -23,6 +23,7 @@ Then type the ls to the see the linux course directory
 ### -> git checkout branch_name
 ### -> git branch
 
+![Untitled Diagram-Page-4 (1)](https://user-images.githubusercontent.com/110447489/185741431-79c0e978-6037-4739-bd92-38e2e7926bfd.jpg)
 
 
 
