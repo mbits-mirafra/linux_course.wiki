@@ -27,5 +27,4 @@ To list all whoami command options, type whoami --help. The system lists all ava
 
 ---
  
-****To learn cd command****:https://github.com/muneeb-mbytes/linux_course/wiki/CD-commands
-
+****To learn passwd command****: https://github.com/muneeb-mbytes/linux_course/wiki/passwd-command
