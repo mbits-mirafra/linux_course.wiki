@@ -125,4 +125,4 @@ To list all du command options, type du --help. The system lists all available o
 
 ---
 
-****To learn echo command****: https://github.com/muneeb-mbytes/linux_course/wiki/echo_command
+****To learn symbolic links****: https://github.com/muneeb-mbytes/linux_course/wiki/symbolic-_links
