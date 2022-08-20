@@ -68,6 +68,6 @@ The below GIF shows the whole process of sourcing the scripting file till the ou
 
 ---
 
-****To learn copy command****: https://github.com/muneeb-mbytes/linux_course/wiki/cp_command
+****To learn environment variables****: https://github.com/muneeb-mbytes/linux_course/wiki/Environmental-variables
 
 
