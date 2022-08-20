@@ -210,7 +210,7 @@ Refer **cd** Command - [cd directory_name](https://github.com/muneeb-mbytes/linu
 
 ---
 
-### To learn ls command : https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands
+To learn ls command : https://github.com/muneeb-mbytes/linux_course/wiki/ls-commands
 
 
 
