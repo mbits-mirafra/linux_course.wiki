@@ -86,6 +86,8 @@ The below GIF shows the whole process from sourcing scripting file till the outp
 
 ## ****cat --help****
 
+****Syntax****: cat --help
+
 To list all cat command options, type cat --help. The system lists all available options.  
 
 ---
