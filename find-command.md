@@ -113,3 +113,7 @@ In the below figure Fig-7 you can see that by using the command 'find -mtime -5'
             GIF-6: giphy for find_modified command
 
 GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/find_commands/find_modified.csh
+
+---
+
+****To learn grep command :**** https://github.com/muneeb-mbytes/linux_course/wiki/grep-command
