@@ -18,6 +18,11 @@ Linux is around us since the mid-90s. It can be used from wristwatches to superc
 Then type the ls to the see the linux course directory
 
 ![Untitled Diagram-Page-4](https://user-images.githubusercontent.com/110447489/185741048-daebf5f4-168c-4d61-9fea-e083bd75bdc2.jpg)
+### cd Linux_course
+### git branch
+### git checkout branch_name
+### git branch
+
 
 
 
