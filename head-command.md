@@ -127,3 +127,7 @@ so it prints only first 10 lines of the each file.
           GIF-6: giphy for head [file1_name] [file2_name]
 
 GitHub link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/head_commands/head_mutliple.csh
+
+---
+
+****To learn tail command**** : https://github.com/muneeb-mbytes/linux_course/wiki/tail-command
