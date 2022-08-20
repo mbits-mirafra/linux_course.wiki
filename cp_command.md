@@ -79,5 +79,5 @@ To list all cp command options, type cp --help. The system lists all available o
 
 ---
 
-****To learn whoami command****:https://github.com/muneeb-mbytes/linux_course/wiki/whoami
+****To learn find command****: https://github.com/muneeb-mbytes/linux_course/wiki/find-command
 
