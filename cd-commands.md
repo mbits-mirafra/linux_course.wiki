@@ -6,7 +6,7 @@
 
 ![cd dia](https://user-images.githubusercontent.com/110509375/183611800-64d03b66-adb8-4ea4-800e-8a4f2322b623.jpg)
 
-         **Fig-1:** These are all the variations that you have in "cd" command.
+         Fig-1: These are all the variations that you have in "cd" command.
 
 ## **Cheat Sheet for all variations of "cd" commands:**
 
@@ -88,7 +88,7 @@ GitHub Link: https://github.com/muneeb-mbytes/linux_course/blob/b7_Team_BJT/CD_c
 
 This command is used to change directory to the home directory from current directory.
 
-In the below Fig-5 you can see that by using **cd ~** command you will enter into the home directory (i.e,**/home/johnshahid** this home path is for me) from **banana** directory.  
+In the below Fig-5 you can see that by using **cd** **~** command you will enter into the home directory (i.e,**/home/johnshahid** this home path is for me) from **banana** directory.  
 Also, you can see in below Fig-5 it has 2 paths displayed in it they are:  
 Path-1: I have used **pwd** in source file to check the path where you are currently in.  
 Path-2: I have used **pwd** in source file to check the path after using **cd ~** command.
