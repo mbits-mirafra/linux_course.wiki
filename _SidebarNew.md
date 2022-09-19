@@ -11,4 +11,5 @@
   * [cd /](https://github.com/muneeb-mbytes/linux_course/wiki/02.-cd-commands#cd--2)     
   * [cd -](https://github.com/muneeb-mbytes/linux_course/wiki/02.-cd-commands#cd--)     
   * [cd -p directory_name](https://github.com/muneeb-mbytes/linux_course/wiki/02.-cd-commands#cd--p-directory_name)   
-  * [cd directory\ name](https://github.com/muneeb-mbytes/linux_course/wiki/02.-cd-commands#cd-directory-name)    
+  * [cd directory\ name](https://github.com/muneeb-mbytes/linux_course/wiki/02.-cd-commands#cd-directory-name)   
+ 
