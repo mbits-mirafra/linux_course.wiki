@@ -27,6 +27,11 @@
   * [ls -ltr](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--ltr)     
   * [ls /](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls-)
   * [ls ~](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls-2)    
-  * [ls --help](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls---help)   
-
+* [04. mkdir command](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command)
+  * [mkdir dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir-directory_name) 
+  * [mkdir dir_name1 dir_name2 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir-dir_name1-dir_name2-dir_name3) 
+  * [mkdir -p dir_name1/dir_name2/dir_name3](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir--p-dir_name1dir_name2dir_name3)
+  * [mkdir -m 777 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir-m-777-dirm) 
+  * [mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir-v-dir_names) 
+  * [mkdir --version](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir----version)
  
