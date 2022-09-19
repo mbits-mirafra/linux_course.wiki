@@ -34,4 +34,4 @@
   * [mkdir -m 777 dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir-m-777-dirm) 
   * [mkdir -v dir_name](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir-v-dir_names) 
   * [mkdir --version](https://github.com/muneeb-mbytes/linux_course/wiki/04.-mkdir-command#mkdir----version)
- 
+* [05. clear_command](https://github.com/muneeb-mbytes/linux_course/wiki/05.-clear_command)
