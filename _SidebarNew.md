@@ -68,7 +68,7 @@
   * [tail -v](https://github.com/muneeb-mbytes/linux_course/wiki/11.-tail-command#tail--v-file_name) 
   * [tail --version](https://github.com/muneeb-mbytes/linux_course/wiki/11.-tail-command#tail---version) 
   * [Pipe in tail](https://github.com/muneeb-mbytes/linux_course/wiki/11.-tail-command#pipe-in-tail) 
-* [12. history command] (https://github.com/muneeb-mbytes/linux_course/wiki/12.-history-command)
+* [12. history command](https://github.com/muneeb-mbytes/linux_course/wiki/12.-history-command)
   * [history](https://github.com/muneeb-mbytes/linux_course/wiki/12.-history-command/#history)
   * [history -c](https://github.com/muneeb-mbytes/linux_course/wiki/12.-history-command#history--c)
   * [history n](https://github.com/muneeb-mbytes/linux_course/wiki/12.-history-command#history-n)
