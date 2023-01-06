@@ -1,4 +1,4 @@
-Serial protocol divided into  two types:  
+**Serial protocol divided into  two types:**  
 * Serial synchronous protocol  
 * Serial asynchronous protocol - UART   
 
@@ -16,7 +16,18 @@ Limitation
 * Full duplex Ccommunication  
 * UART has start bit and stop bit to indicate when the data transfer done.  
 * High speed communication protocol  
-* If distance is more, data loss may happen.  
+* If distance is more, data loss may happen.   
+* UART uses 128B/130B encoding for data transmission  
+
+**Parallel Protocol**     
+* Parallel Synchronous protocol  
+* Parallel Asynchronous protocol  
+
+**Parallel Synchronous protocol - APB Protocol**  
+* Half duplex communication  
+* Working on system clock   
+*  
+ 
   
     
 
