@@ -26,7 +26,11 @@ Limitation
 **Parallel Synchronous protocol - APB Protocol**  
 * Half duplex communication  
 * Working on system clock   
-*  
+
+**Parallel Asynchronous protocol - AXI protocol**  
+* Burst based transaction  
+* Full duplex Communication  
+
  
   
     
