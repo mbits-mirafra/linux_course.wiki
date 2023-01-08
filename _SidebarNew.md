@@ -19,7 +19,7 @@
   * [ls -l](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--l)                                            
   * [ls -la](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--la)       
   * [ls -lh](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--lh)  
-  * [ls -d * /](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--d--)    
+  * [ls -d */](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--d--)    
   * [ls -R](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--r)    
   * [ls -r](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--r-1)   
   * [ls -S](https://github.com/muneeb-mbytes/linux_course/wiki/03.-ls-commands#ls--s) 
