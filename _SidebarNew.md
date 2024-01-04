@@ -121,6 +121,7 @@
   * [passwd -w days user](https://github.com/muneeb-mbytes/linux_course/wiki/25.-passwd-command#passwd--w-warn_days-user) 
   * [passwd -i days user](https://github.com/muneeb-mbytes/linux_course/wiki/25.-passwd-command#passwd--i-inactive_days-user) 
 * [26. chmod command](https://github.com/muneeb-mbytes/linux_course/wiki/26.-chmod-command)
+* [27. sed command](https://victoria.dev/blog/how-to-replace-a-string-with-sed-in-current-and-recursive-subdirectories)
 * [GIT COMMAND CHEAT SHEET](https://github.com/muneeb-mbytes/linux_course/wiki/GIT-COMMAND-CHEAT-SHEET)
 * [Overview of Linux](https://github.com/muneeb-mbytes/linux_course/wiki/Overview-of-Linux)
 * [Template for linux comands](https://github.com/muneeb-mbytes/linux_course/wiki/Template-for-linux-comands)
