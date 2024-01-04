@@ -41,4 +41,4 @@ Linux may be a perfect operating system if you want to get rid of viruses, malwa
 24|[whoami](https://github.com/muneeb-mbytes/linux_course/wiki/24.-whoami) | Displays the username
 25|[passwd](https://github.com/muneeb-mbytes/linux_course/wiki/25.-passwd-command) | used to change the password of an user
 26|[chmod](https://github.com/muneeb-mbytes/linux_course/wiki/26.-chmod-command) | To change the permissions of a file or directory
-27|[sed] (https://victoria.dev/blog/how-to-replace-a-string-with-sed-in-current-and-recursive-subdirectories) | To replace text in all files from the terminal
+27|[sed](https://victoria.dev/blog/how-to-replace-a-string-with-sed-in-current-and-recursive-subdirectories) | To replace text in all files from the terminal
