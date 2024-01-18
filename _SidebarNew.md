@@ -96,6 +96,7 @@
   * [grep -v](https://github.com/muneeb-mbytes/linux_course/wiki/16.-grep-command#grep--v)
   * [grep -r](https://github.com/muneeb-mbytes/linux_course/wiki/16.-grep-command#grep--r)
   * [grep -e](https://github.com/muneeb-mbytes/linux_course/wiki/16.-grep-command#grep--e)
+  * [grep -E](https://github.com/muneeb-mbytes/linux_course/wiki/16.-grep-command#grep--e-1)
 * [17. vimdiff](https://github.com/muneeb-mbytes/linux_course/wiki/17.-vimdiff)
 * [18. alias and unalias](https://github.com/muneeb-mbytes/linux_course/wiki/18.-alias-and-unalias)
 * [19. Environmental variables](https://github.com/muneeb-mbytes/linux_course/wiki/19.-Environmental-variables)
